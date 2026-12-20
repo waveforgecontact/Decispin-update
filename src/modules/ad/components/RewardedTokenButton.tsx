@@ -3,7 +3,7 @@ import { ActivityIndicator, Alert, StyleSheet, Text, TouchableOpacity } from 're
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useTranslation } from 'react-i18next';
 import { theme } from '@/theme';
-import { useRewardedAd } from '@/modules/ad/hooks/useAds';
+import { useRewardedAd, useRewardedStatus } from '@/modules/ad/hooks/useAds';
 import { REWARDED_TOKEN_AMOUNT, useAdStore } from '@/modules/ad/store/adStore';
 
 type Props = {
@@ -22,7 +22,10 @@ export default function RewardedTokenButton({ onRewarded, style }: Props) {
     const adsRemoved = useAdStore((s) => s.adsRemoved);
     const earnTokens = useAdStore((s) => s.earnTokens);
     const { show } = useRewardedAd();
+    const status = useRewardedStatus();
     const [busy, setBusy] = useState(false);
+    // Reklam hazır değilse (yükleniyor) kullanıcıya net geri bildirim ver.
+    const adLoading = busy || status === 'loading';
 
     if (adsRemoved) return null;
 
@@ -52,15 +55,17 @@ export default function RewardedTokenButton({ onRewarded, style }: Props) {
             activeOpacity={0.85}
             disabled={busy}
         >
-            {busy ? (
+            {adLoading ? (
                 <ActivityIndicator size="small" color={theme.colors.white} />
             ) : (
                 <Ionicons name="play-circle" size={16} color={theme.colors.white} />
             )}
             <Text style={styles.text}>
-                {t('ads.rewarded.button', {
-                    amount: REWARDED_TOKEN_AMOUNT,
-                })}
+                {adLoading
+                    ? t('tokens.watchAd.loading')
+                    : t('ads.rewarded.button', {
+                          amount: REWARDED_TOKEN_AMOUNT,
+                      })}
             </Text>
         </TouchableOpacity>
     );

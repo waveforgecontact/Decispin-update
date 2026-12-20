@@ -5,6 +5,7 @@ import Purchases from 'react-native-purchases';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { useAdStore } from '@/modules/ad/store/adStore';
 import { useAppOpenAd } from '@/modules/ad/hooks/useAppOpenAd';
+import { useRewardedPreloadPolicy } from '@/modules/ad/hooks/useAds';
 import { Analytics } from '@/services/analytics/analytics';
 import { initI18n } from '../src/i18n';
 
@@ -32,6 +33,7 @@ export default function RootLayout() {
   const [i18nReady, setI18nReady] = useState(false);
 
   useAppOpenAd();
+  useRewardedPreloadPolicy();
 
   useEffect(() => {
     initI18n().finally(() => setI18nReady(true));

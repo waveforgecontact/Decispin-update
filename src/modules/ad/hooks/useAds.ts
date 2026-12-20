@@ -1,3 +1,4 @@
+import { useEffect, useSyncExternalStore } from 'react';
 import {
     InterstitialAd,
     RewardedAd,
@@ -37,6 +38,8 @@ export type ShowAdOptions = {
     shouldAbort?: () => boolean;
 };
 
+export type AdStatus = 'idle' | 'loading' | 'ready';
+
 type FullScreenConfig = {
     create: () => AdLike;
     loadedEvent: any;
@@ -61,7 +64,9 @@ const REWARDED_CONFIG: FullScreenConfig = {
     create: () => RewardedAd.createForAdRequest(REWARDED_ID) as unknown as AdLike,
     loadedEvent: RewardedAdEventType.LOADED,
     rewardEvent: RewardedAdEventType.EARNED_REWARD,
-    // Rewarded açılışta ve kapanışta körü körüne yüklenmez; show() / load() ile istenir.
+    // Rewarded açılışta ve kapanışta körü körüne yüklenmez. Sadece token az iken (<= 4) önceden
+    // yüklenir (useRewardedPreloadPolicy) veya token ekranı açılınca / butona basılınca istenir.
+    wantsPreload: () => useAdStore.getState().wantsRewardedPreload(),
 };
 
 /**
@@ -81,10 +86,30 @@ class FullScreenAdController {
     private retryCount = 0;
     private retryTimer: ReturnType<typeof setTimeout> | null = null;
     private unsubs: (() => void)[] = [];
+    private listeners = new Set<() => void>();
 
     constructor(config: FullScreenConfig) {
         this.config = config;
     }
+
+    private emit() {
+        this.listeners.forEach((fn) => fn());
+    }
+
+    /** UI için durum aboneliği (useSyncExternalStore). */
+    subscribe = (listener: () => void) => {
+        this.listeners.add(listener);
+        return () => {
+            this.listeners.delete(listener);
+        };
+    };
+
+    /** 'ready': gösterilmeye hazır, 'loading': yükleniyor / yeniden denenecek, 'idle': istek yok. */
+    getStatus = (): AdStatus => {
+        if (!useAdStore.getState().adsRemoved && this.isFresh()) return 'ready';
+        if (this.loading || this.retryTimer !== null) return 'loading';
+        return 'idle';
+    };
 
     private clearRetryTimer() {
         if (this.retryTimer) {
@@ -113,6 +138,7 @@ class FullScreenAdController {
         this.ad = null;
         this.loaded = false;
         this.loading = false;
+        this.emit();
     }
 
     private requestLoad() {
@@ -127,19 +153,23 @@ class FullScreenAdController {
         this.ad = ad;
         this.loaded = false;
         this.loading = true;
+        this.emit();
 
         const unsubLoaded = ad.addAdEventListener(this.config.loadedEvent, () => {
             this.loaded = true;
             this.loading = false;
             this.loadedAt = Date.now();
             this.retryCount = 0;
+            this.emit();
         });
 
         const unsubError = ad.addAdEventListener(AdEventType.ERROR, () => {
             this.loaded = false;
             this.loading = false;
-            if (this.showing) return;
-            if (this.retryCount >= MAX_RETRIES) return;
+            if (this.showing || this.retryCount >= MAX_RETRIES) {
+                this.emit();
+                return;
+            }
 
             const delay = RETRY_DELAY_MS * Math.pow(2, this.retryCount);
             this.retryCount += 1;
@@ -147,6 +177,7 @@ class FullScreenAdController {
                 this.retryTimer = null;
                 this.requestLoad();
             }, delay);
+            this.emit();
         });
 
         this.unsubs.push(unsubLoaded, unsubError);
@@ -261,7 +292,7 @@ class FullScreenAdController {
             let rewarded = false;
             const unsubs: (() => void)[] = [];
 
-            const finish = (result: boolean, failed = false) => {
+            const finish = (result: boolean) => {
                 if (settled) return;
                 settled = true;
                 unsubs.forEach((fn) => fn());
@@ -270,9 +301,10 @@ class FullScreenAdController {
                 this.discard();
                 useAdStore.getState().suppressAppOpenAd(APP_OPEN_SUPPRESS_AFTER_CLOSE_MS);
                 resolve(result);
-                // Gösterim HATA verdiyse: reklam atıldı (discard), politika isterse yeniden yükle.
-                // Normal kapanışta hemen yeniden yüklemek yerine gösterim yaklaşınca yüklenir.
-                if (failed) this.maybePreload();
+                // Kapanışta / hatada hemen yeniden yüklemek yerine SADECE politika (gösterim
+                // yaklaşıyor mu?) isterse yükle. Çağıranın sonucu işlemesi (token ekleme,
+                // sayaç sıfırlama) bir sonraki tick'ten önce biter; politika güncel durumu görür.
+                setTimeout(() => this.maybePreload(), 0);
             };
 
             if (this.config.rewardEvent) {
@@ -287,9 +319,9 @@ class FullScreenAdController {
                     finish(this.config.rewardEvent ? rewarded : true)
                 )
             );
-            unsubs.push(ad.addAdEventListener(AdEventType.ERROR, () => finish(false, true)));
+            unsubs.push(ad.addAdEventListener(AdEventType.ERROR, () => finish(false)));
 
-            ad.show().catch(() => finish(false, true));
+            ad.show().catch(() => finish(false));
         });
     }
 }
@@ -322,4 +354,30 @@ export function useInterstitialAd() {
 /** Rewarded: tüm ekranlar aynı (tek) denetleyiciyi paylaşır. */
 export function useRewardedAd() {
     return rewardedApi;
+}
+
+/** Rewarded reklamın durumu ('idle' | 'loading' | 'ready'): butonlarda "yükleniyor" göstermek için. */
+export function useRewardedStatus(): AdStatus {
+    return useSyncExternalStore(rewardedController.subscribe, rewardedController.getStatus);
+}
+
+/**
+ * Rewarded ön yükleme politikası (kök layout'ta bir kez çağır):
+ * token <= 4 iken (ve istek atılabilirse) reklam hazır tutulur; token artınca/azalınca,
+ * hydrate / satın alma durumu hazır olunca yeniden değerlendirilir.
+ */
+export function useRewardedPreloadPolicy() {
+    useEffect(() => {
+        rewardedController.maybePreload();
+        return useAdStore.subscribe((state, prev) => {
+            if (
+                state.tokens !== prev.tokens ||
+                state.hydrated !== prev.hydrated ||
+                state.entitlementReady !== prev.entitlementReady ||
+                state.adsRemoved !== prev.adsRemoved
+            ) {
+                rewardedController.maybePreload();
+            }
+        });
+    }, []);
 }

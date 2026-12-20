@@ -8,6 +8,9 @@ const FIRST_AD_SHOWN_KEY = 'decispin_first_interstitial_shown';
 
 const INITIAL_TOKENS = 5;
 export const REWARDED_TOKEN_AMOUNT = 2; // "Reklam izle +N token" butonlarındaki N
+// Rewarded reklam bu token sayısına (dahil) düşünce önceden yüklenir: "token az" kartı (< 3)
+// görünmeden bir adım önce (4) hazırlık başlar.
+export const REWARDED_PRELOAD_TOKEN_THRESHOLD = 4;
 
 const FIRST_AD_SPIN_THRESHOLD = 2; // yeni kullanıcı: 2. spinde ilk reklam
 const SPIN_THRESHOLD = 3; // ilk reklamdan sonra: her 3 spinde 1 reklam (5, 8, 11...)
@@ -46,6 +49,8 @@ type AdStore = {
     setEntitlementReady: () => void;
     /** Reklam İSTEĞİ atmaya izin var mı? (hydrate bitti + satın alma durumu belli + reklam kaldırılmadı) */
     canRequestAds: () => boolean;
+    /** Rewarded reklamı önceden yüklemeye değer mi? (token <= 4 ve istek atılabilir) */
+    wantsRewardedPreload: () => boolean;
 
     // Interstitial
     isInterstitialDue: () => boolean;
@@ -110,6 +115,10 @@ export const useAdStore = create<AdStore>((set, get) => ({
     canRequestAds: () => {
         const s = get();
         return s.hydrated && s.entitlementReady && !s.adsRemoved;
+    },
+
+    wantsRewardedPreload: () => {
+        return get().canRequestAds() && get().tokens <= REWARDED_PRELOAD_TOKEN_THRESHOLD;
     },
 
     // ── Interstitial ────────────────────────────────────────────────────────
