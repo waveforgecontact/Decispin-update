@@ -410,6 +410,7 @@ export function useRewardedPreloadPolicy() {
                 state.tokens !== prev.tokens ||
                 state.hydrated !== prev.hydrated ||
                 state.entitlementReady !== prev.entitlementReady ||
+                state.adsSdkReady !== prev.adsSdkReady ||
                 state.adsRemoved !== prev.adsRemoved
             ) {
                 rewardedController.maybePreload();

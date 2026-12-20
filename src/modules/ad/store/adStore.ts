@@ -37,6 +37,10 @@ type AdStore = {
      * aksi halde reklamı kaldıran kullanıcılara da açılışta boşuna istek gider.
      */
     entitlementReady: boolean;
+    /**
+     * Google Mobile Ads SDK başlatıldı mı (mobileAds().initialize())? false iken reklam İSTEĞİ atılmaz.
+     */
+    adsSdkReady: boolean;
     pendingInterstitial: boolean;
 
     // App Open ad state
@@ -47,7 +51,8 @@ type AdStore = {
     hydrated: boolean;
     hydrate: () => Promise<void>;
     setEntitlementReady: () => void;
-    /** Reklam İSTEĞİ atmaya izin var mı? (hydrate bitti + satın alma durumu belli + reklam kaldırılmadı) */
+    setAdsSdkReady: () => void;
+    /** Reklam İSTEĞİ atmaya izin var mı? (hydrate bitti + satın alma durumu belli + SDK hazır + reklam kaldırılmadı) */
     canRequestAds: () => boolean;
     /** Rewarded reklamı önceden yüklemeye değer mi? (token <= 4 ve istek atılabilir) */
     wantsRewardedPreload: () => boolean;
@@ -94,6 +99,7 @@ export const useAdStore = create<AdStore>((set, get) => ({
     lastInterstitialFailedAt: 0,
     adsRemoved: false,
     entitlementReady: false,
+    adsSdkReady: false,
     pendingInterstitial: false,
 
     appOpenAdArmed: false,
@@ -116,9 +122,13 @@ export const useAdStore = create<AdStore>((set, get) => ({
         if (!get().entitlementReady) set({ entitlementReady: true });
     },
 
+    setAdsSdkReady: () => {
+        if (!get().adsSdkReady) set({ adsSdkReady: true });
+    },
+
     canRequestAds: () => {
         const s = get();
-        return s.hydrated && s.entitlementReady && !s.adsRemoved;
+        return s.hydrated && s.entitlementReady && s.adsSdkReady && !s.adsRemoved;
     },
 
     wantsRewardedPreload: () => {

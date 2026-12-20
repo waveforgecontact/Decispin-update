@@ -6,6 +6,7 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { useAdStore } from '@/modules/ad/store/adStore';
 import { useAppOpenAd } from '@/modules/ad/hooks/useAppOpenAd';
 import { useRewardedPreloadPolicy } from '@/modules/ad/hooks/useAds';
+import { initializeAdsSdk } from '@/modules/ad/services/adsSdk';
 import { Analytics } from '@/services/analytics/analytics';
 import { initI18n } from '../src/i18n';
 
@@ -39,6 +40,9 @@ export default function RootLayout() {
     initI18n().finally(() => setI18nReady(true));
 
     hydrate();
+
+    // Reklam SDK'sını başlat (bitene kadar reklam isteği atılmaz: adStore.adsSdkReady).
+    initializeAdsSdk();
 
     // RevenueCat initialize
     Purchases.configure({ apiKey: RC_API_KEY });
