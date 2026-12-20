@@ -20,7 +20,7 @@ const REWARDED_ID = IS_DEV
 const RETRY_DELAY_MS = 5000;
 const MAX_RETRIES = 2; // no-fill durumunda sürekli istek atma
 const LOAD_WAIT_MS = 15000;
-const AD_EXPIRY_MS = 55 * 60 * 1000; // yüklenen reklam 1 saat sonra geçersiz olur
+const AD_EXPIRY_MS = 50 * 60 * 1000; // yüklenen reklam 1 saat sonra geçersiz olur; 50 dk sonrasını bayat say
 const APP_OPEN_SUPPRESS_BEFORE_SHOW_MS = 10 * 60 * 1000; // tam ekran reklam açıkken
 const APP_OPEN_SUPPRESS_AFTER_CLOSE_MS = 60 * 1000; // kapandıktan sonra
 
@@ -53,6 +53,8 @@ const INTERSTITIAL_CONFIG: FullScreenConfig = {
     loadedEvent: AdEventType.LOADED,
     rewardEvent: null,
     // Interstitial her açılışta değil, sadece gösterileceği zaman yüklenir (load()).
+    // Gösterim HATASINDA (discard sonrası) sadece sıra gelmişse ve istek uygunsa yeniden yüklenir.
+    wantsPreload: () => useAdStore.getState().shouldRequestInterstitial(),
 };
 
 const REWARDED_CONFIG: FullScreenConfig = {
@@ -206,7 +208,8 @@ class FullScreenAdController {
         if (!this.canRequest()) return false;
         if (shouldAbort?.()) return false;
 
-        if (this.loaded && !this.isFresh()) this.discard(); // süresi dolmuş
+        // Bayat reklam (50 dk+) asla gösterilmez: at ve aşağıda yeniden yükle.
+        if (this.loaded && !this.isFresh()) this.discard();
 
         if (!this.loaded) {
             // Hiç bekleyemiyorsak (ör. kullanıcı çıkıyor) boşuna yeni istek de atma.
@@ -235,7 +238,7 @@ class FullScreenAdController {
             let rewarded = false;
             const unsubs: (() => void)[] = [];
 
-            const finish = (result: boolean) => {
+            const finish = (result: boolean, failed = false) => {
                 if (settled) return;
                 settled = true;
                 unsubs.forEach((fn) => fn());
@@ -244,8 +247,9 @@ class FullScreenAdController {
                 this.discard();
                 useAdStore.getState().suppressAppOpenAd(APP_OPEN_SUPPRESS_AFTER_CLOSE_MS);
                 resolve(result);
-                // Hemen yeniden yüklemek yerine sadece politika (gösterim yaklaşıyorsa) isterse yükle.
-                this.maybePreload();
+                // Gösterim HATA verdiyse: reklam atıldı (discard), politika isterse yeniden yükle.
+                // Normal kapanışta hemen yeniden yüklemek yerine gösterim yaklaşınca yüklenir.
+                if (failed) this.maybePreload();
             };
 
             if (this.config.rewardEvent) {
@@ -260,9 +264,9 @@ class FullScreenAdController {
                     finish(this.config.rewardEvent ? rewarded : true)
                 )
             );
-            unsubs.push(ad.addAdEventListener(AdEventType.ERROR, () => finish(false)));
+            unsubs.push(ad.addAdEventListener(AdEventType.ERROR, () => finish(false, true)));
 
-            ad.show().catch(() => finish(false));
+            ad.show().catch(() => finish(false, true));
         });
     }
 }

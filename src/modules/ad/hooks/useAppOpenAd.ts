@@ -118,4 +118,4 @@ export function useAppOpenAd() {
             sub.remove();
         };
     }, []);
-}
+}
