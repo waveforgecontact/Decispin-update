@@ -1,0 +1,1126 @@
+{
+  "common": {
+    "seeAll": "See all",
+    "manage": "Manage",
+    "options_one": "{{count}} option",
+    "options_other": "{{count}} options"
+  },
+  "tabs": {
+    "home": "Home",
+    "discover": "Discover",
+    "history": "History",
+    "settings": "Settings"
+  },
+  "greeting": {
+    "morning": "☀️  Good morning",
+    "afternoon": "🌤  Good afternoon",
+    "evening": "🌙  Good evening",
+    "night": "🌃  Good night"
+  },
+  "home": {
+    "title": "What are we\ndeciding today?",
+    "chip": {
+      "spin": "Spin the wheel",
+      "ai": "AI-powered",
+      "save": "Save & reuse"
+    },
+    "tokenChipLabel": "tokens",
+    "hero": {
+      "wheelTitle": "Wheel",
+      "wheelText": "Build a custom decision wheel and spin instantly.",
+      "wheelAction": "Create now",
+      "aiTitle": "AI",
+      "aiText": "Get smarter suggestions when you cannot decide.",
+      "aiAction": "Open AI"
+    },
+    "tournament": {
+      "title": "Tournament",
+      "text": "Eliminate head-to-head until one champion remains."
+    },
+    "presetSection": {
+      "title": "Preset Wheels",
+      "subtitle": "Start quickly with ready-made categories"
+    },
+    "savedSection": {
+      "title": "Saved Wheels",
+      "subtitle": "Quickly reuse your most common wheels",
+      "emptyTitle": "No saved wheels yet",
+      "emptySubtitle": "Create a wheel and save it to see it here"
+    },
+    "recent": {
+      "title": "Recent Activity",
+      "text": "Your latest wheel results and AI suggestions will appear here as the app grows.",
+      "button": "Open History"
+    }
+  },
+  "quickWheels": {
+    "subtitle": "Tap and spin instantly",
+    "yesNo": {
+      "title": "Yes or No",
+      "subtitle": "Will it be Yes?",
+      "options": [
+        "Yes",
+        "No",
+        "No",
+        "Yes",
+        "No",
+        "Yes",
+        "Yes",
+        "No",
+        "Yes",
+        "No",
+        "No",
+        "Yes"
+      ]
+    },
+    "whatToEat": {
+      "title": "What to eat?",
+      "subtitle": "Hungry? Spin!",
+      "options": [
+        "🍕 Pizza",
+        "🍔 Burger",
+        "🌮 Tacos",
+        "🍣 Sushi",
+        "🍝 Pasta",
+        "🍜 Ramen",
+        "🥙 Kebab",
+        "🍛 Curry",
+        "🥗 Salad",
+        "🥩 Steak",
+        "🍗 Chicken",
+        "🍟 Fries"
+      ]
+    },
+    "truthOrDare": {
+      "title": "Truth or Dare",
+      "subtitle": "Pick your fate",
+      "options": [
+        "Truth",
+        "Dare",
+        "Dare",
+        "Truth",
+        "Truth",
+        "Dare",
+        "Truth",
+        "Dare",
+        "Dare",
+        "Truth",
+        "Dare",
+        "Truth"
+      ]
+    },
+    "halloween": {
+      "title": "Halloween Movie",
+      "subtitle": "Spooky movie night"
+    },
+    "dice": {
+      "title": "Roll the Dice",
+      "subtitle": "Try your luck"
+    },
+    "rockPaperScissors": {
+      "title": "Rock Paper Scissors",
+      "subtitle": "Who wins?"
+    }
+  },
+  "presets": {
+    "shows": {
+      "title": "TV Shows & Movies",
+      "subtitle": "Pick something to watch"
+    },
+    "music": {
+      "title": "Music",
+      "subtitle": "Find something to listen"
+    },
+    "games": {
+      "title": "Games",
+      "subtitle": "Choose a game to play"
+    },
+    "books": {
+      "title": "Books",
+      "subtitle": "Pick something to read"
+    },
+    "food": {
+      "title": "Food",
+      "subtitle": "What should I eat?"
+    },
+    "activities": {
+      "title": "Activities",
+      "subtitle": "Find something to do"
+    }
+  },
+  "discover": {
+    "eyebrow": "DISCOVER",
+    "title": "What are you\nin the mood for?",
+    "subtitle": "Pick a category, browse the options, build your wheel and spin to decide.",
+    "quickLabel": "Quick Spin",
+    "categoriesDivider": "CATEGORIES",
+    "browseAndSpin": "Browse & Spin",
+    "tagMore": "+more",
+    "hint": "Can't decide what to pick? Use the <bold>AI tab</bold> to get personalized suggestions.",
+    "quickSpins": {
+      "shows": "What should I watch tonight?",
+      "music": "What should I listen to?",
+      "games": "What should I play?",
+      "books": "What should I read next?",
+      "food": "Where should I eat?",
+      "activities": "What should I do this weekend?"
+    },
+    "categories": {
+      "shows": {
+        "title": "TV Shows",
+        "subtitle": "& Movies",
+        "description": "Drama, thriller, comedy and more. Browse genres and let the wheel pick what you watch next.",
+        "count": "20+ genres",
+        "tags": [
+          "Drama",
+          "Comedy",
+          "Thriller",
+          "Sci-Fi",
+          "Horror"
+        ]
+      },
+      "music": {
+        "title": "Music",
+        "subtitle": "& Artists",
+        "description": "Discover songs of every genre. Pick a style and spin to find your next favorite track.",
+        "count": "15+ genres",
+        "tags": [
+          "Pop",
+          "Rock",
+          "Hip Hop",
+          "Electronic",
+          "Jazz"
+        ]
+      },
+      "games": {
+        "title": "Games",
+        "subtitle": "& Gameplay",
+        "description": "Free-to-play games of every genre. Pick a category and spin to find your next game.",
+        "count": "40+ genres",
+        "tags": [
+          "Shooter",
+          "MMORPG",
+          "Battle Royale",
+          "Strategy",
+          "Action"
+        ]
+      },
+      "books": {
+        "title": "Books",
+        "subtitle": "& Reading",
+        "description": "Fiction, thriller, sci-fi and more. Browse genres and let the wheel pick what you read next.",
+        "count": "20+ genres",
+        "tags": [
+          "Fiction",
+          "Mystery",
+          "Sci-Fi",
+          "Biography",
+          "Fantasy"
+        ]
+      },
+      "food": {
+        "title": "What",
+        "subtitle": "to Eat",
+        "description": "Explore cuisines from around the world. Can't decide what to eat? Spin and find out.",
+        "count": "15+ cuisines",
+        "tags": [
+          "Italian",
+          "Asian",
+          "Turkish",
+          "Mexican",
+          "Fast Food"
+        ]
+      },
+      "activities": {
+        "title": "Activities",
+        "subtitle": "& Hobbies",
+        "description": "Can't decide what to do with your time? Pick a style and let the wheel surprise you.",
+        "count": "5 categories",
+        "tags": [
+          "Outdoor",
+          "Indoor",
+          "Social",
+          "Creative",
+          "Wellness"
+        ]
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "AI SUGGESTIONS",
+    "title": "Ask for a smart suggestion",
+    "subtitle": "Tell us what you need, pick a category, and get a suggestion set you can turn into a wheel.",
+    "inputLabel": "What do you need help deciding?",
+    "inputPlaceholder": "e.g. I want to eat something delicious tonight",
+    "categoryTitle": "Category",
+    "categories": {
+      "general": "General",
+      "food": "Food",
+      "movie": "Movie",
+      "activity": "Activity"
+    },
+    "missingInfo": {
+      "title": "Missing info",
+      "message": "Please tell us what you need help deciding."
+    },
+    "errorTitle": "Something went wrong",
+    "thinking": "AI is thinking...",
+    "generateTitle": "Generate suggestions",
+    "preparing": "Preparing suggestions, hang tight.",
+    "footerText_zero": "Each generation costs 1 token. You have no tokens left.",
+    "footerText_one": "Each generation costs 1 token. You have {{count}} token left.",
+    "footerText_other": "Each generation costs 1 token. You have {{count}} tokens left.",
+    "generateButton": "Generate AI Suggestions",
+    "generatingButton": "Generating...",
+    "watchAdButton": "Watch Ad to Earn 2 Tokens",
+    "earnedAlert": {
+      "title": "2 tokens earned!",
+      "message": "You can now generate AI suggestions."
+    },
+    "earn": {
+      "emptyTitle": "You're out of tokens",
+      "lowTitle": "Running low on tokens",
+      "buyCta": "Browse token packs"
+    }
+  },
+  "discoverItems": {
+    "back": "Back",
+    "subtitle": "Pick your favorites, then spin for a random one.",
+    "searchPlaceholder": "Search this list…",
+    "loading": "Loading...",
+    "tryAgain": "Try Again",
+    "selectedInfo": "<bold>{{selected}}</bold> selected • showing {{shown}} / {{total}}",
+    "all": "All",
+    "reset": "Reset",
+    "noResults": "No results",
+    "tryDifferentSearch": "Try a different search.",
+    "optionsSelected_one": "<bold>{{count}}</bold> option selected",
+    "optionsSelected_other": "<bold>{{count}}</bold> options selected",
+    "readyToSpin": "Ready to spin!",
+    "spin": "🎯  Spin",
+    "defaultTitle": "Discover",
+    "suffix": {
+      "movies": "Movies",
+      "series": "Series",
+      "tracks": "Tracks",
+      "books": "Books",
+      "games": "Games"
+    },
+    "errors": {
+      "missingGenre": "Invalid category selected. Please go back and try again.",
+      "parseFailed": "Something went wrong. Please try again.",
+      "genreNotFound": "Category not found. Please go back and pick a category again.",
+      "noGenreIdSeries": "No genre id found for series. Please go back and pick a category.",
+      "noResultsFor": "No results found for \"{{genre}}\". Try a different genre.",
+      "noResultsForSimple": "No results found for \"{{genre}}\".",
+      "noGamesFor": "No games found for \"{{genre}}\". Try a different genre.",
+      "noGenreIdMovies": "No genre id found for movies. Please go back and pick a category.",
+      "noMoviesFor": "No movies found for \"{{genre}}\". Try a different genre.",
+      "noTracksFor": "No tracks found for \"{{genre}}\". Try a different genre.",
+      "noBooksFor": "No books found for \"{{genre}}\". Try a different genre.",
+      "generalError": "Something went wrong. Check your connection and try again."
+    }
+  },
+  "wheelDetail": {
+    "title": "Wheel Detail Screen"
+  },
+  "wheelResult": {
+    "tags": {
+      "movie": "Movie",
+      "series": "Series",
+      "music": "Music",
+      "book": "Book"
+    },
+    "extra": {
+      "year": "Year",
+      "score": "Score",
+      "runtime": "Runtime",
+      "minutes_one": "{{count}} min",
+      "minutes_other": "{{count}} min",
+      "language": "Language",
+      "source": "Source",
+      "studioNetwork": "Studio / Network",
+      "network": "Network",
+      "country": "Country",
+      "mainIngredients": "Main ingredients",
+      "recipeVideo": "Recipe video",
+      "youtube": "YouTube",
+      "platform": "Platform",
+      "genre": "Genre",
+      "developer": "Developer",
+      "publisher": "Publisher",
+      "released": "Release Date",
+      "album": "Album",
+      "listeners": "Listeners",
+      "playCount": "Play Count",
+      "author": "Author",
+      "pages": "Pages",
+      "rating": "Rating"
+    },
+    "poweredBy": {
+      "tmdb": "Powered by TMDB",
+      "tvdb": "Powered by TheTVDB",
+      "mealdb": "Powered by TheMealDB",
+      "freeToGame": "Powered by FreeToGame",
+      "lastfm": "Powered by Last.fm",
+      "googleBooks": "Powered by Google Books"
+    },
+    "viewOn": {
+      "tmdb": "View on TMDB",
+      "tvdb": "View on TheTVDB",
+      "fullRecipe": "View full recipe",
+      "playNow": "Play now",
+      "lastfm": "Open on Last.fm",
+      "googleBooks": "View on Google Books"
+    },
+    "about": {
+      "movie": "ABOUT THIS MOVIE",
+      "series": "ABOUT THIS SERIES",
+      "dish": "ABOUT THIS DISH",
+      "track": "ABOUT THIS TRACK",
+      "book": "ABOUT THIS BOOK",
+      "game": "ABOUT THIS GAME"
+    },
+    "showLess": "Show less",
+    "readMore": "Read more",
+    "viewSource": "View source",
+    "empty": {
+      "title": "No result yet",
+      "text": "Spin the wheel first to see a result here.",
+      "goToSpin": "Go to Spin Screen"
+    },
+    "wheelHasDecided": "THE WHEEL HAS DECIDED",
+    "copied": "Copied!",
+    "copy": "Copy",
+    "saved": "Saved",
+    "optsCount_one": "{{count}} option",
+    "optsCount_other": "{{count}} options",
+    "otherOptionsTitle": "Other options that didn't win",
+    "moreOptions_one": "+{{count}} more",
+    "moreOptions_other": "+{{count}} more",
+    "spinAgain": "🎯  Spin Again",
+    "history": "History",
+    "newWheel": "New Wheel",
+    "home": "Home"
+  },
+  "wheelSpin": {
+    "eyebrow": "SPIN MODE",
+    "ready": "READY",
+    "live": "LIVE",
+    "untitledWheel": "Untitled Wheel",
+    "subtitle": "Tap <bold>Spin Now</bold> and let the wheel make the final call.",
+    "includedOptions": "Included Options",
+    "optionsTotal_one": "{{count}} total",
+    "optionsTotal_other": "{{count}} total",
+    "showLess": "Show less",
+    "showMore_one": "+{{count}} more — see all",
+    "showMore_other": "+{{count}} more — see all",
+    "spinning": "Spinning...",
+    "spinNow": "Spin Now",
+    "saveWheel": "Save This Wheel",
+    "backToEdit": "Back to Edit",
+    "themeButton": "Wheel theme",
+    "alerts": {
+      "ok": "OK",
+      "invalidWheel": {
+        "title": "Invalid wheel",
+        "message": "Please add at least 2 filled options."
+      },
+      "titleRequired": {
+        "title": "Title required",
+        "message": "Give your wheel a title before saving. Go back and edit."
+      },
+      "saved": {
+        "title": "Saved ✓",
+        "message": "\"{{title}}\" was added to your saved wheels."
+      }
+    }
+  },
+  "wheelThemes": {
+    "back": "Back",
+    "title": "Wheel themes",
+    "subtitle": "Unlock with tokens, keep it forever.",
+    "names": {
+      "classic": "Classic",
+      "sunset": "Sunset",
+      "ocean": "Ocean",
+      "forest": "Forest",
+      "candy": "Candy",
+      "neon": "Neon",
+      "gold": "Gold"
+    },
+    "owned": "Owned",
+    "locked": "Locked",
+    "selected": "Selected",
+    "use": "Use",
+    "cancel": "Cancel",
+    "getTokens": "Get tokens",
+    "notEnough": {
+      "title": "Not enough tokens",
+      "message": "{{name}} costs {{price}} tokens. You currently have {{tokens}}."
+    },
+    "confirm": {
+      "message": "Spend {{price}} tokens to unlock this theme permanently?",
+      "action": "Unlock ({{price}})"
+    }
+  },
+  "wheelCreate": {
+    "eyebrow": "CUSTOM WHEEL",
+    "heroTitle": "Build your\nwheel",
+    "heroSub": "Add 2–{{max}} options, give it a name, then spin.",
+    "titleLabel": "Wheel Title",
+    "optional": "optional",
+    "titlePlaceholder": "e.g. What should I eat tonight?",
+    "optionsLabel": "Options",
+    "moreNeeded_one": "{{count}} more needed",
+    "moreNeeded_other": "{{count}} more needed",
+    "readyToSpin_one": "{{count}} option ready to spin",
+    "readyToSpin_other": "{{count}} options ready to spin",
+    "add": "Add",
+    "optionPlaceholder": "Option {{index}}...",
+    "addAnother": "Add another option",
+    "maxLimit": "Max {{max}}",
+    "optionsReady_one": "{{count}} option ready",
+    "optionsReady_other": "{{count}} options ready",
+    "needAtLeastTwo": "At least 2 needed",
+    "spinNow": "Spin Now",
+    "addOptionsCta": "Add options",
+    "templates": {
+      "blank": {
+        "title": "Blank"
+      },
+      "yesNo": {
+        "title": "Yes / No",
+        "options": "Yes,No"
+      },
+      "food": {
+        "title": "What to eat?",
+        "options": "Pizza,Burger,Kebab,Pasta,Sushi,Tacos"
+      },
+      "activity": {
+        "title": "What to do?",
+        "options": "Movies,Walk,Café,Game night,Stay home"
+      },
+      "movie": {
+        "title": "Movie genre",
+        "options": "Action,Comedy,Horror,Drama,Sci-fi"
+      },
+      "dice": {
+        "title": "Dice",
+        "options": "1,2,3,4,5,6"
+      }
+    },
+    "alerts": {
+      "ok": "OK",
+      "notEnough": {
+        "title": "Not enough options",
+        "message": "Add at least 2 options to spin the wheel."
+      },
+      "maxReached": {
+        "title": "Maximum reached",
+        "message": "You can add up to {{max}} options."
+      }
+    }
+  },
+  "aiResult": {
+    "emptyTitle": "No AI result yet",
+    "emptyText": "Generate suggestions first to see a result here.",
+    "goToAI": "Go to AI",
+    "eyebrow": "AI RESULT",
+    "promptLabel": "Prompt: {{prompt}}",
+    "noPrompt": "No prompt given",
+    "footerTitle": "Next step",
+    "footerText": "You can turn these suggestions into a wheel or check your AI history.",
+    "createWheelButton": "Create Wheel from Suggestions",
+    "openHistoryButton": "Open AI History",
+    "backButton": "Back to AI"
+  },
+  "aiHistory": {
+    "eyebrow": "AI HISTORY",
+    "title": "Past AI sessions",
+    "subtitle": "Your previous prompts and generated suggestion sets are stored here.",
+    "clearButton": "Clear AI History",
+    "promptLabel": "Prompt: {{prompt}}",
+    "noPrompt": "No prompt",
+    "createWheelButton": "Create Wheel from This",
+    "emptyTitle": "No AI history yet",
+    "emptyText": "Generate AI suggestions and they'll automatically appear here.",
+    "loadingTitle": "Loading AI history...",
+    "clearAlert": {
+      "title": "Clear AI History",
+      "message": "Remove all previous AI sessions?",
+      "cancel": "Cancel",
+      "confirm": "Clear"
+    }
+  },
+  "tokens": {
+    "back": "Back",
+    "emptyBanner": "You have no tokens left. Watch an ad below to earn 2 tokens and keep using AI.",
+    "heroLabel": "YOUR BALANCE",
+    "heroSub_zero": "No tokens — watch an ad to continue",
+    "heroSub_one": "Only 1 token left!",
+    "heroSub_other": "{{count}} tokens available",
+    "progressHint": "Each AI suggestion costs 1 token",
+    "sections": {
+      "removeAds": "REMOVE ADS",
+      "earnTokens": "EARN TOKENS",
+      "buyTokens": "BUY TOKENS"
+    },
+    "removeAds": {
+      "title": "Remove All Ads",
+      "subtitle": "One-time purchase · Forever",
+      "defaultPrice": "$2.99",
+      "features": {
+        "noAds": "No more ads",
+        "bonus": "Instant +10 bonus tokens",
+        "support": "Support the developer"
+      }
+    },
+    "adsRemovedBanner": "Ads removed — thanks for your support!",
+    "watchAd": {
+      "title": "Watch a short video",
+      "loading": "Loading ad...",
+      "subtitle": "~30 seconds · Instantly earn 2 tokens",
+      "reward": "+2 🪙"
+    },
+    "earnedAlert": {
+      "title": "🎉 +2 Tokens!",
+      "message": "Tokens were added to your balance."
+    },
+    "buy": {
+      "tokensLabel": "tokens",
+      "popularBadge": "BEST VALUE"
+    },
+    "restore": "Restore Purchases",
+    "info": "Tokens are only used for AI suggestions. Spinning the wheel is always free."
+  },
+  "ads": {
+    "rewarded": {
+      "button": "Watch ad +{{amount}} tokens",
+      "notReadyTitle": "Ad not ready",
+      "notReadyMessage": "There's no ad available right now. Try again in a bit."
+    }
+  },
+  "history": {
+    "eyebrow": "HISTORY",
+    "title": "Your decision timeline",
+    "subtitle": "All past spins and AI sessions, grouped by source and time.",
+    "categories": {
+      "custom": "Custom Wheels",
+      "preset": "Preset Wheels",
+      "ai": "AI Generated"
+    },
+    "timeGroups": {
+      "Today": "Today",
+      "Yesterday": "Yesterday",
+      "This Week": "This Week",
+      "Older": "Older"
+    },
+    "clear": "Clear",
+    "loading": "Loading...",
+    "spinAgain": "Spin Again",
+    "aiSuggestionChip": "AI Suggestion",
+    "aiWheelSpinChip": "AI Wheel Spin",
+    "createWheelFromThis": "Create Wheel from This",
+    "empty": {
+      "titles": {
+        "custom": "No custom wheels yet",
+        "preset": "No preset wheels yet",
+        "ai": "No AI content yet"
+      },
+      "aiText": "Use the AI tab to generate suggestions. They'll appear here.",
+      "defaultText": "Spins from this category will appear here."
+    },
+    "alerts": {
+      "deleteEntryTitle": "Delete entry",
+      "deleteEntryMessage": "Remove this history item?",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "clearAiTitle": "Clear AI history",
+      "clearAllTitle": "Clear all history",
+      "clearMessage": "This will remove everything in this category. Continue?",
+      "clearConfirm": "Clear"
+    }
+  },
+  "settings": {
+    "eyebrow": "SETTINGS",
+    "title": "Manage your\nexperience",
+    "sections": {
+      "premium": "PREMIUM",
+      "preferences": "PREFERENCES",
+      "data": "DATA & STORAGE",
+      "support": "SUPPORT",
+      "about": "ABOUT",
+      "attributions": "ATTRIBUTIONS",
+      "language": "LANGUAGE"
+    },
+    "premium": {
+      "adsRemoved": {
+        "title": "Ads Removed",
+        "subtitle": "Thanks for your support!"
+      },
+      "removeAds": {
+        "title": "Remove Ads",
+        "subtitlePrice": "One-time purchase · {{price}}",
+        "subtitleDefault": "One-time purchase · Forever"
+      },
+      "restore": {
+        "title": "Restore Purchases",
+        "subtitle": "Already purchased? Restore it here"
+      }
+    },
+    "preferences": {
+      "haptics": {
+        "title": "Haptic Feedback",
+        "subtitle": "Vibrate on spins and interactions"
+      },
+      "soundEffects": {
+        "title": "Sound Effects",
+        "subtitle": "Play sounds on spins and tournament wins"
+      },
+      "notifications": {
+        "title": "Daily Reminder",
+        "subtitle": "Send a reminder every day at 7:00 PM"
+      },
+      "enableNotifications": {
+        "title": "Enable Notifications",
+        "subtitle": "Open system settings to allow reminders"
+      },
+      "saveHistory": {
+        "title": "Save Spin History",
+        "subtitle": "Save results after every spin"
+      },
+      "autoSaveAI": {
+        "title": "Auto-Save AI Sessions",
+        "subtitle": "Save AI suggestions to history"
+      },
+      "resultAnimation": {
+        "title": "Result Animation",
+        "subtitle": "Show the winner animation on the result screen"
+      }
+    },
+    "data": {
+      "clearWheelHistory": {
+        "title": "Clear Wheel History",
+        "subtitle": "Delete all past spin results"
+      },
+      "clearAIHistory": {
+        "title": "Clear AI History",
+        "subtitle": "Delete all past AI sessions"
+      },
+      "clearSavedWheels": {
+        "title": "Clear Saved Wheels",
+        "subtitle": "Delete all your saved wheels"
+      },
+      "clearAll": {
+        "title": "Clear All Data",
+        "subtitle": "Reset everything to factory settings"
+      }
+    },
+    "support": {
+      "rateApp": {
+        "title": "Rate the App",
+        "subtitle": "Help us grow with a review"
+      },
+      "trySnapzia": {
+        "title": "Try Snapzia",
+        "subtitle": "Our screenshot editor app — check it out"
+      },
+      "contact": {
+        "title": "Contact Us",
+        "subtitle": "Send feedback or report an issue"
+      },
+      "privacyPolicy": {
+        "title": "Privacy Policy",
+        "subtitle": "Read our privacy policy"
+      }
+    },
+    "about": {
+      "appName": "App Name",
+      "version": "Version",
+      "developer": "Developer"
+    },
+    "attributions": {
+      "rowTitle": "Attributions",
+      "rowSubtitle": "See where the data comes from",
+      "tvMovies": "TV & Movies",
+      "tvMoviesValue": "Powered by TheTVDB",
+      "music": "Music",
+      "musicValue": "Powered by Last.fm",
+      "movies": "Movies",
+      "moviesValue": "Powered by TMDB",
+      "games": "Games",
+      "gamesValue": "Powered by FreeToGame",
+      "food": "Food",
+      "foodValue": "Powered by TheMealDB"
+    },
+    "footer": "Made with ❤️ by WaveForge",
+    "alerts": {
+      "cancel": "Cancel",
+      "clear": "Clear",
+      "clearEverything": "Clear Everything",
+      "done": "Done",
+      "clearWheelHistory": {
+        "title": "Clear Wheel History",
+        "message": "All your past spin results will be permanently deleted."
+      },
+      "clearAIHistory": {
+        "title": "Clear AI History",
+        "message": "All your past AI sessions will be permanently deleted."
+      },
+      "clearSavedWheels": {
+        "title": "Clear Saved Wheels",
+        "message": "All your saved wheels will be permanently deleted."
+      },
+      "clearAll": {
+        "title": "Clear All Data",
+        "message": "This will delete your wheel history, AI history, saved wheels, and reset your settings. This cannot be undone."
+      },
+      "doneMessages": {
+        "wheelHistoryCleared": "Wheel history cleared.",
+        "aiHistoryCleared": "AI history cleared.",
+        "savedWheelsCleared": "Saved wheels cleared.",
+        "allCleared": "All data cleared and settings reset."
+      },
+      "notificationsDisabled": {
+        "title": "Notifications are off",
+        "message": "Please enable notifications in system settings to receive daily reminders.",
+        "openSettings": "Open Settings",
+        "ok": "OK"
+      }
+    },
+    "language": {
+      "rowTitle": "App Language",
+      "names": {
+        "tr": "Turkish",
+        "en": "English",
+        "fr": "French",
+        "de": "German",
+        "it": "Italian",
+        "es": "Spanish",
+        "ja": "Japanese",
+        "ko": "Korean",
+        "pt": "Portuguese (Brasil)",
+        "ru": "Russian",
+        "id": "Indonesian"
+      }
+    }
+  },
+  "discoverCategory": {
+    "back": "Discover",
+    "loadingText": "Loading...",
+    "tapToBrowse": "Tap to browse",
+    "emptyTitle": "No results",
+    "emptyText": "No matches for \"{{query}}\".",
+    "searchPlaceholder": {
+      "seriesGenres": "Search series genres…",
+      "movieGenres": "Search movie genres…",
+      "cuisines": "Search cuisines & categories…",
+      "gameGenres": "Search game genres…",
+      "activityTypes": "Search activity types…",
+      "musicGenres": "Search music genres…",
+      "bookGenres": "Search book genres…",
+      "default": "Search…"
+    },
+    "segment": {
+      "series": "Series",
+      "movies": "Movies"
+    },
+    "config": {
+      "shows": {
+        "eyebrow": "TV & MOVIES",
+        "title": "Pick a genre",
+        "subtitle": "Choose a genre, pick your favorites and spin."
+      },
+      "food": {
+        "eyebrow": "FOOD",
+        "title": "What are you craving?",
+        "subtitle": "Pick a cuisine or category to build your wheel."
+      },
+      "activities": {
+        "eyebrow": "ACTIVITIES",
+        "title": "Choose a vibe",
+        "subtitle": "Pick a category and let the wheel decide."
+      },
+      "games": {
+        "eyebrow": "GAMES",
+        "title": "Choose a genre",
+        "subtitle": "Pick a genre and build a game wheel."
+      },
+      "music": {
+        "eyebrow": "MUSIC",
+        "title": "Choose a genre",
+        "subtitle": "Pick a music genre and build a playlist wheel."
+      },
+      "books": {
+        "eyebrow": "BOOKS",
+        "title": "Pick a genre",
+        "subtitle": "Choose a book genre, pick your favorites and spin."
+      },
+      "default": {
+        "eyebrow": "DISCOVER",
+        "title": "Pick a genre",
+        "subtitle": "Choose a category."
+      }
+    },
+    "sections": {
+      "shows": {
+        "seriesTitle": "Series genres",
+        "moviesTitle": "Movie genres",
+        "seriesSubtitle": "Discover series by genre.",
+        "moviesSubtitle": "Discover movies by genre."
+      },
+      "food": {
+        "areasEyebrow": "MEALDB",
+        "areasTitle": "Cuisines",
+        "areasSubtitle": "Pick a region",
+        "categoriesEyebrow": "MEALDB",
+        "categoriesTitle": "Categories",
+        "categoriesSubtitle": "Pick a category"
+      },
+      "activities": {
+        "eyebrow": "IDEAS",
+        "title": "Activity types",
+        "subtitle": "Pick a vibe"
+      },
+      "games": {
+        "eyebrow": "FREE-TO-PLAY",
+        "title": "Game genres",
+        "subtitle": "Pick a genre"
+      },
+      "music": {
+        "eyebrow": "LAST.FM",
+        "title": "Music genres",
+        "subtitle": "Pick a genre"
+      },
+      "books": {
+        "eyebrow": "GOOGLE BOOKS",
+        "title": "Book genres",
+        "subtitle": "Pick a genre"
+      }
+    },
+    "itemSubtitle": {
+      "series": "Series",
+      "cuisine": "Cuisine",
+      "category": "Category",
+      "freeToPlay": "Free-to-play",
+      "genre": "Genre"
+    },
+    "itemTitleSuffix": {
+      "series": "{{name}} Series",
+      "movies": "{{name}} Movies",
+      "books": "{{name}} Books"
+    },
+    "activities": {
+      "outdoor": {
+        "title": "Outdoor",
+        "description": "Parks, hiking, cycling and more.",
+        "options": [
+          "Go to the park",
+          "Ride a bike",
+          "Go for a walk",
+          "Have a picnic",
+          "Take photos",
+          "Go for a run"
+        ]
+      },
+      "indoor": {
+        "title": "Indoor",
+        "description": "Fun things you can do at home.",
+        "options": [
+          "Watch a movie",
+          "Read a book",
+          "Play a game",
+          "Cook something",
+          "Listen to music",
+          "Draw or paint",
+          "Listen to a podcast"
+        ]
+      },
+      "social": {
+        "title": "Social",
+        "description": "Things to do with friends.",
+        "options": [
+          "Go to a cafe",
+          "Go to the cinema",
+          "Bowling",
+          "Escape room",
+          "Grab dinner",
+          "Go camping"
+        ]
+      },
+      "creative": {
+        "title": "Creative",
+        "description": "Creative and productive activities.",
+        "options": [
+          "Write something",
+          "Play an instrument",
+          "Edit photos",
+          "Shoot a video",
+          "Paint",
+          "Do crafts"
+        ]
+      },
+      "wellness": {
+        "title": "Wellness",
+        "description": "Take care of yourself.",
+        "options": [
+          "Do yoga",
+          "Meditate",
+          "Take a nap",
+          "Take a bath",
+          "Write in a journal",
+          "Work out"
+        ]
+      }
+    }
+  },
+  "tournamentList": {
+    "title": "Tournaments",
+    "subtitle": "Eliminate your way to a champion",
+    "filters": {
+      "all": "All",
+      "film": "Movies",
+      "oyun": "Games",
+      "yemek": "Food"
+    },
+    "emptyText": "No tournaments in this category yet.",
+    "alerts": {
+      "notEnoughData": {
+        "title": "Couldn't start tournament",
+        "message": "Not enough content found for this category ({{count}} results). Please try again or pick another category."
+      }
+    }
+  },
+  "tournamentPlay": {
+    "roundNames": {
+      "final": "Final",
+      "semiFinal": "Semi-Final",
+      "quarterFinal": "Quarter-Final",
+      "topN": "Top {{count}}"
+    },
+    "appLabel": "TOURNAMENT",
+    "matchLabel": "Match {{number}}",
+    "matchLabelMuted": "/ {{total}}",
+    "championLabel": "🏆 Your Champion",
+    "backToTournaments": "Back to Tournaments",
+    "notFound": "Tournament not found",
+    "goBack": "Go Back"
+  },
+  "contact": {
+    "backToSettings": "Settings",
+    "topics": {
+      "bug": "Bug Report",
+      "feature": "Feature Request",
+      "general": "General Feedback",
+      "other": "Other"
+    },
+    "errorBanner": {
+      "title": "Failed to send",
+      "text": "Something went wrong. Please try again."
+    },
+    "header": {
+      "title": "Contact Us",
+      "subtitle": "Got a bug, idea, or just want to say hi? We read every message."
+    },
+    "topicLabel": "Topic",
+    "email": {
+      "label": "Your email (optional)",
+      "hint": "Only needed if you want a reply."
+    },
+    "message": {
+      "label": "Message",
+      "placeholder": "Describe your issue, idea, or feedback...",
+      "charCount": "{{count}} chars"
+    },
+    "send": "Send Message",
+    "sending": "Sending...",
+    "footerNote": "Powered by Formspree · Your message goes directly to our team.",
+    "success": {
+      "title": "Message Sent!",
+      "subtitle": "Thanks for reaching out. We read every message and will get back to you as soon as possible.",
+      "backButton": "Back to Settings",
+      "sendAnother": "Send Another"
+    }
+  },
+  "tournamentCategories": {
+    "mcu": {
+      "title": "Best Marvel Movie",
+      "subtitle": "Pick your champion from the Marvel universe"
+    },
+    "disney": {
+      "title": "Best Disney Movie",
+      "subtitle": "Pick your favorite from the magical world"
+    },
+    "pixar": {
+      "title": "Best Pixar Movie",
+      "subtitle": "Pick one of the animated classics"
+    },
+    "star-wars": {
+      "title": "Star Wars Tournament",
+      "subtitle": "Pick the best from the legendary saga"
+    },
+    "harry-potter": {
+      "title": "Harry Potter Tournament",
+      "subtitle": "Pick your favorite from the wizarding world"
+    },
+    "horror": {
+      "title": "Best Horror Movie",
+      "subtitle": "Pick the one that scared you the most"
+    },
+    "action": {
+      "title": "Best Action Movie",
+      "subtitle": "Pick one of the breathtaking scenes"
+    },
+    "sci-fi": {
+      "title": "Best Sci-Fi Movie",
+      "subtitle": "Pick the best of the future"
+    },
+    "all-time-movie": {
+      "title": "Greatest Movie of All Time",
+      "subtitle": "64 legendary films, one champion"
+    },
+    "game-all-time": {
+      "title": "Greatest Game of All Time",
+      "subtitle": "64 legends, one champion"
+    },
+    "game-mmorpg": {
+      "title": "Best MMORPG Game",
+      "subtitle": "Pick your favorite from the MMORPG genre"
+    },
+    "game-shooter": {
+      "title": "Shooter",
+      "subtitle": "Which is the best FPS/TPS game?"
+    },
+    "game-battle-royale": {
+      "title": "Battle Royale",
+      "subtitle": "Last one standing wins"
+    },
+    "game-racing": {
+      "title": "Racing",
+      "subtitle": "Hit the gas, pick the best"
+    },
+    "game-strategy": {
+      "title": "Strategy",
+      "subtitle": "Champion of the mind games"
+    },
+    "game-fighting": {
+      "title": "Fighting",
+      "subtitle": "Who wins in the ring?"
+    },
+    "game-action-rpg": {
+      "title": "Action RPG",
+      "subtitle": "Level up your character and fight"
+    },
+    "game-sandbox": {
+      "title": "Sandbox",
+      "subtitle": "Freedom in limitless worlds"
+    }
+  },
+  "notifications": {
+    "dailyReminder": {
+      "title": "Can't decide?",
+      "body": "Decide instantly with DeciSpin!"
+    }
+  }
+}

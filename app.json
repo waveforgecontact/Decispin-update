@@ -1,0 +1,79 @@
+{
+  "expo": {
+    "name": "DeciSpin",
+    "slug": "random-decision-app",
+    "version": "2.1.1",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "decispin",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.decispin.app"
+    },
+    "android": {
+      "package": "com.decispin.app",
+      "versionCode": 31,
+      "googleServicesFile": "./google-services.json",
+      "permissions": [
+        "com.android.vending.BILLING"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#0F1729"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "./billing-plugin",
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#070b38",
+          "dark": {
+            "backgroundColor": "#070b38"
+          }
+        }
+      ],
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-4166860490841357~5002504688"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 36,
+            "minSdkVersion": 24,
+            "buildArchs": ["armeabi-v7a", "arm64-v8a", "x86", "x86_64"]
+          }
+        }
+      ],
+      "@react-native-firebase/app",
+      "@react-native-firebase/crashlytics",
+      "expo-font",
+      "expo-image",
+      "expo-status-bar",
+      "expo-web-browser",
+      "@react-native-firebase/analytics",
+      "expo-localization",
+      "expo-audio"
+    ],
+    "owner": "watson098",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "de0a3934-3548-4d5c-a7e9-c34190dab4c1"
+      }
+    }
+  }
+}

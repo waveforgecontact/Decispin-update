@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1066507156711",
+    "project_id": "decispin-8d242",
+    "storage_bucket": "decispin-8d242.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066507156711:android:8a334f2408ae9e4b72f642",
+        "android_client_info": {
+          "package_name": "com.decispin.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb8ilsFBIm9ghiEUawYUUNoYTI9aQkDuI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

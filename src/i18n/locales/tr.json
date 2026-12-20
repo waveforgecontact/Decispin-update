@@ -1,0 +1,1146 @@
+{
+  "common": {
+    "seeAll": "Tümünü gör",
+    "manage": "Yönet",
+    "options_one": "{{count}} seçenek",
+    "options_other": "{{count}} seçenek"
+  },
+  "tabs": {
+    "home": "Ana Sayfa",
+    "discover": "Keşfet",
+    "history": "Geçmiş",
+    "settings": "Ayarlar"
+  },
+  "greeting": {
+    "morning": "☀️  Günaydın",
+    "afternoon": "🌤  İyi günler",
+    "evening": "🌙  İyi akşamlar",
+    "night": "🌃  İyi geceler"
+  },
+  "home": {
+    "title": "Bugün neye\nkarar veriyoruz?",
+    "chip": {
+      "spin": "Çarkı çevir",
+      "ai": "Yapay zeka destekli",
+      "save": "Kaydet"
+    },
+    "tokenChipLabel": "token",
+    "hero": {
+      "wheelTitle": "Çark",
+      "wheelText": "Özel bir karar çarkı oluştur ve hemen çevir.",
+      "wheelAction": "Şimdi oluştur",
+      "aiTitle": "Yapay Zeka",
+      "aiText": "Karar veremediğinde daha akıllı öneriler al.",
+      "aiAction": "Yapay Zekayı Aç"
+    },
+    "tournament": {
+      "title": "Turnuva",
+      "text": "Tek bir şampiyon kalana kadar birebir eleme yap."
+    },
+    "presetSection": {
+      "title": "Hazır Çarklar",
+      "subtitle": "Hazır kategorilerle hızlıca başla"
+    },
+    "savedSection": {
+      "title": "Kayıtlı Çarklar",
+      "subtitle": "En sık kullandığın çarkları hızlıca tekrar kullan",
+      "emptyTitle": "Henüz kayıtlı çark yok",
+      "emptySubtitle": "Bir çark oluştur ve kaydet, burada görünsün"
+    },
+    "recent": {
+      "title": "Son Aktivite",
+      "text": "En son çark sonuçların ve yapay zeka önerilerin uygulama büyüdükçe burada görünecek.",
+      "button": "Geçmişi Aç"
+    }
+  },
+  "quickWheels": {
+    "subtitle": "Dokun ve hemen çevir",
+    "yesNo": {
+      "title": "Evet mi Hayır mı",
+      "subtitle": "Evet mi olacak?",
+      "options": [
+        "Evet",
+        "Hayır",
+        "Hayır",
+        "Evet",
+        "Hayır",
+        "Evet",
+        "Evet",
+        "Hayır",
+        "Evet",
+        "Hayır",
+        "Hayır",
+        "Evet"
+      ]
+    },
+    "whatToEat": {
+      "title": "Ne yesem?",
+      "subtitle": "Acıktın mı? Çevir!",
+      "options": [
+        "🍕 Pizza",
+        "🍔 Burger",
+        "🌮 Taco",
+        "🍣 Suşi",
+        "🍝 Makarna",
+        "🍜 Ramen",
+        "🥙 Kebap",
+        "🍛 Köri",
+        "🥗 Salata",
+        "🥩 Biftek",
+        "🍗 Tavuk",
+        "🍟 Patates Kızartması"
+      ]
+    },
+    "truthOrDare": {
+      "title": "Doğruluk mu Cesaret mi",
+      "subtitle": "Kaderini seç",
+      "options": [
+        "Doğruluk",
+        "Cesaret",
+        "Cesaret",
+        "Doğruluk",
+        "Doğruluk",
+        "Cesaret",
+        "Doğruluk",
+        "Cesaret",
+        "Cesaret",
+        "Doğruluk",
+        "Cesaret",
+        "Doğruluk"
+      ]
+    },
+    "halloween": {
+      "title": "Cadılar Bayramı Filmi",
+      "subtitle": "Korkulu film gecesi"
+    },
+    "dice": {
+      "title": "Zar At",
+      "subtitle": "Şansını dene"
+    },
+    "rockPaperScissors": {
+      "title": "Taş, Kağıt, Makas",
+      "subtitle": "Kim kazanacak?"
+    }
+  },
+  "presets": {
+    "shows": {
+      "title": "Dizi & Film",
+      "subtitle": "İzlenecek bir şey seç"
+    },
+    "music": {
+      "title": "Müzik",
+      "subtitle": "Dinlenecek bir şey bul"
+    },
+    "games": {
+      "title": "Oyunlar",
+      "subtitle": "Oynanacak bir oyun seç"
+    },
+    "books": {
+      "title": "Kitaplar",
+      "subtitle": "Okunacak bir şey seç"
+    },
+    "food": {
+      "title": "Yemek",
+      "subtitle": "Ne yesem?"
+    },
+    "activities": {
+      "title": "Aktiviteler",
+      "subtitle": "Yapılacak bir şey bul"
+    }
+  },
+  "discover": {
+    "eyebrow": "KEŞFET",
+    "title": "Ne canın\nistiyor?",
+    "subtitle": "Bir kategori seç, seçenekleri incele, çarkını oluştur ve karar vermesi için çevir.",
+    "quickLabel": "Hızlı Çark",
+    "categoriesDivider": "KATEGORİLER",
+    "browseAndSpin": "Gözat & Çevir",
+    "tagMore": "+daha fazla",
+    "hint": "Ne seçeceğine karar veremiyor musun? Kişiselleştirilmiş öneriler almak için <bold>Yapay Zeka sekmesini</bold> kullan.",
+    "quickSpins": {
+      "shows": "Bu akşam ne izlesem?",
+      "music": "Ne dinlesem?",
+      "games": "Ne oynasam?",
+      "books": "Sırada ne okusam?",
+      "food": "Nerede yesem?",
+      "activities": "Hafta sonu ne yapsam?"
+    },
+    "categories": {
+      "shows": {
+        "title": "Dizi",
+        "subtitle": "& Film",
+        "description": "Dram, gerilim, komedi ve daha fazlası. Türlere göz at, sıradaki izleyeceğini çark seçsin.",
+        "count": "20+ tür",
+        "tags": [
+          "Dram",
+          "Komedi",
+          "Gerilim",
+          "Bilim Kurgu",
+          "Korku"
+        ]
+      },
+      "music": {
+        "title": "Müzik",
+        "subtitle": "& Sanatçılar",
+        "description": "Her türden şarkıyı keşfet. Bir tarz seç ve çevir, sıradaki favori parçanı bul.",
+        "count": "15+ tür",
+        "tags": [
+          "Pop",
+          "Rock",
+          "Hip Hop",
+          "Elektronik",
+          "Caz"
+        ]
+      },
+      "games": {
+        "title": "Oyunlar",
+        "subtitle": "& Oynanış",
+        "description": "Her türden ücretsiz oyun. Bir kategori seç ve çevir, sıradaki oyununu bul.",
+        "count": "40+ tür",
+        "tags": [
+          "Nişancı",
+          "MMORPG",
+          "Battle Royale",
+          "Strateji",
+          "Aksiyon"
+        ]
+      },
+      "books": {
+        "title": "Kitaplar",
+        "subtitle": "& Okuma",
+        "description": "Kurgu, gerilim, bilim kurgu ve daha fazlası. Türlere göz at, sıradaki okuyacağını çark seçsin.",
+        "count": "20+ tür",
+        "tags": [
+          "Kurgu",
+          "Gizem",
+          "Bilim Kurgu",
+          "Biyografi",
+          "Fantastik"
+        ]
+      },
+      "food": {
+        "title": "Ne",
+        "subtitle": "Yesem",
+        "description": "Dünyanın dört bir yanından mutfakları keşfet. Ne yiyeceğine karar veremiyor musun? Çevir ve öğren.",
+        "count": "15+ mutfak",
+        "tags": [
+          "İtalyan",
+          "Asya",
+          "Türk",
+          "Meksika",
+          "Fast Food"
+        ]
+      },
+      "activities": {
+        "title": "Aktiviteler",
+        "subtitle": "& Hobiler",
+        "description": "Vaktinle ne yapacağına karar veremiyor musun? Bir tarz seç, çark seni şaşırtsın.",
+        "count": "5 kategori",
+        "tags": [
+          "Dış Mekan",
+          "İç Mekan",
+          "Sosyal",
+          "Yaratıcı",
+          "Wellness"
+        ]
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "YAPAY ZEKA ÖNERİLERİ",
+    "title": "Akıllı bir öneri iste",
+    "subtitle": "Neye ihtiyacın olduğunu anlat, bir kategori seç ve çarka da dönüştürebileceğin bir öneri seti al.",
+    "inputLabel": "Neye karar vermekte yardıma ihtiyacın var?",
+    "inputPlaceholder": "Örnek: Bu akşam lezzetli bir şeyler yemek istiyorum",
+    "categoryTitle": "Kategori",
+    "categories": {
+      "general": "Genel",
+      "food": "Yemek",
+      "movie": "Film",
+      "activity": "Aktivite"
+    },
+    "missingInfo": {
+      "title": "Eksik bilgi",
+      "message": "Lütfen neye karar vermekte yardıma ihtiyacın olduğunu anlat."
+    },
+    "errorTitle": "Bir şeyler ters gitti",
+    "thinking": "Yapay zeka düşünüyor...",
+    "generateTitle": "Öneriler oluştur",
+    "preparing": "Öneriler hazırlanıyor, biraz bekle.",
+    "footerText_zero": "Her oluşturma 1 token'a mal olur. Hiç token'ın kalmadı.",
+    "footerText_one": "Her oluşturma 1 token'a mal olur. {{count}} token'ın kaldı.",
+    "footerText_other": "Her oluşturma 1 token'a mal olur. {{count}} token'ın kaldı.",
+    "generateButton": "Yapay Zeka Önerileri Oluştur",
+    "generatingButton": "Oluşturuluyor...",
+    "watchAdButton": "Token Kazanmak İçin Reklam İzle",
+    "earnedAlert": {
+      "title": "2 token kazanıldı!",
+      "message": "Artık yapay zeka önerileri oluşturabilirsin."
+    },
+    "earn": {
+      "emptyTitle": "Tokenin bitti",
+      "lowTitle": "Tokenin azalıyor",
+      "buyCta": "Token paketlerine göz at"
+    }
+  },
+  "discoverItems": {
+    "back": "Geri",
+    "subtitle": "Beğendiklerini seç, sonra rastgele biri için çevir.",
+    "searchPlaceholder": "Bu listede ara…",
+    "loading": "Yükleniyor...",
+    "tryAgain": "Tekrar Dene",
+    "selectedInfo": "<bold>{{selected}}</bold> seçili • {{shown}} gösteriliyor / {{total}}",
+    "all": "Tümü",
+    "reset": "Sıfırla",
+    "noResults": "Sonuç yok",
+    "tryDifferentSearch": "Farklı bir arama dene.",
+    "optionsSelected_one": "<bold>{{count}}</bold> seçenek seçildi",
+    "optionsSelected_other": "<bold>{{count}}</bold> seçenek seçildi",
+    "readyToSpin": "Çevirmeye hazır!",
+    "spin": "🎯  Çevir",
+    "defaultTitle": "Keşfet",
+    "suffix": {
+      "movies": "Filmleri",
+      "series": "Dizileri",
+      "tracks": "Parçaları",
+      "books": "Kitapları",
+      "games": "Oyunları"
+    },
+    "errors": {
+      "missingGenre": "Geçersiz kategori seçildi. Lütfen geri dönüp tekrar dene.",
+      "parseFailed": "Bir şeyler ters gitti. Lütfen tekrar dene.",
+      "genreNotFound": "Kategori bulunamadı. Lütfen geri dönüp kategoriyi tekrar seç.",
+      "noGenreIdSeries": "Diziler için tür kimliği bulunamadı. Lütfen geri dönüp bir kategori seç.",
+      "noResultsFor": "\"{{genre}}\" için sonuç bulunamadı. Farklı bir tür dene.",
+      "noResultsForSimple": "\"{{genre}}\" için sonuç bulunamadı.",
+      "noGamesFor": "\"{{genre}}\" için oyun bulunamadı. Farklı bir tür dene.",
+      "noGenreIdMovies": "Filmler için tür kimliği bulunamadı. Lütfen geri dönüp bir kategori seç.",
+      "noMoviesFor": "\"{{genre}}\" için film bulunamadı. Farklı bir tür dene.",
+      "noTracksFor": "\"{{genre}}\" için parça bulunamadı. Farklı bir tür dene.",
+      "noBooksFor": "\"{{genre}}\" için kitap bulunamadı. Farklı bir tür dene.",
+      "generalError": "Bir şeyler ters gitti. Bağlantını kontrol edip tekrar dene."
+    }
+  },
+  "wheelDetail": {
+    "title": "Çark Detay Ekranı"
+  },
+  "wheelResult": {
+    "tags": {
+      "movie": "Film",
+      "series": "Dizi",
+      "music": "Müzik",
+      "book": "Kitap"
+    },
+    "extra": {
+      "year": "Yıl",
+      "score": "Puan",
+      "runtime": "Süre",
+      "minutes_one": "{{count}} dk",
+      "minutes_other": "{{count}} dk",
+      "language": "Dil",
+      "source": "Kaynak",
+      "studioNetwork": "Stüdyo / Kanal",
+      "network": "Kanal",
+      "country": "Ülke",
+      "mainIngredients": "Ana malzemeler",
+      "recipeVideo": "Tarif videosu",
+      "youtube": "YouTube",
+      "platform": "Platform",
+      "genre": "Tür",
+      "developer": "Geliştirici",
+      "publisher": "Yayıncı",
+      "released": "Yayın Tarihi",
+      "album": "Albüm",
+      "listeners": "Dinleyici",
+      "playCount": "Çalınma Sayısı",
+      "author": "Yazar",
+      "pages": "Sayfa",
+      "rating": "Puan"
+    },
+    "poweredBy": {
+      "tmdb": "TMDB tarafından desteklenmektedir",
+      "tvdb": "TheTVDB tarafından desteklenmektedir",
+      "mealdb": "TheMealDB tarafından desteklenmektedir",
+      "freeToGame": "FreeToGame tarafından desteklenmektedir",
+      "lastfm": "Last.fm tarafından desteklenmektedir",
+      "googleBooks": "Google Books tarafından desteklenmektedir"
+    },
+    "viewOn": {
+      "tmdb": "TMDB'de görüntüle",
+      "tvdb": "TheTVDB'de görüntüle",
+      "fullRecipe": "Tarifin tamamını görüntüle",
+      "playNow": "Şimdi oyna",
+      "lastfm": "Last.fm'de aç",
+      "googleBooks": "Google Books'ta görüntüle"
+    },
+    "about": {
+      "movie": "BU FİLM HAKKINDA",
+      "series": "BU DİZİ HAKKINDA",
+      "dish": "BU YEMEK HAKKINDA",
+      "track": "BU PARÇA HAKKINDA",
+      "book": "BU KİTAP HAKKINDA",
+      "game": "BU OYUN HAKKINDA"
+    },
+    "showLess": "Daha az göster",
+    "readMore": "Devamını oku",
+    "viewSource": "Kaynağı görüntüle",
+    "empty": {
+      "title": "Henüz sonuç yok",
+      "text": "Burada bir sonuç görmek için önce çarkı çevir.",
+      "goToSpin": "Çevirme Ekranına Git"
+    },
+    "wheelHasDecided": "ÇARK KARARINI VERDİ",
+    "copied": "Kopyalandı!",
+    "copy": "Kopyala",
+    "saved": "Kaydedildi",
+    "optsCount_one": "{{count}} seçenek",
+    "optsCount_other": "{{count}} seçenek",
+    "otherOptionsTitle": "Kazanamayan diğer seçenekler",
+    "moreOptions_one": "+{{count}} tane daha",
+    "moreOptions_other": "+{{count}} tane daha",
+    "spinAgain": "🎯  Tekrar Çevir",
+    "history": "Geçmiş",
+    "newWheel": "Yeni Çark",
+    "home": "Ana Sayfa"
+  },
+  "wheelSpin": {
+    "eyebrow": "ÇEVİRME MODU",
+    "ready": "HAZIR",
+    "live": "CANLI",
+    "untitledWheel": "İsimsiz Çark",
+    "subtitle": "<bold>Şimdi Çevir</bold>'e dokun, çark senin için son kararı versin.",
+    "includedOptions": "Dahil Edilen Seçenekler",
+    "optionsTotal_one": "{{count}} toplam",
+    "optionsTotal_other": "{{count}} toplam",
+    "showLess": "Daha az göster",
+    "showMore_one": "+{{count}} tane daha — tümünü gör",
+    "showMore_other": "+{{count}} tane daha — tümünü gör",
+    "spinning": "Çevriliyor...",
+    "spinNow": "Şimdi Çevir",
+    "saveWheel": "Bu Çarkı Kaydet",
+    "backToEdit": "Düzenlemeye Dön",
+    "themeButton": "Çark teması",
+    "alerts": {
+      "ok": "Tamam",
+      "invalidWheel": {
+        "title": "Geçersiz çark",
+        "message": "Lütfen en az 2 dolu seçenek ekle."
+      },
+      "titleRequired": {
+        "title": "Başlık gerekli",
+        "message": "Kaydetmeden önce çarkına bir başlık ver. Geri dönüp düzenle."
+      },
+      "saved": {
+        "title": "Kaydedildi ✓",
+        "message": "\"{{title}}\" kayıtlı çarklar listesine eklendi."
+      }
+    }
+  },
+  "wheelThemes": {
+    "back": "Geri",
+    "title": "Çark temaları",
+    "subtitle": "Tokenla aç, kalıcı olarak senin olsun.",
+    "names": {
+      "classic": "Klasik",
+      "sunset": "Gün Batımı",
+      "ocean": "Okyanus",
+      "forest": "Orman",
+      "candy": "Şeker",
+      "neon": "Neon",
+      "gold": "Altın"
+    },
+    "owned": "Sende",
+    "locked": "Kilitli",
+    "selected": "Seçili",
+    "use": "Kullan",
+    "cancel": "Vazgeç",
+    "getTokens": "Token kazan",
+    "notEnough": {
+      "title": "Yeterli token yok",
+      "message": "{{name}} için {{price}} token gerekiyor. Şu an {{tokens}} tokenin var."
+    },
+    "confirm": {
+      "message": "{{price}} token harcayarak bu temayı kalıcı olarak açmak istiyor musun?",
+      "action": "Aç ({{price}})"
+    }
+  },
+  "wheelCreate": {
+    "eyebrow": "ÖZEL ÇARK",
+    "heroTitle": "Çarkını\noluştur",
+    "heroSub": "2–{{max}} seçenek ekle, bir isim ver, sonra çevir.",
+    "titleLabel": "Çark Başlığı",
+    "optional": "isteğe bağlı",
+    "titlePlaceholder": "örn. Bu akşam ne yesem?",
+    "optionsLabel": "Seçenekler",
+    "moreNeeded_one": "{{count}} tane daha gerekli",
+    "moreNeeded_other": "{{count}} tane daha gerekli",
+    "readyToSpin_one": "{{count}} seçenek çevirmeye hazır",
+    "readyToSpin_other": "{{count}} seçenek çevirmeye hazır",
+    "add": "Ekle",
+    "optionPlaceholder": "Seçenek {{index}}...",
+    "addAnother": "Başka bir seçenek ekle",
+    "maxLimit": "Maks {{max}}",
+    "optionsReady_one": "{{count}} seçenek hazır",
+    "optionsReady_other": "{{count}} seçenek hazır",
+    "needAtLeastTwo": "En az 2 gerekli",
+    "spinNow": "Şimdi Çevir",
+    "addOptionsCta": "Seçenek ekle",
+    "templates": {
+      "blank": {
+        "title": "Boş"
+      },
+      "yesNo": {
+        "title": "Evet / Hayır",
+        "options": "Evet,Hayır"
+      },
+      "food": {
+        "title": "Ne yesem?",
+        "options": "Pizza,Burger,Döner,Lahmacun,Makarna,Sushi"
+      },
+      "activity": {
+        "title": "Ne yapsak?",
+        "options": "Sinema,Yürüyüş,Kafe,Oyun gecesi,Evde kal"
+      },
+      "movie": {
+        "title": "Film türü",
+        "options": "Aksiyon,Komedi,Korku,Dram,Bilim kurgu"
+      },
+      "dice": {
+        "title": "Zar",
+        "options": "1,2,3,4,5,6"
+      }
+    },
+    "alerts": {
+      "ok": "Tamam",
+      "notEnough": {
+        "title": "Yeterli seçenek yok",
+        "message": "Çarkı çevirmek için en az 2 seçenek ekle."
+      },
+      "maxReached": {
+        "title": "Maksimuma ulaşıldı",
+        "message": "En fazla {{max}} seçenek ekleyebilirsin."
+      }
+    }
+  },
+  "aiResult": {
+    "emptyTitle": "Henüz yapay zeka sonucu yok",
+    "emptyText": "Burada bir sonuç görmek için önce öneriler oluştur.",
+    "goToAI": "Yapay Zekaya Git",
+    "eyebrow": "YAPAY ZEKA SONUCU",
+    "promptLabel": "İstem: {{prompt}}",
+    "noPrompt": "İstem verilmedi",
+    "footerTitle": "Sonraki adım",
+    "footerText": "Bu önerileri bir çarka dönüştürebilir veya yapay zeka geçmişini inceleyebilirsin.",
+    "createWheelButton": "Önerilerden Çark Oluştur",
+    "openHistoryButton": "Yapay Zeka Geçmişini Aç",
+    "backButton": "Yapay Zekaya Dön"
+  },
+  "aiHistory": {
+    "eyebrow": "YAPAY ZEKA GEÇMİŞİ",
+    "title": "Geçmiş yapay zeka oturumları",
+    "subtitle": "Önceki istemlerin ve oluşturulan öneri setlerin burada saklanır.",
+    "clearButton": "Yapay Zeka Geçmişini Temizle",
+    "promptLabel": "İstem: {{prompt}}",
+    "noPrompt": "İstem yok",
+    "createWheelButton": "Bundan Çark Oluştur",
+    "emptyTitle": "Henüz yapay zeka geçmişi yok",
+    "emptyText": "Yapay zeka önerileri oluştur, otomatik olarak burada görünecekler.",
+    "loadingTitle": "Yapay zeka geçmişi yükleniyor...",
+    "clearAlert": {
+      "title": "Yapay Zeka Geçmişini Temizle",
+      "message": "Tüm önceki yapay zeka oturumlarını kaldır?",
+      "cancel": "Vazgeç",
+      "confirm": "Temizle"
+    }
+  },
+  "tokens": {
+    "back": "Geri",
+    "emptyBanner": "Hiç token'ın kalmadı. Aşağıdan bir reklam izleyerek 2 token kazan ve yapay zekayı kullanmaya devam et.",
+    "heroLabel": "BAKİYEN",
+    "heroSub_zero": "Token yok — devam etmek için reklam izle",
+    "heroSub_one": "Sadece 1 token kaldı!",
+    "heroSub_other": "{{count}} token mevcut",
+    "progressHint": "Her yapay zeka önerisi 1 token'a mal olur",
+    "sections": {
+      "removeAds": "REKLAMLARI KALDIR",
+      "earnTokens": "TOKEN KAZAN",
+      "buyTokens": "TOKEN SATIN AL"
+    },
+    "removeAds": {
+      "title": "Tüm Reklamları Kaldır",
+      "subtitle": "Tek seferlik satın alma · Sonsuza kadar",
+      "defaultPrice": "$2.99",
+      "features": {
+        "noAds": "Artık hiç reklam yok",
+        "bonus": "Anında +10 bonus token",
+        "support": "Geliştiriciyi destekle"
+      }
+    },
+    "adsRemovedBanner": "Reklamlar kaldırıldı — desteğin için teşekkürler!",
+    "watchAd": {
+      "title": "Kısa bir video izle",
+      "loading": "Reklam yükleniyor...",
+      "subtitle": "~30 saniye · Anında 2 token kazan",
+      "reward": "+2 🪙"
+    },
+    "earnedAlert": {
+      "title": "🎉 +2 Token!",
+      "message": "Token'lar bakiyene eklendi."
+    },
+    "buy": {
+      "tokensLabel": "token",
+      "popularBadge": "EN İYİ DEĞER"
+    },
+    "restore": "Satın Alımları Geri Yükle",
+    "info": "Token'lar yalnızca yapay zeka önerileri için kullanılır. Çarkı çevirmek her zaman ücretsizdir."
+  },
+  "ads": {
+    "rewarded": {
+      "button": "Reklam izle +{{amount}} token",
+      "notReadyTitle": "Reklam hazır değil",
+      "notReadyMessage": "Şu an gösterilecek reklam yok. Biraz sonra tekrar dene."
+    }
+  },
+  "history": {
+    "eyebrow": "GEÇMİŞ",
+    "title": "Karar zaman çizelgen",
+    "subtitle": "Geçmişteki tüm çevirmeler ve yapay zeka oturumları kaynağa ve zamana göre gruplandı.",
+    "categories": {
+      "custom": "Özel Çarklar",
+      "preset": "Hazır Çarklar",
+      "ai": "Yapay Zeka ile Oluşturulan"
+    },
+    "timeGroups": {
+      "Today": "Bugün",
+      "Yesterday": "Dün",
+      "This Week": "Bu Hafta",
+      "Older": "Daha Eski"
+    },
+    "clear": "Temizle",
+    "loading": "Yükleniyor...",
+    "spinAgain": "Tekrar Çevir",
+    "aiSuggestionChip": "Yapay Zeka Önerisi",
+    "aiWheelSpinChip": "Yapay Zeka Çark Çevirmesi",
+    "createWheelFromThis": "Bundan Çark Oluştur",
+    "empty": {
+      "titles": {
+        "custom": "Henüz özel çark yok",
+        "preset": "Henüz hazır çark yok",
+        "ai": "Henüz yapay zeka içeriği yok"
+      },
+      "aiText": "Öneriler oluşturmak için Yapay Zeka sekmesini kullan. Burada görünecekler.",
+      "defaultText": "Bu kategoriye ait çevirmeler burada görünecek."
+    },
+    "alerts": {
+      "deleteEntryTitle": "Kaydı sil",
+      "deleteEntryMessage": "Bu geçmiş öğesini kaldır?",
+      "cancel": "Vazgeç",
+      "delete": "Sil",
+      "clearAiTitle": "Yapay zeka geçmişini temizle",
+      "clearAllTitle": "Tüm geçmişi temizle",
+      "clearMessage": "Bu, bu kategorideki her şeyi kaldıracak. Devam edilsin mi?",
+      "clearConfirm": "Temizle"
+    }
+  },
+  "settings": {
+    "eyebrow": "AYARLAR",
+    "title": "Deneyimini\nyönet",
+    "sections": {
+      "premium": "PREMIUM",
+      "preferences": "TERCİHLER",
+      "data": "VERİ & DEPOLAMA",
+      "support": "DESTEK",
+      "about": "HAKKINDA",
+      "attributions": "ATIFLAR",
+      "language": "DİL"
+    },
+    "premium": {
+      "adsRemoved": {
+        "title": "Reklamlar Kaldırıldı",
+        "subtitle": "Desteğin için teşekkürler!"
+      },
+      "removeAds": {
+        "title": "Reklamları Kaldır",
+        "subtitlePrice": "Tek seferlik satın alma · {{price}}",
+        "subtitleDefault": "Tek seferlik satın alma · Sonsuza kadar"
+      },
+      "restore": {
+        "title": "Satın Alımları Geri Yükle",
+        "subtitle": "Daha önce satın aldın mı? Buradan geri yükle"
+      }
+    },
+    "preferences": {
+      "haptics": {
+        "title": "Titreşim Geri Bildirimi",
+        "subtitle": "Çevirme ve etkileşimlerde titreşim"
+      },
+      "soundEffects": {
+        "title": "Ses Efektleri",
+        "subtitle": "Çark çevirirken ve turnuva kazanınca ses çal"
+      },
+      "notifications": {
+        "title": "Günlük Hatırlatma",
+        "subtitle": "Her gün saat 19:00'da bir hatırlatma gönder"
+      },
+      "enableNotifications": {
+        "title": "Bildirimleri Etkinleştir",
+        "subtitle": "Hatırlatmalara izin vermek için sistem ayarlarını aç"
+      },
+      "saveHistory": {
+        "title": "Çevirme Geçmişini Kaydet",
+        "subtitle": "Her çevirmeden sonra sonuçları kaydet"
+      },
+      "autoSaveAI": {
+        "title": "Yapay Zeka Oturumlarını Otomatik Kaydet",
+        "subtitle": "Yapay zeka önerilerini geçmişe kaydet"
+      },
+      "resultAnimation": {
+        "title": "Sonuç Animasyonu",
+        "subtitle": "Sonuç ekranında kazanan animasyonunu göster"
+      }
+    },
+    "data": {
+      "clearWheelHistory": {
+        "title": "Çark Geçmişini Temizle",
+        "subtitle": "Geçmiş tüm çevirme sonuçlarını sil"
+      },
+      "clearAIHistory": {
+        "title": "Yapay Zeka Geçmişini Temizle",
+        "subtitle": "Geçmiş tüm yapay zeka oturumlarını sil"
+      },
+      "clearSavedWheels": {
+        "title": "Kayıtlı Çarkları Temizle",
+        "subtitle": "Tüm kayıtlı çarklarını sil"
+      },
+      "clearAll": {
+        "title": "Tüm Verileri Temizle",
+        "subtitle": "Her şeyi fabrika ayarlarına sıfırla"
+      }
+    },
+    "support": {
+      "rateApp": {
+        "title": "Uygulamayı Değerlendir",
+        "subtitle": "Bir değerlendirmeyle büyümemize yardımcı ol"
+      },
+      "trySnapzia": {
+        "title": "Snapzia'yı Dene",
+        "subtitle": "Ekran görüntüsü düzenleyici uygulamamız — göz at"
+      },
+      "contact": {
+        "title": "Bize Ulaş",
+        "subtitle": "Geri bildirim gönder veya bir sorun bildir"
+      },
+      "privacyPolicy": {
+        "title": "Gizlilik Politikası",
+        "subtitle": "Gizlilik politikamızı oku"
+      }
+    },
+    "about": {
+      "appName": "Uygulama Adı",
+      "version": "Sürüm",
+      "developer": "Geliştirici"
+    },
+    "attributions": {
+      "rowTitle": "Kaynaklar",
+      "rowSubtitle": "Verilerin nereden geldiğini gör",
+      "tvMovies": "Dizi & Film",
+      "tvMoviesValue": "TheTVDB tarafından desteklenmektedir",
+      "music": "Müzik",
+      "musicValue": "Last.fm tarafından desteklenmektedir",
+      "movies": "Filmler",
+      "moviesValue": "TMDB tarafından desteklenmektedir",
+      "games": "Oyunlar",
+      "gamesValue": "FreeToGame tarafından desteklenmektedir",
+      "food": "Yemek",
+      "foodValue": "TheMealDB tarafından desteklenmektedir"
+    },
+    "footer": "WaveForge tarafından ❤️ ile yapıldı",
+    "alerts": {
+      "cancel": "Vazgeç",
+      "clear": "Temizle",
+      "clearEverything": "Her Şeyi Temizle",
+      "done": "Tamam",
+      "clearWheelHistory": {
+        "title": "Çark Geçmişini Temizle",
+        "message": "Geçmiş tüm çevirme sonuçların kalıcı olarak silinecek."
+      },
+      "clearAIHistory": {
+        "title": "Yapay Zeka Geçmişini Temizle",
+        "message": "Geçmiş tüm yapay zeka oturumların kalıcı olarak silinecek."
+      },
+      "clearSavedWheels": {
+        "title": "Kayıtlı Çarkları Temizle",
+        "message": "Tüm kayıtlı çarkların kalıcı olarak silinecek."
+      },
+      "clearAll": {
+        "title": "Tüm Verileri Temizle",
+        "message": "Bu işlem çark geçmişini, yapay zeka geçmişini, kayıtlı çarkları siler ve ayarları sıfırlar. Bu işlem geri alınamaz."
+      },
+      "doneMessages": {
+        "wheelHistoryCleared": "Çark geçmişi temizlendi.",
+        "aiHistoryCleared": "Yapay zeka geçmişi temizlendi.",
+        "savedWheelsCleared": "Kayıtlı çarklar temizlendi.",
+        "allCleared": "Tüm veriler temizlendi ve ayarlar sıfırlandı."
+      },
+      "notificationsDisabled": {
+        "title": "Bildirimler kapalı",
+        "message": "Günlük hatırlatmalar almak için lütfen sistem ayarlarından bildirimleri etkinleştir.",
+        "openSettings": "Ayarları Aç",
+        "ok": "Tamam"
+      }
+    },
+    "language": {
+      "rowTitle": "Uygulama Dili",
+      "names": {
+        "tr": "Türkçe",
+        "en": "İngilizce",
+        "fr": "Fransızca",
+        "de": "Almanca",
+        "it": "İtalyanca",
+        "es": "İspanyolca",
+        "pt": "Portekizce (Brezilya)",
+        "ru": "Rusça",
+        "id": "Endonezce",
+        "ja": "Japonca",
+        "ko": "Korece"
+      }
+    }
+  },
+  "discoverCategory": {
+    "back": "Keşfet",
+    "loadingText": "Yükleniyor...",
+    "tapToBrowse": "Gözatmak için dokun",
+    "emptyTitle": "Sonuç yok",
+    "emptyText": "\"{{query}}\" için eşleşme yok.",
+    "searchPlaceholder": {
+      "seriesGenres": "Dizi türlerinde ara…",
+      "movieGenres": "Film türlerinde ara…",
+      "cuisines": "Mutfaklarda & kategorilerde ara…",
+      "gameGenres": "Oyun türlerinde ara…",
+      "activityTypes": "Aktivite türlerinde ara…",
+      "musicGenres": "Müzik türlerinde ara…",
+      "bookGenres": "Kitap türlerinde ara…",
+      "default": "Ara…"
+    },
+    "segment": {
+      "series": "Diziler",
+      "movies": "Filmler"
+    },
+    "config": {
+      "shows": {
+        "eyebrow": "DİZİ & FİLM",
+        "title": "Bir tür seç",
+        "subtitle": "Bir tür seç, favorilerini seç ve çevir."
+      },
+      "food": {
+        "eyebrow": "YEMEK",
+        "title": "Ne canın çekiyor?",
+        "subtitle": "Çarkını oluşturmak için bir mutfak veya kategori seç."
+      },
+      "activities": {
+        "eyebrow": "AKTİVİTELER",
+        "title": "Bir tarz seç",
+        "subtitle": "Bir kategori seç, çark kararını versin."
+      },
+      "games": {
+        "eyebrow": "OYUNLAR",
+        "title": "Bir tür seç",
+        "subtitle": "Bir tür seç ve oyun çarkı oluştur."
+      },
+      "music": {
+        "eyebrow": "MÜZİK",
+        "title": "Bir tür seç",
+        "subtitle": "Bir müzik türü seç ve çalma listesi çarkı oluştur."
+      },
+      "books": {
+        "eyebrow": "KİTAPLAR",
+        "title": "Bir tür seç",
+        "subtitle": "Bir kitap türü seç, favorilerini seç ve çevir."
+      },
+      "default": {
+        "eyebrow": "KEŞFET",
+        "title": "Bir tür seç",
+        "subtitle": "Bir kategori seç."
+      }
+    },
+    "sections": {
+      "shows": {
+        "seriesTitle": "Dizi türleri",
+        "moviesTitle": "Film türleri",
+        "seriesSubtitle": "Türe göre dizi keşfet.",
+        "moviesSubtitle": "Türe göre film keşfet."
+      },
+      "food": {
+        "areasEyebrow": "MEALDB",
+        "areasTitle": "Mutfaklar",
+        "areasSubtitle": "Bir bölge seç",
+        "categoriesEyebrow": "MEALDB",
+        "categoriesTitle": "Kategoriler",
+        "categoriesSubtitle": "Bir kategori seç"
+      },
+      "activities": {
+        "eyebrow": "FİKİRLER",
+        "title": "Aktivite türleri",
+        "subtitle": "Bir tarz seç"
+      },
+      "games": {
+        "eyebrow": "ÜCRETSİZ OYNANABİLİR",
+        "title": "Oyun türleri",
+        "subtitle": "Bir tür seç"
+      },
+      "music": {
+        "eyebrow": "LAST.FM",
+        "title": "Müzik türleri",
+        "subtitle": "Bir tür seç"
+      },
+      "books": {
+        "eyebrow": "GOOGLE BOOKS",
+        "title": "Kitap türleri",
+        "subtitle": "Bir tür seç"
+      }
+    },
+    "itemSubtitle": {
+      "series": "Dizi",
+      "cuisine": "Mutfak",
+      "category": "Kategori",
+      "freeToPlay": "Ücretsiz oynanabilir",
+      "genre": "Tür"
+    },
+    "itemTitleSuffix": {
+      "series": "{{name}} Dizileri",
+      "movies": "{{name}} Filmleri",
+      "books": "{{name}} Kitapları"
+    },
+    "activities": {
+      "outdoor": {
+        "title": "Dış Mekan",
+        "description": "Parklar, yürüyüş, bisiklet ve daha fazlası.",
+        "options": [
+          "Parka git",
+          "Bisiklete bin",
+          "Yürüyüşe çık",
+          "Piknik yap",
+          "Fotoğraf çek",
+          "Koşuya çık"
+        ]
+      },
+      "indoor": {
+        "title": "İç Mekan",
+        "description": "Evde yapabileceğin eğlenceli şeyler.",
+        "options": [
+          "Film izle",
+          "Kitap oku",
+          "Oyun oyna",
+          "Bir şeyler pişir",
+          "Müzik dinle",
+          "Çiz veya boya yap",
+          "Podcast dinle"
+        ]
+      },
+      "social": {
+        "title": "Sosyal",
+        "description": "Arkadaşlarla yapılacak şeyler.",
+        "options": [
+          "Kafeye git",
+          "Sinemaya git",
+          "Bowling",
+          "Kaçış odası",
+          "Akşam yemeği ye",
+          "Kampa git"
+        ]
+      },
+      "creative": {
+        "title": "Yaratıcı",
+        "description": "Yaratıcı ve üretken aktiviteler.",
+        "options": [
+          "Bir şeyler yaz",
+          "Enstrüman çal",
+          "Fotoğraf düzenle",
+          "Video çek",
+          "Resim yap",
+          "El işi yap"
+        ]
+      },
+      "wellness": {
+        "title": "Wellness",
+        "description": "Kendine iyi bak.",
+        "options": [
+          "Yoga yap",
+          "Meditasyon yap",
+          "Kestir",
+          "Banyo yap",
+          "Günlük yaz",
+          "Spor yap"
+        ]
+      }
+    }
+  },
+  "tournamentList": {
+    "title": "Turnuvalar",
+    "subtitle": "Eleye eleye şampiyonunu bul",
+    "filters": {
+      "all": "Tümü",
+      "film": "Film",
+      "oyun": "Oyun",
+      "yemek": "Yemek"
+    },
+    "emptyText": "Bu kategoride henüz turnuva yok.",
+    "alerts": {
+      "notEnoughData": {
+        "title": "Turnuva başlatılamadı",
+        "message": "Bu kategori için yeterli içerik bulunamadı ({{count}} sonuç). Lütfen tekrar dene veya başka bir kategori seç."
+      }
+    }
+  },
+  "tournamentPlay": {
+    "roundNames": {
+      "final": "Final",
+      "semiFinal": "Yarı Final",
+      "quarterFinal": "Çeyrek Final",
+      "topN": "Son {{count}}"
+    },
+    "appLabel": "TURNUVA",
+    "matchLabel": "{{number}}. Eşleşme",
+    "matchLabelMuted": "/ {{total}}",
+    "championLabel": "🏆 Şampiyonun",
+    "backToTournaments": "Turnuvalara Dön",
+    "notFound": "Turnuva bulunamadı",
+    "goBack": "Geri Dön"
+  },
+  "contact": {
+    "backToSettings": "Ayarlar",
+    "topics": {
+      "bug": "Hata Bildirimi",
+      "feature": "Özellik İsteği",
+      "general": "Genel Geri Bildirim",
+      "other": "Diğer"
+    },
+    "errorBanner": {
+      "title": "Gönderilemedi",
+      "text": "Bir şeyler ters gitti. Lütfen tekrar dene."
+    },
+    "header": {
+      "title": "Bize Ulaş",
+      "subtitle": "Bir hata, fikir mi var yoksa sadece merhaba mı demek istiyorsun? Her mesajı okuyoruz."
+    },
+    "topicLabel": "Konu",
+    "email": {
+      "label": "E-posta adresin (isteğe bağlı)",
+      "hint": "Sadece yanıt istiyorsan gerekli."
+    },
+    "message": {
+      "label": "Mesaj",
+      "placeholder": "Sorununu, fikrini veya geri bildirimini anlat...",
+      "charCount": "{{count}} karakter"
+    },
+    "send": "Mesaj Gönder",
+    "sending": "Gönderiliyor...",
+    "footerNote": "Formspree tarafından desteklenmektedir · Mesajın doğrudan ekibimize ulaşır.",
+    "success": {
+      "title": "Mesaj Gönderildi!",
+      "subtitle": "Bize ulaştığın için teşekkürler. Her mesajı okuyoruz ve en kısa sürede sana geri döneceğiz.",
+      "backButton": "Ayarlara Dön",
+      "sendAnother": "Başka Bir Mesaj Gönder"
+    }
+  },
+  "tournamentCategories": {
+    "mcu": {
+      "title": "En İyi Marvel Filmi",
+      "subtitle": "Marvel evreninden şampiyonunu seç"
+    },
+    "disney": {
+      "title": "En İyi Disney Filmi",
+      "subtitle": "Sihirli dünyadan favorini seç"
+    },
+    "pixar": {
+      "title": "En İyi Pixar Filmi",
+      "subtitle": "Animasyon klasiklerinden birini seç"
+    },
+    "star-wars": {
+      "title": "Star Wars Turnuvası",
+      "subtitle": "Efsane serinin en iyisini seç"
+    },
+    "harry-potter": {
+      "title": "Harry Potter Turnuvası",
+      "subtitle": "Büyücülük dünyasından favorini seç"
+    },
+    "horror": {
+      "title": "En İyi Korku Filmi",
+      "subtitle": "Seni en çok korkutanı seç"
+    },
+    "action": {
+      "title": "En İyi Aksiyon Filmi",
+      "subtitle": "Nefes kesen sahnelerden birini seç"
+    },
+    "sci-fi": {
+      "title": "En İyi Bilim Kurgu Filmi",
+      "subtitle": "Geleceğin en iyisini seç"
+    },
+    "cuisine-italian": {
+      "title": "En İyi İtalyan Lezzeti",
+      "subtitle": "İtalyan mutfağından favorini seç"
+    },
+    "cuisine-turkish": {
+      "title": "En İyi Türk Lezzeti",
+      "subtitle": "Türk mutfağından favorini seç"
+    },
+    "cuisine-usa": {
+      "title": "En İyi Amerikan Lezzeti",
+      "subtitle": "ABD mutfağından favorini seç"
+    },
+    "cuisine-french": {
+      "title": "En İyi Fransız Lezzeti",
+      "subtitle": "Fransız mutfağından favorini seç"
+    },
+    "cuisine-mexican": {
+      "title": "En İyi Meksika Lezzeti",
+      "subtitle": "Meksika mutfağından favorini seç"
+    },
+    "cuisine-indian": {
+      "title": "En İyi Hint Lezzeti",
+      "subtitle": "Hint mutfağından favorini seç"
+    },
+    "game-all-time": {
+      "title": "Tüm Zamanların En İyi Oyunu",
+      "subtitle": "64 efsane oyun, tek şampiyon"
+    },
+    "game-mmorpg": {
+      "title": "MMORPG",
+      "subtitle": "Devasa online dünyalarda savaş"
+    },
+    "game-shooter": {
+      "title": "Nişancı",
+      "subtitle": "En iyi FPS/TPS oyunu hangisi?"
+    },
+    "game-battle-royale": {
+      "title": "Battle Royale",
+      "subtitle": "Son ayakta kalan kazanır"
+    },
+    "game-racing": {
+      "title": "Yarış",
+      "subtitle": "Gaza bas, en iyisini seç"
+    },
+    "game-strategy": {
+      "title": "Strateji",
+      "subtitle": "Zekâ oyunlarının şampiyonu"
+    },
+    "game-fighting": {
+      "title": "Dövüş",
+      "subtitle": "Ringde kim kazanır?"
+    },
+    "game-action-rpg": {
+      "title": "Aksiyon RPG",
+      "subtitle": "Karakterini geliştir, savaş"
+    },
+    "game-sandbox": {
+      "title": "Sandbox",
+      "subtitle": "Sınırsız dünyalarda özgürlük"
+    }
+  },
+  "notifications": {
+    "dailyReminder": {
+      "title": "Karar veremiyor musun?",
+      "body": "DeciSpin ile hemen karar ver!"
+    }
+  }
+}

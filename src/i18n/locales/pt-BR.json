@@ -1,0 +1,1135 @@
+{
+  "common": {
+    "seeAll": "Ver tudo",
+    "manage": "Gerenciar",
+    "options_one": "{{count}} opção",
+    "options_many": "{{count}} opções",
+    "options_other": "{{count}} opções"
+  },
+  "tabs": {
+    "home": "Início",
+    "discover": "Descobrir",
+    "history": "Histórico",
+    "settings": "Ajustes"
+  },
+  "greeting": {
+    "morning": "☀️  Bom dia",
+    "afternoon": "🌤  Boa tarde",
+    "evening": "🌙  Boa noite",
+    "night": "🌃  Boa madrugada"
+  },
+  "home": {
+    "title": "O que vamos\ndecidir hoje?",
+    "chip": {
+      "spin": "Girar a roleta",
+      "ai": "Com IA",
+      "save": "Salvar e reutilizar"
+    },
+    "tokenChipLabel": "tokens",
+    "hero": {
+      "wheelTitle": "Roleta",
+      "wheelText": "Crie uma roleta de decisão personalizada e gire na hora.",
+      "wheelAction": "Criar agora",
+      "aiTitle": "IA",
+      "aiText": "Receba sugestões mais inteligentes quando não conseguir decidir.",
+      "aiAction": "Abrir IA"
+    },
+    "tournament": {
+      "title": "Torneio",
+      "text": "Elimine frente a frente até restar um campeão."
+    },
+    "presetSection": {
+      "title": "Roletas prontas",
+      "subtitle": "Comece rápido com categorias prontas"
+    },
+    "savedSection": {
+      "title": "Roletas salvas",
+      "subtitle": "Reutilize rapidamente suas roletas mais comuns",
+      "emptyTitle": "Nenhuma roleta salva ainda",
+      "emptySubtitle": "Crie uma roleta e salve para vê-la aqui"
+    },
+    "recent": {
+      "title": "Atividade recente",
+      "text": "Os resultados das suas últimas roletas e as sugestões da IA aparecerão aqui conforme o app crescer.",
+      "button": "Abrir histórico"
+    }
+  },
+  "quickWheels": {
+    "subtitle": "Toque e gire na hora",
+    "yesNo": {
+      "title": "Sim ou Não",
+      "subtitle": "Vai ser Sim?",
+      "options": [
+        "Sim",
+        "Não",
+        "Não",
+        "Sim",
+        "Não",
+        "Sim",
+        "Sim",
+        "Não",
+        "Sim",
+        "Não",
+        "Não",
+        "Sim"
+      ]
+    },
+    "whatToEat": {
+      "title": "O que comer?",
+      "subtitle": "Com fome? Gire!",
+      "options": [
+        "🍕 Pizza",
+        "🍔 Hambúrguer",
+        "🌮 Tacos",
+        "🍣 Sushi",
+        "🍝 Macarrão",
+        "🍜 Lámen",
+        "🥙 Kebab",
+        "🍛 Curry",
+        "🥗 Salada",
+        "🥩 Churrasco",
+        "🍗 Frango",
+        "🍟 Batata frita"
+      ]
+    },
+    "truthOrDare": {
+      "title": "Verdade ou Desafio",
+      "subtitle": "Escolha seu destino",
+      "options": [
+        "Verdade",
+        "Desafio",
+        "Desafio",
+        "Verdade",
+        "Verdade",
+        "Desafio",
+        "Verdade",
+        "Desafio",
+        "Desafio",
+        "Verdade",
+        "Desafio",
+        "Verdade"
+      ]
+    },
+    "halloween": {
+      "title": "Filme de Halloween",
+      "subtitle": "Noite de filme de terror"
+    },
+    "dice": {
+      "title": "Rolar o dado",
+      "subtitle": "Tente a sorte"
+    },
+    "rockPaperScissors": {
+      "title": "Pedra, Papel e Tesoura",
+      "subtitle": "Quem vence?"
+    }
+  },
+  "presets": {
+    "shows": {
+      "title": "Séries e Filmes",
+      "subtitle": "Escolha algo para assistir"
+    },
+    "music": {
+      "title": "Música",
+      "subtitle": "Encontre algo para ouvir"
+    },
+    "games": {
+      "title": "Jogos",
+      "subtitle": "Escolha um jogo para jogar"
+    },
+    "books": {
+      "title": "Livros",
+      "subtitle": "Escolha algo para ler"
+    },
+    "food": {
+      "title": "Comida",
+      "subtitle": "O que devo comer?"
+    },
+    "activities": {
+      "title": "Atividades",
+      "subtitle": "Encontre algo para fazer"
+    }
+  },
+  "discover": {
+    "eyebrow": "DESCOBRIR",
+    "title": "Qual é a sua\nvontade agora?",
+    "subtitle": "Escolha uma categoria, explore as opções, monte sua roleta e gire para decidir.",
+    "quickLabel": "Giro rápido",
+    "categoriesDivider": "CATEGORIAS",
+    "browseAndSpin": "Explorar e girar",
+    "tagMore": "+mais",
+    "hint": "Não sabe o que escolher? Use a <bold>aba IA</bold> para receber sugestões personalizadas.",
+    "quickSpins": {
+      "shows": "O que assistir hoje à noite?",
+      "music": "O que ouvir?",
+      "games": "O que jogar?",
+      "books": "O que ler agora?",
+      "food": "Onde comer?",
+      "activities": "O que fazer no fim de semana?"
+    },
+    "categories": {
+      "shows": {
+        "title": "Séries",
+        "subtitle": "e Filmes",
+        "description": "Drama, suspense, comédia e muito mais. Explore os gêneros e deixe a roleta escolher o que você vai assistir.",
+        "count": "20+ gêneros",
+        "tags": [
+          "Drama",
+          "Comédia",
+          "Suspense",
+          "Ficção científica",
+          "Terror"
+        ]
+      },
+      "music": {
+        "title": "Música",
+        "subtitle": "e Artistas",
+        "description": "Descubra músicas de todos os gêneros. Escolha um estilo e gire para achar sua próxima favorita.",
+        "count": "15+ gêneros",
+        "tags": [
+          "Pop",
+          "Rock",
+          "Hip Hop",
+          "Eletrônica",
+          "Jazz"
+        ]
+      },
+      "games": {
+        "title": "Jogos",
+        "subtitle": "e Jogabilidade",
+        "description": "Jogos gratuitos de todos os gêneros. Escolha uma categoria e gire para achar seu próximo jogo.",
+        "count": "40+ gêneros",
+        "tags": [
+          "Tiro",
+          "MMORPG",
+          "Battle Royale",
+          "Estratégia",
+          "Ação"
+        ]
+      },
+      "books": {
+        "title": "Livros",
+        "subtitle": "e Leitura",
+        "description": "Ficção, suspense, ficção científica e muito mais. Explore os gêneros e deixe a roleta escolher sua próxima leitura.",
+        "count": "20+ gêneros",
+        "tags": [
+          "Ficção",
+          "Mistério",
+          "Ficção científica",
+          "Biografia",
+          "Fantasia"
+        ]
+      },
+      "food": {
+        "title": "O que",
+        "subtitle": "comer",
+        "description": "Explore cozinhas do mundo todo. Não sabe o que comer? Gire e descubra.",
+        "count": "15+ cozinhas",
+        "tags": [
+          "Italiana",
+          "Asiática",
+          "Turca",
+          "Mexicana",
+          "Fast food"
+        ]
+      },
+      "activities": {
+        "title": "Atividades",
+        "subtitle": "e Hobbies",
+        "description": "Não sabe o que fazer com seu tempo? Escolha um estilo e deixe a roleta te surpreender.",
+        "count": "5 categorias",
+        "tags": [
+          "Ao ar livre",
+          "Em casa",
+          "Social",
+          "Criativo",
+          "Bem-estar"
+        ]
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "SUGESTÕES DA IA",
+    "title": "Peça uma sugestão inteligente",
+    "subtitle": "Conte o que você precisa, escolha uma categoria e receba um conjunto de sugestões que pode virar uma roleta.",
+    "inputLabel": "Com o que você precisa de ajuda para decidir?",
+    "inputPlaceholder": "ex.: quero comer algo delicioso hoje à noite",
+    "categoryTitle": "Categoria",
+    "categories": {
+      "general": "Geral",
+      "food": "Comida",
+      "movie": "Filme",
+      "activity": "Atividade"
+    },
+    "missingInfo": {
+      "title": "Informação faltando",
+      "message": "Conte com o que você precisa de ajuda para decidir."
+    },
+    "errorTitle": "Algo deu errado",
+    "thinking": "A IA está pensando...",
+    "generateTitle": "Gerar sugestões",
+    "preparing": "Preparando as sugestões, aguarde um pouco.",
+    "footerText_zero": "Cada geração custa 1 token. Você não tem mais tokens.",
+    "footerText_one": "Cada geração custa 1 token. Você tem {{count}} token.",
+    "footerText_many": "Cada geração custa 1 token. Você tem {{count}} tokens.",
+    "footerText_other": "Cada geração custa 1 token. Você tem {{count}} tokens.",
+    "generateButton": "Gerar sugestões da IA",
+    "generatingButton": "Gerando...",
+    "watchAdButton": "Assista a um anúncio e ganhe 2 tokens",
+    "earnedAlert": {
+      "title": "Você ganhou 2 tokens!",
+      "message": "Agora você pode gerar sugestões da IA."
+    },
+    "earn": {
+      "emptyTitle": "Seus tokens acabaram",
+      "lowTitle": "Seus tokens estão acabando",
+      "buyCta": "Ver pacotes de tokens"
+    }
+  },
+  "discoverItems": {
+    "back": "Voltar",
+    "subtitle": "Escolha seus favoritos e depois gire para sortear um.",
+    "searchPlaceholder": "Pesquisar nesta lista…",
+    "loading": "Carregando...",
+    "tryAgain": "Tentar novamente",
+    "selectedInfo": "<bold>{{selected}}</bold> selecionados • mostrando {{shown}} / {{total}}",
+    "all": "Todos",
+    "reset": "Redefinir",
+    "noResults": "Nenhum resultado",
+    "tryDifferentSearch": "Tente uma pesquisa diferente.",
+    "optionsSelected_one": "<bold>{{count}}</bold> opção selecionada",
+    "optionsSelected_many": "<bold>{{count}}</bold> opções selecionadas",
+    "optionsSelected_other": "<bold>{{count}}</bold> opções selecionadas",
+    "readyToSpin": "Pronto para girar!",
+    "spin": "🎯  Girar",
+    "defaultTitle": "Descobrir",
+    "suffix": {
+      "movies": "Filmes",
+      "series": "Séries",
+      "tracks": "Músicas",
+      "books": "Livros",
+      "games": "Jogos"
+    },
+    "errors": {
+      "missingGenre": "Categoria inválida selecionada. Volte e tente novamente.",
+      "parseFailed": "Algo deu errado. Tente novamente.",
+      "genreNotFound": "Categoria não encontrada. Volte e escolha uma categoria novamente.",
+      "noGenreIdSeries": "Nenhum ID de gênero encontrado para séries. Volte e escolha uma categoria.",
+      "noResultsFor": "Nenhum resultado encontrado para \"{{genre}}\". Tente outro gênero.",
+      "noResultsForSimple": "Nenhum resultado encontrado para \"{{genre}}\".",
+      "noGamesFor": "Nenhum jogo encontrado para \"{{genre}}\". Tente outro gênero.",
+      "noGenreIdMovies": "Nenhum ID de gênero encontrado para filmes. Volte e escolha uma categoria.",
+      "noMoviesFor": "Nenhum filme encontrado para \"{{genre}}\". Tente outro gênero.",
+      "noTracksFor": "Nenhuma música encontrada para \"{{genre}}\". Tente outro gênero.",
+      "noBooksFor": "Nenhum livro encontrado para \"{{genre}}\". Tente outro gênero.",
+      "generalError": "Algo deu errado. Verifique sua conexão e tente novamente."
+    }
+  },
+  "wheelDetail": {
+    "title": "Tela de detalhes da roleta"
+  },
+  "wheelResult": {
+    "tags": {
+      "movie": "Filme",
+      "series": "Série",
+      "music": "Música",
+      "book": "Livro"
+    },
+    "extra": {
+      "year": "Ano",
+      "score": "Nota",
+      "runtime": "Duração",
+      "minutes_one": "{{count}} min",
+      "minutes_many": "{{count}} min",
+      "minutes_other": "{{count}} min",
+      "language": "Idioma",
+      "source": "Fonte",
+      "studioNetwork": "Estúdio / Emissora",
+      "network": "Emissora",
+      "country": "País",
+      "mainIngredients": "Ingredientes principais",
+      "recipeVideo": "Vídeo da receita",
+      "youtube": "YouTube",
+      "platform": "Plataforma",
+      "genre": "Gênero",
+      "developer": "Desenvolvedora",
+      "publisher": "Publicadora",
+      "released": "Data de lançamento",
+      "album": "Álbum",
+      "listeners": "Ouvintes",
+      "playCount": "Reproduções",
+      "author": "Autor",
+      "pages": "Páginas",
+      "rating": "Avaliação"
+    },
+    "poweredBy": {
+      "tmdb": "Fornecido por TMDB",
+      "tvdb": "Fornecido por TheTVDB",
+      "mealdb": "Fornecido por TheMealDB",
+      "freeToGame": "Fornecido por FreeToGame",
+      "lastfm": "Fornecido por Last.fm",
+      "googleBooks": "Fornecido por Google Livros"
+    },
+    "viewOn": {
+      "tmdb": "Ver no TMDB",
+      "tvdb": "Ver no TheTVDB",
+      "fullRecipe": "Ver receita completa",
+      "playNow": "Jogar agora",
+      "lastfm": "Abrir no Last.fm",
+      "googleBooks": "Ver no Google Livros"
+    },
+    "about": {
+      "movie": "SOBRE ESTE FILME",
+      "series": "SOBRE ESTA SÉRIE",
+      "dish": "SOBRE ESTE PRATO",
+      "track": "SOBRE ESTA MÚSICA",
+      "book": "SOBRE ESTE LIVRO",
+      "game": "SOBRE ESTE JOGO"
+    },
+    "showLess": "Mostrar menos",
+    "readMore": "Ler mais",
+    "viewSource": "Ver fonte",
+    "empty": {
+      "title": "Nenhum resultado ainda",
+      "text": "Gire a roleta primeiro para ver um resultado aqui.",
+      "goToSpin": "Ir para a tela de girar"
+    },
+    "wheelHasDecided": "A ROLETA DECIDIU",
+    "copied": "Copiado!",
+    "copy": "Copiar",
+    "saved": "Salvo",
+    "optsCount_one": "{{count}} opção",
+    "optsCount_many": "{{count}} opções",
+    "optsCount_other": "{{count}} opções",
+    "otherOptionsTitle": "Outras opções que não ganharam",
+    "moreOptions_one": "+{{count}} a mais",
+    "moreOptions_many": "+{{count}} a mais",
+    "moreOptions_other": "+{{count}} a mais",
+    "spinAgain": "🎯  Girar novamente",
+    "history": "Histórico",
+    "newWheel": "Nova roleta",
+    "home": "Início"
+  },
+  "wheelSpin": {
+    "eyebrow": "MODO GIRAR",
+    "ready": "PRONTO",
+    "live": "AO VIVO",
+    "untitledWheel": "Roleta sem título",
+    "subtitle": "Toque em <bold>Girar agora</bold> e deixe a roleta dar a palavra final.",
+    "includedOptions": "Opções incluídas",
+    "optionsTotal_one": "{{count}} no total",
+    "optionsTotal_many": "{{count}} no total",
+    "optionsTotal_other": "{{count}} no total",
+    "showLess": "Mostrar menos",
+    "showMore_one": "+{{count}} a mais — ver tudo",
+    "showMore_many": "+{{count}} a mais — ver tudo",
+    "showMore_other": "+{{count}} a mais — ver tudo",
+    "spinning": "Girando...",
+    "spinNow": "Girar agora",
+    "saveWheel": "Salvar esta roleta",
+    "backToEdit": "Voltar para editar",
+    "themeButton": "Tema da roleta",
+    "alerts": {
+      "ok": "OK",
+      "invalidWheel": {
+        "title": "Roleta inválida",
+        "message": "Adicione pelo menos 2 opções preenchidas."
+      },
+      "titleRequired": {
+        "title": "Título obrigatório",
+        "message": "Dê um título à sua roleta antes de salvar. Volte e edite."
+      },
+      "saved": {
+        "title": "Salvo ✓",
+        "message": "\"{{title}}\" foi adicionada às suas roletas salvas."
+      }
+    }
+  },
+  "wheelThemes": {
+    "back": "Voltar",
+    "title": "Temas da roleta",
+    "subtitle": "Desbloqueie com tokens e fique com eles para sempre.",
+    "names": {
+      "classic": "Clássico",
+      "sunset": "Pôr do sol",
+      "ocean": "Oceano",
+      "forest": "Floresta",
+      "candy": "Doce",
+      "neon": "Neon",
+      "gold": "Ouro"
+    },
+    "owned": "Desbloqueado",
+    "locked": "Bloqueado",
+    "selected": "Selecionado",
+    "use": "Usar",
+    "cancel": "Cancelar",
+    "getTokens": "Ganhar tokens",
+    "notEnough": {
+      "title": "Tokens insuficientes",
+      "message": "{{name}} custa {{price}} tokens. Você tem {{tokens}} no momento."
+    },
+    "confirm": {
+      "message": "Gastar {{price}} tokens para desbloquear este tema permanentemente?",
+      "action": "Desbloquear ({{price}})"
+    }
+  },
+  "wheelCreate": {
+    "eyebrow": "ROLETA PERSONALIZADA",
+    "heroTitle": "Monte sua\nroleta",
+    "heroSub": "Adicione de 2 a {{max}} opções, dê um nome e gire.",
+    "titleLabel": "Título da roleta",
+    "optional": "opcional",
+    "titlePlaceholder": "ex.: O que comer hoje à noite?",
+    "optionsLabel": "Opções",
+    "moreNeeded_one": "falta {{count}}",
+    "moreNeeded_many": "faltam {{count}}",
+    "moreNeeded_other": "faltam {{count}}",
+    "readyToSpin_one": "{{count}} opção pronta para girar",
+    "readyToSpin_many": "{{count}} opções prontas para girar",
+    "readyToSpin_other": "{{count}} opções prontas para girar",
+    "add": "Adicionar",
+    "optionPlaceholder": "Opção {{index}}...",
+    "addAnother": "Adicionar outra opção",
+    "maxLimit": "Máx. {{max}}",
+    "optionsReady_one": "{{count}} opção pronta",
+    "optionsReady_many": "{{count}} opções prontas",
+    "optionsReady_other": "{{count}} opções prontas",
+    "needAtLeastTwo": "Mínimo de 2 opções",
+    "spinNow": "Girar agora",
+    "addOptionsCta": "Adicionar opções",
+    "templates": {
+      "blank": {
+        "title": "Em branco"
+      },
+      "yesNo": {
+        "title": "Sim / Não",
+        "options": "Sim,Não"
+      },
+      "food": {
+        "title": "O que comer?",
+        "options": "Pizza,Hambúrguer,Kebab,Macarrão,Sushi,Tacos"
+      },
+      "activity": {
+        "title": "O que fazer?",
+        "options": "Cinema,Caminhada,Café,Noite de jogos,Ficar em casa"
+      },
+      "movie": {
+        "title": "Gênero de filme",
+        "options": "Ação,Comédia,Terror,Drama,Ficção científica"
+      },
+      "dice": {
+        "title": "Dado",
+        "options": "1,2,3,4,5,6"
+      }
+    },
+    "alerts": {
+      "ok": "OK",
+      "notEnough": {
+        "title": "Opções insuficientes",
+        "message": "Adicione pelo menos 2 opções para girar a roleta."
+      },
+      "maxReached": {
+        "title": "Limite atingido",
+        "message": "Você pode adicionar até {{max}} opções."
+      }
+    }
+  },
+  "aiResult": {
+    "emptyTitle": "Nenhum resultado da IA ainda",
+    "emptyText": "Gere sugestões primeiro para ver um resultado aqui.",
+    "goToAI": "Ir para a IA",
+    "eyebrow": "RESULTADO DA IA",
+    "promptLabel": "Pedido: {{prompt}}",
+    "noPrompt": "Nenhum pedido informado",
+    "footerTitle": "Próximo passo",
+    "footerText": "Você pode transformar estas sugestões em uma roleta ou conferir seu histórico da IA.",
+    "createWheelButton": "Criar roleta com as sugestões",
+    "openHistoryButton": "Abrir histórico da IA",
+    "backButton": "Voltar para a IA"
+  },
+  "aiHistory": {
+    "eyebrow": "HISTÓRICO DA IA",
+    "title": "Sessões anteriores da IA",
+    "subtitle": "Seus pedidos anteriores e os conjuntos de sugestões gerados ficam guardados aqui.",
+    "clearButton": "Limpar histórico da IA",
+    "promptLabel": "Pedido: {{prompt}}",
+    "noPrompt": "Sem pedido",
+    "createWheelButton": "Criar roleta com isto",
+    "emptyTitle": "Nenhum histórico da IA ainda",
+    "emptyText": "Gere sugestões da IA e elas aparecerão aqui automaticamente.",
+    "loadingTitle": "Carregando histórico da IA...",
+    "clearAlert": {
+      "title": "Limpar histórico da IA",
+      "message": "Remover todas as sessões anteriores da IA?",
+      "cancel": "Cancelar",
+      "confirm": "Limpar"
+    }
+  },
+  "tokens": {
+    "back": "Voltar",
+    "emptyBanner": "Você não tem mais tokens. Assista a um anúncio abaixo para ganhar 2 tokens e continuar usando a IA.",
+    "heroLabel": "SEU SALDO",
+    "heroSub_zero": "Sem tokens — assista a um anúncio para continuar",
+    "heroSub_one": "Só resta 1 token!",
+    "heroSub_many": "{{count}} tokens disponíveis",
+    "heroSub_other": "{{count}} tokens disponíveis",
+    "progressHint": "Cada sugestão da IA custa 1 token",
+    "sections": {
+      "removeAds": "REMOVER ANÚNCIOS",
+      "earnTokens": "GANHAR TOKENS",
+      "buyTokens": "COMPRAR TOKENS"
+    },
+    "removeAds": {
+      "title": "Remover todos os anúncios",
+      "subtitle": "Compra única · Para sempre",
+      "defaultPrice": "US$ 2,99",
+      "features": {
+        "noAds": "Chega de anúncios",
+        "bonus": "+10 tokens de bônus na hora",
+        "support": "Apoie o desenvolvedor"
+      }
+    },
+    "adsRemovedBanner": "Anúncios removidos — obrigado pelo apoio!",
+    "watchAd": {
+      "title": "Assistir a um vídeo curto",
+      "loading": "Carregando anúncio...",
+      "subtitle": "~30 segundos · Ganhe 2 tokens na hora",
+      "reward": "+2 🪙"
+    },
+    "earnedAlert": {
+      "title": "🎉 +2 tokens!",
+      "message": "Os tokens foram adicionados ao seu saldo."
+    },
+    "buy": {
+      "tokensLabel": "tokens",
+      "popularBadge": "MELHOR CUSTO-BENEFÍCIO"
+    },
+    "restore": "Restaurar compras",
+    "info": "Os tokens são usados apenas para sugestões da IA. Girar a roleta é sempre grátis."
+  },
+  "ads": {
+    "rewarded": {
+      "button": "Assistir anúncio +{{amount}} tokens",
+      "notReadyTitle": "Anúncio indisponível",
+      "notReadyMessage": "Não há nenhum anúncio disponível agora. Tente novamente em instantes."
+    }
+  },
+  "history": {
+    "eyebrow": "HISTÓRICO",
+    "title": "Sua linha do tempo de decisões",
+    "subtitle": "Todos os giros e sessões de IA anteriores, agrupados por origem e data.",
+    "categories": {
+      "custom": "Roletas personalizadas",
+      "preset": "Roletas prontas",
+      "ai": "Geradas pela IA"
+    },
+    "timeGroups": {
+      "Today": "Hoje",
+      "Yesterday": "Ontem",
+      "This Week": "Esta semana",
+      "Older": "Mais antigos"
+    },
+    "clear": "Limpar",
+    "loading": "Carregando...",
+    "spinAgain": "Girar novamente",
+    "aiSuggestionChip": "Sugestão da IA",
+    "aiWheelSpinChip": "Giro de roleta da IA",
+    "createWheelFromThis": "Criar roleta com isto",
+    "empty": {
+      "titles": {
+        "custom": "Nenhuma roleta personalizada ainda",
+        "preset": "Nenhuma roleta pronta ainda",
+        "ai": "Nenhum conteúdo da IA ainda"
+      },
+      "aiText": "Use a aba IA para gerar sugestões. Elas aparecerão aqui.",
+      "defaultText": "Os giros desta categoria aparecerão aqui."
+    },
+    "alerts": {
+      "deleteEntryTitle": "Excluir item",
+      "deleteEntryMessage": "Remover este item do histórico?",
+      "cancel": "Cancelar",
+      "delete": "Excluir",
+      "clearAiTitle": "Limpar histórico da IA",
+      "clearAllTitle": "Limpar todo o histórico",
+      "clearMessage": "Isso removerá tudo desta categoria. Continuar?",
+      "clearConfirm": "Limpar"
+    }
+  },
+  "settings": {
+    "eyebrow": "AJUSTES",
+    "title": "Gerencie sua\nexperiência",
+    "sections": {
+      "premium": "PREMIUM",
+      "preferences": "PREFERÊNCIAS",
+      "data": "DADOS E ARMAZENAMENTO",
+      "support": "SUPORTE",
+      "about": "SOBRE",
+      "attributions": "CRÉDITOS",
+      "language": "IDIOMA"
+    },
+    "premium": {
+      "adsRemoved": {
+        "title": "Anúncios removidos",
+        "subtitle": "Obrigado pelo apoio!"
+      },
+      "removeAds": {
+        "title": "Remover anúncios",
+        "subtitlePrice": "Compra única · {{price}}",
+        "subtitleDefault": "Compra única · Para sempre"
+      },
+      "restore": {
+        "title": "Restaurar compras",
+        "subtitle": "Já comprou? Restaure aqui"
+      }
+    },
+    "preferences": {
+      "haptics": {
+        "title": "Resposta tátil",
+        "subtitle": "Vibrar nos giros e interações"
+      },
+      "soundEffects": {
+        "title": "Efeitos sonoros",
+        "subtitle": "Tocar sons nos giros e nas vitórias do torneio"
+      },
+      "notifications": {
+        "title": "Lembrete diário",
+        "subtitle": "Enviar um lembrete todos os dias às 19h"
+      },
+      "enableNotifications": {
+        "title": "Ativar notificações",
+        "subtitle": "Abrir os ajustes do sistema para permitir lembretes"
+      },
+      "saveHistory": {
+        "title": "Salvar histórico de giros",
+        "subtitle": "Salvar os resultados após cada giro"
+      },
+      "autoSaveAI": {
+        "title": "Salvar sessões da IA automaticamente",
+        "subtitle": "Salvar as sugestões da IA no histórico"
+      },
+      "resultAnimation": {
+        "title": "Animação do resultado",
+        "subtitle": "Mostrar a animação do vencedor na tela de resultado"
+      }
+    },
+    "data": {
+      "clearWheelHistory": {
+        "title": "Limpar histórico de roletas",
+        "subtitle": "Excluir todos os resultados de giros anteriores"
+      },
+      "clearAIHistory": {
+        "title": "Limpar histórico da IA",
+        "subtitle": "Excluir todas as sessões anteriores da IA"
+      },
+      "clearSavedWheels": {
+        "title": "Limpar roletas salvas",
+        "subtitle": "Excluir todas as suas roletas salvas"
+      },
+      "clearAll": {
+        "title": "Limpar todos os dados",
+        "subtitle": "Restaurar tudo para as configurações de fábrica"
+      }
+    },
+    "support": {
+      "rateApp": {
+        "title": "Avaliar o app",
+        "subtitle": "Ajude-nos a crescer com uma avaliação"
+      },
+      "trySnapzia": {
+        "title": "Experimente o Snapzia",
+        "subtitle": "Nosso app editor de capturas de tela — dê uma olhada"
+      },
+      "contact": {
+        "title": "Fale conosco",
+        "subtitle": "Envie feedback ou relate um problema"
+      },
+      "privacyPolicy": {
+        "title": "Política de privacidade",
+        "subtitle": "Leia nossa política de privacidade"
+      }
+    },
+    "about": {
+      "appName": "Nome do app",
+      "version": "Versão",
+      "developer": "Desenvolvedor"
+    },
+    "attributions": {
+      "rowTitle": "Créditos",
+      "rowSubtitle": "Veja de onde vêm os dados",
+      "tvMovies": "Séries e Filmes",
+      "tvMoviesValue": "Fornecido por TheTVDB",
+      "music": "Música",
+      "musicValue": "Fornecido por Last.fm",
+      "movies": "Filmes",
+      "moviesValue": "Fornecido por TMDB",
+      "games": "Jogos",
+      "gamesValue": "Fornecido por FreeToGame",
+      "food": "Comida",
+      "foodValue": "Fornecido por TheMealDB"
+    },
+    "footer": "Feito com ❤️ pela WaveForge",
+    "alerts": {
+      "cancel": "Cancelar",
+      "clear": "Limpar",
+      "clearEverything": "Limpar tudo",
+      "done": "Concluído",
+      "clearWheelHistory": {
+        "title": "Limpar histórico de roletas",
+        "message": "Todos os resultados de giros anteriores serão excluídos permanentemente."
+      },
+      "clearAIHistory": {
+        "title": "Limpar histórico da IA",
+        "message": "Todas as sessões anteriores da IA serão excluídas permanentemente."
+      },
+      "clearSavedWheels": {
+        "title": "Limpar roletas salvas",
+        "message": "Todas as suas roletas salvas serão excluídas permanentemente."
+      },
+      "clearAll": {
+        "title": "Limpar todos os dados",
+        "message": "Isso excluirá seu histórico de roletas, histórico da IA e roletas salvas, e redefinirá seus ajustes. Esta ação não pode ser desfeita."
+      },
+      "doneMessages": {
+        "wheelHistoryCleared": "Histórico de roletas limpo.",
+        "aiHistoryCleared": "Histórico da IA limpo.",
+        "savedWheelsCleared": "Roletas salvas limpas.",
+        "allCleared": "Todos os dados foram limpos e os ajustes redefinidos."
+      },
+      "notificationsDisabled": {
+        "title": "As notificações estão desativadas",
+        "message": "Ative as notificações nos ajustes do sistema para receber lembretes diários.",
+        "openSettings": "Abrir ajustes",
+        "ok": "OK"
+      }
+    },
+    "language": {
+      "rowTitle": "Idioma do app",
+      "names": {
+        "tr": "Turco",
+        "en": "Inglês",
+        "fr": "Francês",
+        "de": "Alemão",
+        "it": "Italiano",
+        "es": "Espanhol",
+        "pt": "Português (Brasil)",
+        "ru": "Russo"
+      }
+    }
+  },
+  "discoverCategory": {
+    "back": "Descobrir",
+    "loadingText": "Carregando...",
+    "tapToBrowse": "Toque para explorar",
+    "emptyTitle": "Nenhum resultado",
+    "emptyText": "Nenhum resultado para \"{{query}}\".",
+    "searchPlaceholder": {
+      "seriesGenres": "Pesquisar gêneros de séries…",
+      "movieGenres": "Pesquisar gêneros de filmes…",
+      "cuisines": "Pesquisar cozinhas e categorias…",
+      "gameGenres": "Pesquisar gêneros de jogos…",
+      "activityTypes": "Pesquisar tipos de atividade…",
+      "musicGenres": "Pesquisar gêneros musicais…",
+      "bookGenres": "Pesquisar gêneros de livros…",
+      "default": "Pesquisar…"
+    },
+    "segment": {
+      "series": "Séries",
+      "movies": "Filmes"
+    },
+    "config": {
+      "shows": {
+        "eyebrow": "SÉRIES E FILMES",
+        "title": "Escolha um gênero",
+        "subtitle": "Escolha um gênero, selecione seus favoritos e gire."
+      },
+      "food": {
+        "eyebrow": "COMIDA",
+        "title": "Qual é a sua vontade?",
+        "subtitle": "Escolha uma cozinha ou categoria para montar sua roleta."
+      },
+      "activities": {
+        "eyebrow": "ATIVIDADES",
+        "title": "Escolha um clima",
+        "subtitle": "Escolha uma categoria e deixe a roleta decidir."
+      },
+      "games": {
+        "eyebrow": "JOGOS",
+        "title": "Escolha um gênero",
+        "subtitle": "Escolha um gênero e monte uma roleta de jogos."
+      },
+      "music": {
+        "eyebrow": "MÚSICA",
+        "title": "Escolha um gênero",
+        "subtitle": "Escolha um gênero musical e monte uma roleta de playlist."
+      },
+      "books": {
+        "eyebrow": "LIVROS",
+        "title": "Escolha um gênero",
+        "subtitle": "Escolha um gênero de livro, selecione seus favoritos e gire."
+      },
+      "default": {
+        "eyebrow": "DESCOBRIR",
+        "title": "Escolha um gênero",
+        "subtitle": "Escolha uma categoria."
+      }
+    },
+    "sections": {
+      "shows": {
+        "seriesTitle": "Gêneros de séries",
+        "moviesTitle": "Gêneros de filmes",
+        "seriesSubtitle": "Descubra séries por gênero.",
+        "moviesSubtitle": "Descubra filmes por gênero."
+      },
+      "food": {
+        "areasEyebrow": "MEALDB",
+        "areasTitle": "Cozinhas",
+        "areasSubtitle": "Escolha uma região",
+        "categoriesEyebrow": "MEALDB",
+        "categoriesTitle": "Categorias",
+        "categoriesSubtitle": "Escolha uma categoria"
+      },
+      "activities": {
+        "eyebrow": "IDEIAS",
+        "title": "Tipos de atividade",
+        "subtitle": "Escolha um clima"
+      },
+      "games": {
+        "eyebrow": "GRATUITOS",
+        "title": "Gêneros de jogos",
+        "subtitle": "Escolha um gênero"
+      },
+      "music": {
+        "eyebrow": "LAST.FM",
+        "title": "Gêneros musicais",
+        "subtitle": "Escolha um gênero"
+      },
+      "books": {
+        "eyebrow": "GOOGLE LIVROS",
+        "title": "Gêneros de livros",
+        "subtitle": "Escolha um gênero"
+      }
+    },
+    "itemSubtitle": {
+      "series": "Série",
+      "cuisine": "Cozinha",
+      "category": "Categoria",
+      "freeToPlay": "Gratuito",
+      "genre": "Gênero"
+    },
+    "itemTitleSuffix": {
+      "series": "Séries de {{name}}",
+      "movies": "Filmes de {{name}}",
+      "books": "Livros de {{name}}"
+    },
+    "activities": {
+      "outdoor": {
+        "title": "Ao ar livre",
+        "description": "Parques, trilhas, ciclismo e mais.",
+        "options": [
+          "Ir ao parque",
+          "Andar de bicicleta",
+          "Dar uma caminhada",
+          "Fazer um piquenique",
+          "Tirar fotos",
+          "Sair para correr"
+        ]
+      },
+      "indoor": {
+        "title": "Em casa",
+        "description": "Coisas divertidas para fazer em casa.",
+        "options": [
+          "Assistir a um filme",
+          "Ler um livro",
+          "Jogar um jogo",
+          "Cozinhar algo",
+          "Ouvir música",
+          "Desenhar ou pintar",
+          "Ouvir um podcast"
+        ]
+      },
+      "social": {
+        "title": "Social",
+        "description": "Coisas para fazer com os amigos.",
+        "options": [
+          "Ir a um café",
+          "Ir ao cinema",
+          "Jogar boliche",
+          "Escape room",
+          "Sair para jantar",
+          "Acampar"
+        ]
+      },
+      "creative": {
+        "title": "Criativo",
+        "description": "Atividades criativas e produtivas.",
+        "options": [
+          "Escrever algo",
+          "Tocar um instrumento",
+          "Editar fotos",
+          "Gravar um vídeo",
+          "Pintar",
+          "Fazer artesanato"
+        ]
+      },
+      "wellness": {
+        "title": "Bem-estar",
+        "description": "Cuide de você.",
+        "options": [
+          "Fazer yoga",
+          "Meditar",
+          "Tirar um cochilo",
+          "Tomar um banho relaxante",
+          "Escrever em um diário",
+          "Fazer exercícios"
+        ]
+      }
+    }
+  },
+  "tournamentList": {
+    "title": "Torneios",
+    "subtitle": "Elimine até chegar ao campeão",
+    "filters": {
+      "all": "Todos",
+      "film": "Filmes",
+      "oyun": "Jogos",
+      "yemek": "Comida"
+    },
+    "emptyText": "Ainda não há torneios nesta categoria.",
+    "alerts": {
+      "notEnoughData": {
+        "title": "Não foi possível iniciar o torneio",
+        "message": "Conteúdo insuficiente encontrado para esta categoria ({{count}} resultados). Tente novamente ou escolha outra categoria."
+      }
+    }
+  },
+  "tournamentPlay": {
+    "roundNames": {
+      "final": "Final",
+      "semiFinal": "Semifinal",
+      "quarterFinal": "Quartas de final",
+      "topN": "Top {{count}}"
+    },
+    "appLabel": "TORNEIO",
+    "matchLabel": "Partida {{number}}",
+    "matchLabelMuted": "/ {{total}}",
+    "championLabel": "🏆 Seu campeão",
+    "backToTournaments": "Voltar para os torneios",
+    "notFound": "Torneio não encontrado",
+    "goBack": "Voltar"
+  },
+  "contact": {
+    "backToSettings": "Ajustes",
+    "topics": {
+      "bug": "Relatar erro",
+      "feature": "Sugerir recurso",
+      "general": "Feedback geral",
+      "other": "Outro"
+    },
+    "errorBanner": {
+      "title": "Falha ao enviar",
+      "text": "Algo deu errado. Tente novamente."
+    },
+    "header": {
+      "title": "Fale conosco",
+      "subtitle": "Encontrou um erro, tem uma ideia ou só quer dar um oi? Lemos todas as mensagens."
+    },
+    "topicLabel": "Assunto",
+    "email": {
+      "label": "Seu e-mail (opcional)",
+      "hint": "Necessário apenas se você quiser uma resposta."
+    },
+    "message": {
+      "label": "Mensagem",
+      "placeholder": "Descreva seu problema, ideia ou feedback...",
+      "charCount": "{{count}} caracteres"
+    },
+    "send": "Enviar mensagem",
+    "sending": "Enviando...",
+    "footerNote": "Fornecido por Formspree · Sua mensagem vai direto para a nossa equipe.",
+    "success": {
+      "title": "Mensagem enviada!",
+      "subtitle": "Obrigado por entrar em contato. Lemos todas as mensagens e responderemos o mais rápido possível.",
+      "backButton": "Voltar para os ajustes",
+      "sendAnother": "Enviar outra"
+    }
+  },
+  "tournamentCategories": {
+    "mcu": {
+      "title": "Melhor filme da Marvel",
+      "subtitle": "Escolha seu campeão do universo Marvel"
+    },
+    "disney": {
+      "title": "Melhor filme da Disney",
+      "subtitle": "Escolha seu favorito do mundo mágico"
+    },
+    "pixar": {
+      "title": "Melhor filme da Pixar",
+      "subtitle": "Escolha um dos clássicos da animação"
+    },
+    "star-wars": {
+      "title": "Torneio Star Wars",
+      "subtitle": "Escolha o melhor da saga lendária"
+    },
+    "harry-potter": {
+      "title": "Torneio Harry Potter",
+      "subtitle": "Escolha seu favorito do mundo bruxo"
+    },
+    "horror": {
+      "title": "Melhor filme de terror",
+      "subtitle": "Escolha o que mais te assustou"
+    },
+    "action": {
+      "title": "Melhor filme de ação",
+      "subtitle": "Escolha uma das cenas de tirar o fôlego"
+    },
+    "sci-fi": {
+      "title": "Melhor filme de ficção científica",
+      "subtitle": "Escolha o melhor do futuro"
+    },
+    "all-time-movie": {
+      "title": "Maior filme de todos os tempos",
+      "subtitle": "64 filmes lendários, um campeão"
+    },
+    "game-all-time": {
+      "title": "Maior jogo de todos os tempos",
+      "subtitle": "64 lendas, um campeão"
+    },
+    "game-mmorpg": {
+      "title": "Melhor jogo MMORPG",
+      "subtitle": "Escolha seu favorito do gênero MMORPG"
+    },
+    "game-shooter": {
+      "title": "Tiro",
+      "subtitle": "Qual é o melhor jogo FPS/TPS?"
+    },
+    "game-battle-royale": {
+      "title": "Battle Royale",
+      "subtitle": "Quem sobreviver vence"
+    },
+    "game-racing": {
+      "title": "Corrida",
+      "subtitle": "Pise fundo e escolha o melhor"
+    },
+    "game-strategy": {
+      "title": "Estratégia",
+      "subtitle": "O campeão dos jogos de raciocínio"
+    },
+    "game-fighting": {
+      "title": "Luta",
+      "subtitle": "Quem vence no ringue?"
+    },
+    "game-action-rpg": {
+      "title": "RPG de ação",
+      "subtitle": "Suba de nível seu personagem e lute"
+    },
+    "game-sandbox": {
+      "title": "Sandbox",
+      "subtitle": "Liberdade em mundos sem limites"
+    }
+  },
+  "notifications": {
+    "dailyReminder": {
+      "title": "Não consegue decidir?",
+      "body": "Decida na hora com o DeciSpin!"
+    }
+  }
+}

@@ -1,0 +1,1146 @@
+{
+  "common": {
+    "seeAll": "Ver todo",
+    "manage": "Gestionar",
+    "options_one": "{{count}} opción",
+    "options_other": "{{count}} opciones"
+  },
+  "tabs": {
+    "home": "Inicio",
+    "discover": "Descubrir",
+    "history": "Historial",
+    "settings": "Ajustes"
+  },
+  "greeting": {
+    "morning": "☀️  Buenos días",
+    "afternoon": "🌤  Buenas tardes",
+    "evening": "🌙  Buenas noches",
+    "night": "🌃  Buenas noches"
+  },
+  "home": {
+    "title": "¿Qué decidimos\nhoy?",
+    "chip": {
+      "spin": "Girar la rueda",
+      "ai": "Con IA",
+      "save": "Guardar & reusar"
+    },
+    "tokenChipLabel": "tokens",
+    "hero": {
+      "wheelTitle": "Rueda",
+      "wheelText": "Crea una rueda de decisiones personalizada y gírala al instante.",
+      "wheelAction": "Crear ahora",
+      "aiTitle": "IA",
+      "aiText": "Obtén sugerencias más inteligentes cuando no puedas decidir.",
+      "aiAction": "Abrir IA"
+    },
+    "tournament": {
+      "title": "Torneo",
+      "text": "Elimina cara a cara hasta que quede un solo campeón."
+    },
+    "presetSection": {
+      "title": "Ruedas predefinidas",
+      "subtitle": "Empieza rápido con categorías ya listas"
+    },
+    "savedSection": {
+      "title": "Ruedas guardadas",
+      "subtitle": "Reutiliza rápidamente tus ruedas más usadas",
+      "emptyTitle": "Aún no hay ruedas guardadas",
+      "emptySubtitle": "Crea una rueda y guárdala para verla aquí"
+    },
+    "recent": {
+      "title": "Actividad reciente",
+      "text": "Tus últimos resultados de ruedas y sugerencias de IA aparecerán aquí a medida que crezca la app.",
+      "button": "Abrir historial"
+    }
+  },
+  "quickWheels": {
+    "subtitle": "Toca y gira al instante",
+    "yesNo": {
+      "title": "Sí o No",
+      "subtitle": "¿Será que sí?",
+      "options": [
+        "Sí",
+        "No",
+        "No",
+        "Sí",
+        "No",
+        "Sí",
+        "Sí",
+        "No",
+        "Sí",
+        "No",
+        "No",
+        "Sí"
+      ]
+    },
+    "whatToEat": {
+      "title": "¿Qué comer?",
+      "subtitle": "¿Hambre? ¡Gira!",
+      "options": [
+        "🍕 Pizza",
+        "🍔 Hamburguesa",
+        "🌮 Tacos",
+        "🍣 Sushi",
+        "🍝 Pasta",
+        "🍜 Ramen",
+        "🥙 Kebab",
+        "🍛 Curry",
+        "🥗 Ensalada",
+        "🥩 Bistec",
+        "🍗 Pollo",
+        "🍟 Papas fritas"
+      ]
+    },
+    "truthOrDare": {
+      "title": "Verdad o Reto",
+      "subtitle": "Elige tu destino",
+      "options": [
+        "Verdad",
+        "Reto",
+        "Reto",
+        "Verdad",
+        "Verdad",
+        "Reto",
+        "Verdad",
+        "Reto",
+        "Reto",
+        "Verdad",
+        "Reto",
+        "Verdad"
+      ]
+    },
+    "halloween": {
+      "title": "Peli de Halloween",
+      "subtitle": "Noche de miedo"
+    },
+    "dice": {
+      "title": "Tirar el dado",
+      "subtitle": "Prueba tu suerte"
+    },
+    "rockPaperScissors": {
+      "title": "Piedra, Papel o Tijera",
+      "subtitle": "¿Quién gana?"
+    }
+  },
+  "presets": {
+    "shows": {
+      "title": "Series & Películas",
+      "subtitle": "Elige algo para ver"
+    },
+    "music": {
+      "title": "Música",
+      "subtitle": "Encuentra algo para escuchar"
+    },
+    "games": {
+      "title": "Juegos",
+      "subtitle": "Elige un juego al que jugar"
+    },
+    "books": {
+      "title": "Libros",
+      "subtitle": "Elige algo para leer"
+    },
+    "food": {
+      "title": "Comida",
+      "subtitle": "¿Qué debería comer?"
+    },
+    "activities": {
+      "title": "Actividades",
+      "subtitle": "Encuentra algo que hacer"
+    }
+  },
+  "discover": {
+    "eyebrow": "DESCUBRIR",
+    "title": "¿Qué se te\nantoja?",
+    "subtitle": "Elige una categoría, explora las opciones, crea tu rueda y gírala para decidir.",
+    "quickLabel": "Giro rápido",
+    "categoriesDivider": "CATEGORÍAS",
+    "browseAndSpin": "Explorar & Girar",
+    "tagMore": "+más",
+    "hint": "¿No puedes decidir? Usa la <bold>pestaña de IA</bold> para obtener sugerencias personalizadas.",
+    "quickSpins": {
+      "shows": "¿Qué debería ver esta noche?",
+      "music": "¿Qué debería escuchar?",
+      "games": "¿A qué debería jugar?",
+      "books": "¿Qué debería leer a continuación?",
+      "food": "¿Dónde debería comer?",
+      "activities": "¿Qué debería hacer este fin de semana?"
+    },
+    "categories": {
+      "shows": {
+        "title": "Series",
+        "subtitle": "& Películas",
+        "description": "Drama, thriller, comedia y más. Explora los géneros y deja que la rueda elija qué ver a continuación.",
+        "count": "20+ géneros",
+        "tags": [
+          "Drama",
+          "Comedia",
+          "Suspenso",
+          "Ciencia ficción",
+          "Terror"
+        ]
+      },
+      "music": {
+        "title": "Música",
+        "subtitle": "& Artistas",
+        "description": "Descubre canciones de todos los géneros. Elige un estilo y gira la rueda para encontrar tu próxima canción favorita.",
+        "count": "15+ géneros",
+        "tags": [
+          "Pop",
+          "Rock",
+          "Hip Hop",
+          "Electrónica",
+          "Jazz"
+        ]
+      },
+      "games": {
+        "title": "Juegos",
+        "subtitle": "& Jugabilidad",
+        "description": "Juegos gratuitos de todos los géneros. Elige una categoría y gira la rueda para encontrar tu próximo juego.",
+        "count": "40+ géneros",
+        "tags": [
+          "Disparos",
+          "MMORPG",
+          "Battle Royale",
+          "Estrategia",
+          "Acción"
+        ]
+      },
+      "books": {
+        "title": "Libros",
+        "subtitle": "& Lectura",
+        "description": "Ficción, suspenso, ciencia ficción y más. Explora los géneros y deja que la rueda elija tu próxima lectura.",
+        "count": "20+ géneros",
+        "tags": [
+          "Ficción",
+          "Misterio",
+          "Ciencia ficción",
+          "Biografía",
+          "Fantasía"
+        ]
+      },
+      "food": {
+        "title": "Qué",
+        "subtitle": "Comer",
+        "description": "Explora cocinas de todo el mundo. ¿No puedes decidir qué comer? Gira la rueda y descúbrelo.",
+        "count": "15+ cocinas",
+        "tags": [
+          "Italiana",
+          "Asiática",
+          "Turca",
+          "Mexicana",
+          "Comida rápida"
+        ]
+      },
+      "activities": {
+        "title": "Actividades",
+        "subtitle": "& Pasatiempos",
+        "description": "¿No puedes decidir qué hacer con tu tiempo? Elige un estilo y deja que la rueda te sorprenda.",
+        "count": "5 categorías",
+        "tags": [
+          "Exterior",
+          "Interior",
+          "Social",
+          "Creativo",
+          "Bienestar"
+        ]
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "SUGERENCIAS DE IA",
+    "title": "Pide una sugerencia inteligente",
+    "subtitle": "Dinos qué necesitas, elige una categoría y obtén sugerencias que puedes convertir en una rueda.",
+    "inputLabel": "¿En qué necesitas ayuda para decidir?",
+    "inputPlaceholder": "ej. Quiero comer algo delicioso esta noche",
+    "categoryTitle": "Categoría",
+    "categories": {
+      "general": "General",
+      "food": "Comida",
+      "movie": "Película",
+      "activity": "Actividad"
+    },
+    "missingInfo": {
+      "title": "Información faltante",
+      "message": "Dinos en qué necesitas ayuda para decidir."
+    },
+    "errorTitle": "Algo salió mal",
+    "thinking": "La IA está pensando...",
+    "generateTitle": "Generar sugerencias",
+    "preparing": "Preparando sugerencias, un momento.",
+    "footerText_zero": "Cada generación cuesta 1 token. No te quedan tokens.",
+    "footerText_one": "Cada generación cuesta 1 token. Te queda {{count}} token.",
+    "footerText_other": "Cada generación cuesta 1 token. Te quedan {{count}} tokens.",
+    "generateButton": "Generar sugerencias de IA",
+    "generatingButton": "Generando...",
+    "watchAdButton": "Ver anuncio para ganar 2 tokens",
+    "earnedAlert": {
+      "title": "¡2 tokens ganados!",
+      "message": "Ahora puedes generar sugerencias de IA."
+    },
+    "earn": {
+      "emptyTitle": "Te quedaste sin tokens",
+      "lowTitle": "Te quedan pocos tokens",
+      "buyCta": "Ver paquetes de tokens"
+    }
+  },
+  "discoverItems": {
+    "back": "Atrás",
+    "subtitle": "Elige tus favoritos y luego gira para obtener uno al azar.",
+    "searchPlaceholder": "Buscar en esta lista…",
+    "loading": "Cargando...",
+    "tryAgain": "Reintentar",
+    "selectedInfo": "<bold>{{selected}}</bold> seleccionados • mostrando {{shown}} / {{total}}",
+    "all": "Todos",
+    "reset": "Restablecer",
+    "noResults": "Sin resultados",
+    "tryDifferentSearch": "Prueba con otra búsqueda.",
+    "optionsSelected_one": "<bold>{{count}}</bold> opción seleccionada",
+    "optionsSelected_other": "<bold>{{count}}</bold> opciones seleccionadas",
+    "readyToSpin": "¡Listo para girar!",
+    "spin": "🎯  Girar",
+    "defaultTitle": "Descubrir",
+    "suffix": {
+      "movies": "Películas",
+      "series": "Series",
+      "tracks": "Canciones",
+      "books": "Libros",
+      "games": "Juegos"
+    },
+    "errors": {
+      "missingGenre": "Categoría inválida seleccionada. Vuelve atrás e inténtalo de nuevo.",
+      "parseFailed": "Algo salió mal. Inténtalo de nuevo.",
+      "genreNotFound": "Categoría no encontrada. Vuelve atrás y elige una categoría de nuevo.",
+      "noGenreIdSeries": "No se encontró ID de género para series. Vuelve atrás y elige una categoría.",
+      "noResultsFor": "No se encontraron resultados para \"{{genre}}\". Prueba otro género.",
+      "noResultsForSimple": "No se encontraron resultados para \"{{genre}}\".",
+      "noGamesFor": "No se encontraron juegos para \"{{genre}}\". Prueba otro género.",
+      "noGenreIdMovies": "No se encontró ID de género para películas. Vuelve atrás y elige una categoría.",
+      "noMoviesFor": "No se encontraron películas para \"{{genre}}\". Prueba otro género.",
+      "noTracksFor": "No se encontraron canciones para \"{{genre}}\". Prueba otro género.",
+      "noBooksFor": "No se encontraron libros para \"{{genre}}\". Prueba otro género.",
+      "generalError": "Algo salió mal. Revisa tu conexión e inténtalo de nuevo."
+    }
+  },
+  "wheelDetail": {
+    "title": "Pantalla de detalle de la rueda"
+  },
+  "wheelResult": {
+    "tags": {
+      "movie": "Película",
+      "series": "Serie",
+      "music": "Música",
+      "book": "Libro"
+    },
+    "extra": {
+      "year": "Año",
+      "score": "Puntuación",
+      "runtime": "Duración",
+      "minutes_one": "{{count}} min",
+      "minutes_other": "{{count}} min",
+      "language": "Idioma",
+      "source": "Fuente",
+      "studioNetwork": "Estudio / Cadena",
+      "network": "Cadena",
+      "country": "País",
+      "mainIngredients": "Ingredientes principales",
+      "recipeVideo": "Video de la receta",
+      "youtube": "YouTube",
+      "platform": "Plataforma",
+      "genre": "Género",
+      "developer": "Desarrollador",
+      "publisher": "Editor",
+      "released": "Fecha de lanzamiento",
+      "album": "Álbum",
+      "listeners": "Oyentes",
+      "playCount": "Reproducciones",
+      "author": "Autor",
+      "pages": "Páginas",
+      "rating": "Calificación"
+    },
+    "poweredBy": {
+      "tmdb": "Con tecnología de TMDB",
+      "tvdb": "Con tecnología de TheTVDB",
+      "mealdb": "Con tecnología de TheMealDB",
+      "freeToGame": "Con tecnología de FreeToGame",
+      "lastfm": "Con tecnología de Last.fm",
+      "googleBooks": "Con tecnología de Google Books"
+    },
+    "viewOn": {
+      "tmdb": "Ver en TMDB",
+      "tvdb": "Ver en TheTVDB",
+      "fullRecipe": "Ver receta completa",
+      "playNow": "Jugar ahora",
+      "lastfm": "Abrir en Last.fm",
+      "googleBooks": "Ver en Google Books"
+    },
+    "about": {
+      "movie": "SOBRE ESTA PELÍCULA",
+      "series": "SOBRE ESTA SERIE",
+      "dish": "SOBRE ESTE PLATO",
+      "track": "SOBRE ESTA CANCIÓN",
+      "book": "SOBRE ESTE LIBRO",
+      "game": "SOBRE ESTE JUEGO"
+    },
+    "showLess": "Ver menos",
+    "readMore": "Leer más",
+    "viewSource": "Ver fuente",
+    "empty": {
+      "title": "Aún no hay resultados",
+      "text": "Gira primero la rueda para ver un resultado aquí.",
+      "goToSpin": "Ir a la pantalla de giro"
+    },
+    "wheelHasDecided": "LA RUEDA HA DECIDIDO",
+    "copied": "¡Copiado!",
+    "copy": "Copiar",
+    "saved": "Guardado",
+    "optsCount_one": "{{count}} opción",
+    "optsCount_other": "{{count}} opciones",
+    "otherOptionsTitle": "Otras opciones que no ganaron",
+    "moreOptions_one": "+{{count}} más",
+    "moreOptions_other": "+{{count}} más",
+    "spinAgain": "🎯  Girar de nuevo",
+    "history": "Historial",
+    "newWheel": "Nueva rueda",
+    "home": "Inicio"
+  },
+  "wheelSpin": {
+    "eyebrow": "MODO DE GIRO",
+    "ready": "LISTO",
+    "live": "EN VIVO",
+    "untitledWheel": "Rueda sin título",
+    "subtitle": "Toca <bold>Girar ahora</bold> y deja que la rueda decida.",
+    "includedOptions": "Opciones incluidas",
+    "optionsTotal_one": "{{count}} en total",
+    "optionsTotal_other": "{{count}} en total",
+    "showLess": "Ver menos",
+    "showMore_one": "+{{count}} más — ver todo",
+    "showMore_other": "+{{count}} más — ver todo",
+    "spinning": "Girando...",
+    "spinNow": "Girar ahora",
+    "saveWheel": "Guardar esta rueda",
+    "backToEdit": "Volver a editar",
+    "themeButton": "Tema de la ruleta",
+    "alerts": {
+      "ok": "OK",
+      "invalidWheel": {
+        "title": "Rueda inválida",
+        "message": "Agrega al menos 2 opciones completas."
+      },
+      "titleRequired": {
+        "title": "Título requerido",
+        "message": "Dale un título a tu rueda antes de guardar. Vuelve atrás y edita."
+      },
+      "saved": {
+        "title": "Guardado ✓",
+        "message": "\"{{title}}\" se agregó a tus ruedas guardadas."
+      }
+    }
+  },
+  "wheelThemes": {
+    "back": "Atrás",
+    "title": "Temas de la ruleta",
+    "subtitle": "Desbloquéalos con tokens y quédatelos para siempre.",
+    "names": {
+      "classic": "Clásico",
+      "sunset": "Atardecer",
+      "ocean": "Océano",
+      "forest": "Bosque",
+      "candy": "Caramelo",
+      "neon": "Neón",
+      "gold": "Oro"
+    },
+    "owned": "Desbloqueado",
+    "locked": "Bloqueado",
+    "selected": "Seleccionado",
+    "use": "Usar",
+    "cancel": "Cancelar",
+    "getTokens": "Conseguir tokens",
+    "notEnough": {
+      "title": "No tienes suficientes tokens",
+      "message": "{{name}} cuesta {{price}} tokens. Ahora mismo tienes {{tokens}}."
+    },
+    "confirm": {
+      "message": "¿Gastar {{price}} tokens para desbloquear este tema de forma permanente?",
+      "action": "Desbloquear ({{price}})"
+    }
+  },
+  "wheelCreate": {
+    "eyebrow": "RUEDA PERSONALIZADA",
+    "heroTitle": "Crea tu\nrueda",
+    "heroSub": "Agrega de 2 a {{max}} opciones, dale un nombre y luego gírala.",
+    "titleLabel": "Título de la rueda",
+    "optional": "opcional",
+    "titlePlaceholder": "ej. ¿Qué debería comer esta noche?",
+    "optionsLabel": "Opciones",
+    "moreNeeded_one": "falta {{count}} más",
+    "moreNeeded_other": "faltan {{count}} más",
+    "readyToSpin_one": "{{count}} opción lista para girar",
+    "readyToSpin_other": "{{count}} opciones listas para girar",
+    "add": "Agregar",
+    "optionPlaceholder": "Opción {{index}}...",
+    "addAnother": "Agregar otra opción",
+    "maxLimit": "Máx {{max}}",
+    "optionsReady_one": "{{count}} opción lista",
+    "optionsReady_other": "{{count}} opciones listas",
+    "needAtLeastTwo": "Se necesitan al menos 2",
+    "spinNow": "Girar ahora",
+    "addOptionsCta": "Agregar opciones",
+    "templates": {
+      "blank": {
+        "title": "En blanco"
+      },
+      "yesNo": {
+        "title": "Sí / No",
+        "options": "Sí,No"
+      },
+      "food": {
+        "title": "¿Qué comemos?",
+        "options": "Pizza,Hamburguesa,Kebab,Pasta,Sushi,Tacos"
+      },
+      "activity": {
+        "title": "¿Qué hacemos?",
+        "options": "Cine,Paseo,Cafetería,Noche de juegos,Quedarnos en casa"
+      },
+      "movie": {
+        "title": "Género de película",
+        "options": "Acción,Comedia,Terror,Drama,Ciencia ficción"
+      },
+      "dice": {
+        "title": "Dado",
+        "options": "1,2,3,4,5,6"
+      }
+    },
+    "alerts": {
+      "ok": "Entendido",
+      "notEnough": {
+        "title": "Faltan opciones",
+        "message": "Agrega al menos 2 opciones para girar la rueda."
+      },
+      "maxReached": {
+        "title": "Máximo alcanzado",
+        "message": "Puedes agregar hasta {{max}} opciones."
+      }
+    }
+  },
+  "aiResult": {
+    "emptyTitle": "Aún no hay resultado de IA",
+    "emptyText": "Genera primero sugerencias para ver un resultado aquí.",
+    "goToAI": "Ir a la IA",
+    "eyebrow": "RESULTADO DE IA",
+    "promptLabel": "Solicitud: {{prompt}}",
+    "noPrompt": "No se proporcionó ninguna solicitud",
+    "footerTitle": "Siguiente paso",
+    "footerText": "Puedes convertir estas sugerencias en una rueda o revisar tu historial de IA.",
+    "createWheelButton": "Crear rueda a partir de sugerencias",
+    "openHistoryButton": "Abrir historial de IA",
+    "backButton": "Volver a la IA"
+  },
+  "aiHistory": {
+    "eyebrow": "HISTORIAL DE IA",
+    "title": "Sesiones de IA pasadas",
+    "subtitle": "Tus solicitudes anteriores y conjuntos de sugerencias generados se guardan aquí.",
+    "clearButton": "Borrar historial de IA",
+    "promptLabel": "Solicitud: {{prompt}}",
+    "noPrompt": "Sin solicitud",
+    "createWheelButton": "Crear rueda a partir de esto",
+    "emptyTitle": "Aún no hay historial de IA",
+    "emptyText": "Genera sugerencias de IA y aparecerán aquí automáticamente.",
+    "loadingTitle": "Cargando historial de IA...",
+    "clearAlert": {
+      "title": "Borrar historial de IA",
+      "message": "¿Eliminar todas las sesiones de IA anteriores?",
+      "cancel": "Cancelar",
+      "confirm": "Borrar"
+    }
+  },
+  "tokens": {
+    "back": "Atrás",
+    "emptyBanner": "No te quedan tokens. Mira un anuncio abajo para ganar 2 tokens y seguir usando la IA.",
+    "heroLabel": "TU SALDO",
+    "heroSub_zero": "Sin tokens — mira un anuncio para continuar",
+    "heroSub_one": "¡Solo queda 1 token!",
+    "heroSub_other": "{{count}} tokens disponibles",
+    "progressHint": "Cada sugerencia de IA cuesta 1 token",
+    "sections": {
+      "removeAds": "QUITAR ANUNCIOS",
+      "earnTokens": "GANAR TOKENS",
+      "buyTokens": "COMPRAR TOKENS"
+    },
+    "removeAds": {
+      "title": "Quitar todos los anuncios",
+      "subtitle": "Compra única · Para siempre",
+      "defaultPrice": "2,99 €",
+      "features": {
+        "noAds": "Sin más anuncios",
+        "bonus": "+10 tokens de bonificación al instante",
+        "support": "Apoya al desarrollador"
+      }
+    },
+    "adsRemovedBanner": "Anuncios eliminados — ¡gracias por tu apoyo!",
+    "watchAd": {
+      "title": "Mira un video corto",
+      "loading": "Cargando anuncio...",
+      "subtitle": "~30 segundos · Gana 2 tokens al instante",
+      "reward": "+2 🪙"
+    },
+    "earnedAlert": {
+      "title": "🎉 ¡+2 Tokens!",
+      "message": "Se agregaron tokens a tu saldo."
+    },
+    "buy": {
+      "tokensLabel": "tokens",
+      "popularBadge": "MEJOR VALOR"
+    },
+    "restore": "Restaurar compras",
+    "info": "Los tokens solo se usan para sugerencias de IA. Girar la rueda siempre es gratis."
+  },
+  "ads": {
+    "rewarded": {
+      "button": "Ver anuncio +{{amount}} tokens",
+      "notReadyTitle": "Anuncio no disponible",
+      "notReadyMessage": "Ahora mismo no hay ningún anuncio disponible. Inténtalo de nuevo en un momento."
+    }
+  },
+  "history": {
+    "eyebrow": "HISTORIAL",
+    "title": "Tu línea de tiempo de decisiones",
+    "subtitle": "Todos los giros y sesiones de IA anteriores, agrupados por fuente y hora.",
+    "categories": {
+      "custom": "Ruedas personalizadas",
+      "preset": "Ruedas predefinidas",
+      "ai": "Generado por IA"
+    },
+    "timeGroups": {
+      "Today": "Hoy",
+      "Yesterday": "Ayer",
+      "This Week": "Esta semana",
+      "Older": "Más antiguo"
+    },
+    "clear": "Borrar",
+    "loading": "Cargando...",
+    "spinAgain": "Girar de nuevo",
+    "aiSuggestionChip": "Sugerencia de IA",
+    "aiWheelSpinChip": "Giro de rueda con IA",
+    "createWheelFromThis": "Crear rueda a partir de esto",
+    "empty": {
+      "titles": {
+        "custom": "Aún no hay ruedas personalizadas",
+        "preset": "Aún no hay ruedas predefinidas",
+        "ai": "Aún no hay contenido de IA"
+      },
+      "aiText": "Usa la pestaña de IA para generar sugerencias. Aparecerán aquí.",
+      "defaultText": "Los giros de esta categoría aparecerán aquí."
+    },
+    "alerts": {
+      "deleteEntryTitle": "Eliminar entrada",
+      "deleteEntryMessage": "¿Eliminar este elemento del historial?",
+      "cancel": "Cancelar",
+      "delete": "Eliminar",
+      "clearAiTitle": "Borrar historial de IA",
+      "clearAllTitle": "Borrar todo el historial",
+      "clearMessage": "Esto eliminará todo en esta categoría. ¿Continuar?",
+      "clearConfirm": "Borrar"
+    }
+  },
+  "settings": {
+    "eyebrow": "AJUSTES",
+    "title": "Gestiona tu\nexperiencia",
+    "sections": {
+      "premium": "PREMIUM",
+      "preferences": "PREFERENCIAS",
+      "data": "DATOS & ALMACENAMIENTO",
+      "support": "SOPORTE",
+      "about": "ACERCA DE",
+      "attributions": "ATRIBUCIONES",
+      "language": "IDIOMA"
+    },
+    "premium": {
+      "adsRemoved": {
+        "title": "Anuncios eliminados",
+        "subtitle": "¡Gracias por tu apoyo!"
+      },
+      "removeAds": {
+        "title": "Quitar anuncios",
+        "subtitlePrice": "Compra única · {{price}}",
+        "subtitleDefault": "Compra única · Para siempre"
+      },
+      "restore": {
+        "title": "Restaurar compras",
+        "subtitle": "¿Ya lo compraste? Restáuralo aquí"
+      }
+    },
+    "preferences": {
+      "haptics": {
+        "title": "Retroalimentación háptica",
+        "subtitle": "Vibrar en giros e interacciones"
+      },
+      "soundEffects": {
+        "title": "Efectos de sonido",
+        "subtitle": "Reproduce sonidos al girar la rueda y ganar torneos"
+      },
+      "notifications": {
+        "title": "Recordatorio diario",
+        "subtitle": "Enviar un recordatorio todos los días a las 19:00"
+      },
+      "enableNotifications": {
+        "title": "Activar notificaciones",
+        "subtitle": "Abre los ajustes del sistema para permitir recordatorios"
+      },
+      "saveHistory": {
+        "title": "Guardar historial de giros",
+        "subtitle": "Guardar resultados después de cada giro"
+      },
+      "autoSaveAI": {
+        "title": "Autoguardar sesiones de IA",
+        "subtitle": "Guardar sugerencias de IA en el historial"
+      },
+      "resultAnimation": {
+        "title": "Animación de resultado",
+        "subtitle": "Mostrar la animación del ganador en la pantalla de resultados"
+      }
+    },
+    "data": {
+      "clearWheelHistory": {
+        "title": "Borrar historial de ruedas",
+        "subtitle": "Eliminar todos los resultados de giros anteriores"
+      },
+      "clearAIHistory": {
+        "title": "Borrar historial de IA",
+        "subtitle": "Eliminar todas las sesiones de IA anteriores"
+      },
+      "clearSavedWheels": {
+        "title": "Borrar ruedas guardadas",
+        "subtitle": "Eliminar todas tus ruedas guardadas"
+      },
+      "clearAll": {
+        "title": "Borrar todos los datos",
+        "subtitle": "Restablecer todo a la configuración de fábrica"
+      }
+    },
+    "support": {
+      "rateApp": {
+        "title": "Califica la app",
+        "subtitle": "Ayúdanos a crecer con una reseña"
+      },
+      "trySnapzia": {
+        "title": "Prueba Snapzia",
+        "subtitle": "Nuestra app editora de capturas de pantalla — échale un vistazo"
+      },
+      "contact": {
+        "title": "Contáctanos",
+        "subtitle": "Envía comentarios o reporta un problema"
+      },
+      "privacyPolicy": {
+        "title": "Política de privacidad",
+        "subtitle": "Lee nuestra política de privacidad"
+      }
+    },
+    "about": {
+      "appName": "Nombre de la app",
+      "version": "Versión",
+      "developer": "Desarrollador"
+    },
+    "attributions": {
+      "rowTitle": "Atribuciones",
+      "rowSubtitle": "Ve de dónde vienen los datos",
+      "tvMovies": "Series & Películas",
+      "tvMoviesValue": "Con tecnología de TheTVDB",
+      "music": "Música",
+      "musicValue": "Con tecnología de Last.fm",
+      "movies": "Películas",
+      "moviesValue": "Con tecnología de TMDB",
+      "games": "Juegos",
+      "gamesValue": "Con tecnología de FreeToGame",
+      "food": "Comida",
+      "foodValue": "Con tecnología de TheMealDB"
+    },
+    "footer": "Hecho con ❤️ por WaveForge",
+    "alerts": {
+      "cancel": "Cancelar",
+      "clear": "Borrar",
+      "clearEverything": "Borrar todo",
+      "done": "Listo",
+      "clearWheelHistory": {
+        "title": "Borrar historial de ruedas",
+        "message": "Todos tus resultados de giros anteriores se eliminarán permanentemente."
+      },
+      "clearAIHistory": {
+        "title": "Borrar historial de IA",
+        "message": "Todas tus sesiones de IA anteriores se eliminarán permanentemente."
+      },
+      "clearSavedWheels": {
+        "title": "Borrar ruedas guardadas",
+        "message": "Todas tus ruedas guardadas se eliminarán permanentemente."
+      },
+      "clearAll": {
+        "title": "Borrar todos los datos",
+        "message": "Esto eliminará tu historial de ruedas, historial de IA, ruedas guardadas y restablecerá tus ajustes. Esta acción no se puede deshacer."
+      },
+      "doneMessages": {
+        "wheelHistoryCleared": "Historial de ruedas borrado.",
+        "aiHistoryCleared": "Historial de IA borrado.",
+        "savedWheelsCleared": "Ruedas guardadas borradas.",
+        "allCleared": "Todos los datos se borraron y los ajustes se restablecieron."
+      },
+      "notificationsDisabled": {
+        "title": "Las notificaciones están desactivadas",
+        "message": "Activa las notificaciones en los ajustes del sistema para recibir recordatorios diarios.",
+        "openSettings": "Abrir ajustes",
+        "ok": "OK"
+      }
+    },
+    "language": {
+      "rowTitle": "Idioma de la app",
+      "names": {
+        "tr": "Turco",
+        "en": "Inglés",
+        "fr": "Francés",
+        "de": "Alemán",
+        "it": "Italiano",
+        "es": "Español",
+        "pt": "Portugués (Brasil)",
+        "ru": "Ruso",
+        "id": "Indonesio",
+        "ja": "Japonés",
+        "ko": "Coreano"
+      }
+    }
+  },
+  "discoverCategory": {
+    "back": "Descubrir",
+    "loadingText": "Cargando...",
+    "tapToBrowse": "Toca para explorar",
+    "emptyTitle": "Sin resultados",
+    "emptyText": "Sin coincidencias para \"{{query}}\".",
+    "searchPlaceholder": {
+      "seriesGenres": "Buscar géneros de series…",
+      "movieGenres": "Buscar géneros de películas…",
+      "cuisines": "Buscar cocinas & categorías…",
+      "gameGenres": "Buscar géneros de juegos…",
+      "activityTypes": "Buscar tipos de actividades…",
+      "musicGenres": "Buscar géneros musicales…",
+      "bookGenres": "Buscar géneros de libros…",
+      "default": "Buscar…"
+    },
+    "segment": {
+      "series": "Series",
+      "movies": "Películas"
+    },
+    "config": {
+      "shows": {
+        "eyebrow": "SERIES & PELÍCULAS",
+        "title": "Elige un género",
+        "subtitle": "Elige un género, selecciona tus favoritos y gira la rueda."
+      },
+      "food": {
+        "eyebrow": "COMIDA",
+        "title": "¿Qué se te antoja?",
+        "subtitle": "Elige una cocina o categoría para crear tu rueda."
+      },
+      "activities": {
+        "eyebrow": "ACTIVIDADES",
+        "title": "Elige un ambiente",
+        "subtitle": "Elige una categoría y deja que la rueda decida."
+      },
+      "games": {
+        "eyebrow": "JUEGOS",
+        "title": "Elige un género",
+        "subtitle": "Elige un género de juego y crea una rueda de juegos."
+      },
+      "music": {
+        "eyebrow": "MÚSICA",
+        "title": "Elige un género",
+        "subtitle": "Elige un género musical y crea una rueda de listas de reproducción."
+      },
+      "books": {
+        "eyebrow": "LIBROS",
+        "title": "Elige un género",
+        "subtitle": "Elige un género de libro, selecciona tus favoritos y gira la rueda."
+      },
+      "default": {
+        "eyebrow": "DESCUBRIR",
+        "title": "Elige un género",
+        "subtitle": "Elige una categoría."
+      }
+    },
+    "sections": {
+      "shows": {
+        "seriesTitle": "Géneros de series",
+        "moviesTitle": "Géneros de películas",
+        "seriesSubtitle": "Descubre series por género.",
+        "moviesSubtitle": "Descubre películas por género."
+      },
+      "food": {
+        "areasEyebrow": "MEALDB",
+        "areasTitle": "Cocinas",
+        "areasSubtitle": "Elige una región",
+        "categoriesEyebrow": "MEALDB",
+        "categoriesTitle": "Categorías",
+        "categoriesSubtitle": "Elige una categoría"
+      },
+      "activities": {
+        "eyebrow": "IDEAS",
+        "title": "Tipos de actividades",
+        "subtitle": "Elige un ambiente"
+      },
+      "games": {
+        "eyebrow": "GRATIS",
+        "title": "Géneros de juegos",
+        "subtitle": "Elige un género"
+      },
+      "music": {
+        "eyebrow": "LAST.FM",
+        "title": "Géneros musicales",
+        "subtitle": "Elige un género"
+      },
+      "books": {
+        "eyebrow": "GOOGLE BOOKS",
+        "title": "Géneros de libros",
+        "subtitle": "Elige un género"
+      }
+    },
+    "itemSubtitle": {
+      "series": "Serie",
+      "cuisine": "Cocina",
+      "category": "Categoría",
+      "freeToPlay": "Gratis",
+      "genre": "Género"
+    },
+    "itemTitleSuffix": {
+      "series": "Series de {{name}}",
+      "movies": "Películas de {{name}}",
+      "books": "Libros de {{name}}"
+    },
+    "activities": {
+      "outdoor": {
+        "title": "Exterior",
+        "description": "Parques, senderismo, ciclismo y más.",
+        "options": [
+          "Ir al parque",
+          "Andar en bici",
+          "Salir a caminar",
+          "Hacer un picnic",
+          "Tomar fotos",
+          "Salir a correr"
+        ]
+      },
+      "indoor": {
+        "title": "Interior",
+        "description": "Cosas divertidas que puedes hacer en casa.",
+        "options": [
+          "Ver una película",
+          "Leer un libro",
+          "Jugar un juego",
+          "Cocinar algo",
+          "Escuchar música",
+          "Dibujar o pintar",
+          "Escuchar un podcast"
+        ]
+      },
+      "social": {
+        "title": "Social",
+        "description": "Cosas para hacer con amigos.",
+        "options": [
+          "Ir a una cafetería",
+          "Ir al cine",
+          "Boliche",
+          "Sala de escape",
+          "Salir a cenar",
+          "Ir de campamento"
+        ]
+      },
+      "creative": {
+        "title": "Creativo",
+        "description": "Actividades creativas y productivas.",
+        "options": [
+          "Escribir algo",
+          "Tocar un instrumento",
+          "Editar fotos",
+          "Grabar un video",
+          "Pintar",
+          "Hacer manualidades"
+        ]
+      },
+      "wellness": {
+        "title": "Bienestar",
+        "description": "Cuídate a ti mismo.",
+        "options": [
+          "Hacer yoga",
+          "Meditar",
+          "Tomar una siesta",
+          "Tomar un baño",
+          "Escribir en un diario",
+          "Hacer ejercicio"
+        ]
+      }
+    }
+  },
+  "tournamentList": {
+    "title": "Torneos",
+    "subtitle": "Elimina rivales hasta llegar al campeón",
+    "filters": {
+      "all": "Todos",
+      "film": "Películas",
+      "oyun": "Juegos",
+      "yemek": "Comida"
+    },
+    "emptyText": "Aún no hay torneos en esta categoría.",
+    "alerts": {
+      "notEnoughData": {
+        "title": "No se pudo iniciar el torneo",
+        "message": "No se encontró suficiente contenido para esta categoría ({{count}} resultados). Inténtalo de nuevo o elige otra categoría."
+      }
+    }
+  },
+  "tournamentPlay": {
+    "roundNames": {
+      "final": "Final",
+      "semiFinal": "Semifinal",
+      "quarterFinal": "Cuartos de final",
+      "topN": "Top {{count}}"
+    },
+    "appLabel": "TORNEO",
+    "matchLabel": "Partido {{number}}",
+    "matchLabelMuted": "/ {{total}}",
+    "championLabel": "🏆 Tu campeón",
+    "backToTournaments": "Volver a torneos",
+    "notFound": "Torneo no encontrado",
+    "goBack": "Volver"
+  },
+  "contact": {
+    "backToSettings": "Ajustes",
+    "topics": {
+      "bug": "Reportar error",
+      "feature": "Solicitud de función",
+      "general": "Comentarios generales",
+      "other": "Otro"
+    },
+    "errorBanner": {
+      "title": "Error al enviar",
+      "text": "Algo salió mal. Inténtalo de nuevo."
+    },
+    "header": {
+      "title": "Contáctanos",
+      "subtitle": "¿Tienes un error, una idea o solo quieres saludar? Leemos cada mensaje."
+    },
+    "topicLabel": "Tema",
+    "email": {
+      "label": "Tu correo (opcional)",
+      "hint": "Solo necesario si quieres una respuesta."
+    },
+    "message": {
+      "label": "Mensaje",
+      "placeholder": "Describe tu problema, idea o comentario...",
+      "charCount": "{{count}} caracteres"
+    },
+    "send": "Enviar mensaje",
+    "sending": "Enviando...",
+    "footerNote": "Con tecnología de Formspree · Tu mensaje va directamente a nuestro equipo.",
+    "success": {
+      "title": "¡Mensaje enviado!",
+      "subtitle": "Gracias por contactarnos. Leemos cada mensaje y te responderemos lo antes posible.",
+      "backButton": "Volver a ajustes",
+      "sendAnother": "Enviar otro mensaje"
+    }
+  },
+  "tournamentCategories": {
+    "mcu": {
+      "title": "Mejor película de Marvel",
+      "subtitle": "Elige a tu campeón del universo Marvel"
+    },
+    "disney": {
+      "title": "Mejor película de Disney",
+      "subtitle": "Elige tu favorita del mundo mágico"
+    },
+    "pixar": {
+      "title": "Mejor película de Pixar",
+      "subtitle": "Elige uno de los clásicos animados"
+    },
+    "star-wars": {
+      "title": "Torneo de Star Wars",
+      "subtitle": "Elige lo mejor de la legendaria saga"
+    },
+    "harry-potter": {
+      "title": "Torneo de Harry Potter",
+      "subtitle": "Elige tu favorito del mundo mágico"
+    },
+    "horror": {
+      "title": "Mejor película de terror",
+      "subtitle": "Elige la que más te asustó"
+    },
+    "action": {
+      "title": "Mejor película de acción",
+      "subtitle": "Elige una de las escenas más emocionantes"
+    },
+    "sci-fi": {
+      "title": "Mejor película de ciencia ficción",
+      "subtitle": "Elige lo mejor del futuro"
+    },
+    "cuisine-italian": {
+      "title": "Mejor plato italiano",
+      "subtitle": "Elige tu favorito de la cocina italiana"
+    },
+    "cuisine-turkish": {
+      "title": "Mejor plato turco",
+      "subtitle": "Elige tu favorito de la cocina turca"
+    },
+    "cuisine-usa": {
+      "title": "Mejor plato americano",
+      "subtitle": "Elige tu favorito de la cocina americana"
+    },
+    "cuisine-french": {
+      "title": "Mejor plato francés",
+      "subtitle": "Elige tu favorito de la cocina francesa"
+    },
+    "cuisine-mexican": {
+      "title": "Mejor plato mexicano",
+      "subtitle": "Elige tu favorito de la cocina mexicana"
+    },
+    "cuisine-indian": {
+      "title": "Mejor plato indio",
+      "subtitle": "Elige tu favorito de la cocina india"
+    },
+    "game-all-time": {
+      "title": "El mejor juego de todos los tiempos",
+      "subtitle": "64 leyendas, un solo campeón"
+    },
+    "game-mmorpg": {
+      "title": "MMORPG",
+      "subtitle": "Elige tu favorito del género MMORPG"
+    },
+    "game-shooter": {
+      "title": "Shooter",
+      "subtitle": "¿Cuál es el mejor juego FPS/TPS?"
+    },
+    "game-battle-royale": {
+      "title": "Battle Royale",
+      "subtitle": "El último en pie gana"
+    },
+    "game-racing": {
+      "title": "Carreras",
+      "subtitle": "Acelera y elige el mejor"
+    },
+    "game-strategy": {
+      "title": "Estrategia",
+      "subtitle": "El campeón de los juegos mentales"
+    },
+    "game-fighting": {
+      "title": "Lucha",
+      "subtitle": "¿Quién gana en el ring?"
+    },
+    "game-action-rpg": {
+      "title": "RPG de acción",
+      "subtitle": "Mejora tu personaje y lucha"
+    },
+    "game-sandbox": {
+      "title": "Sandbox",
+      "subtitle": "Libertad en mundos sin límites"
+    }
+  },
+  "notifications": {
+    "dailyReminder": {
+      "title": "¿No puedes decidir?",
+      "body": "¡Decide al instante con DeciSpin!"
+    }
+  }
+}

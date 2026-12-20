@@ -1,0 +1,1112 @@
+{
+  "common": {
+    "seeAll": "Lihat semua",
+    "manage": "Kelola",
+    "options_other": "{{count}} opsi"
+  },
+  "tabs": {
+    "home": "Beranda",
+    "discover": "Jelajah",
+    "history": "Riwayat",
+    "settings": "Pengaturan"
+  },
+  "greeting": {
+    "morning": "☀️  Selamat pagi",
+    "afternoon": "🌤  Selamat siang",
+    "evening": "🌙  Selamat malam",
+    "night": "🌃  Selamat tidur"
+  },
+  "home": {
+    "title": "Apa yang akan\nkita putuskan hari ini?",
+    "chip": {
+      "spin": "Putar roda",
+      "ai": "Didukung AI",
+      "save": "Simpan & pakai lagi"
+    },
+    "tokenChipLabel": "token",
+    "hero": {
+      "wheelTitle": "Roda",
+      "wheelText": "Buat roda keputusan sendiri dan langsung putar.",
+      "wheelAction": "Buat sekarang",
+      "aiTitle": "AI",
+      "aiText": "Dapatkan saran yang lebih cerdas saat kamu sulit memutuskan.",
+      "aiAction": "Buka AI"
+    },
+    "tournament": {
+      "title": "Turnamen",
+      "text": "Saling adu satu lawan satu sampai tersisa satu juara."
+    },
+    "presetSection": {
+      "title": "Roda Siap Pakai",
+      "subtitle": "Mulai cepat dengan kategori yang sudah disiapkan"
+    },
+    "savedSection": {
+      "title": "Roda Tersimpan",
+      "subtitle": "Pakai lagi roda yang paling sering kamu gunakan",
+      "emptyTitle": "Belum ada roda tersimpan",
+      "emptySubtitle": "Buat roda lalu simpan agar muncul di sini"
+    },
+    "recent": {
+      "title": "Aktivitas Terbaru",
+      "text": "Hasil roda dan saran AI terbaru kamu akan muncul di sini seiring berkembangnya aplikasi.",
+      "button": "Buka Riwayat"
+    }
+  },
+  "quickWheels": {
+    "subtitle": "Ketuk dan langsung putar",
+    "yesNo": {
+      "title": "Ya atau Tidak",
+      "subtitle": "Apakah jawabannya Ya?",
+      "options": [
+        "Ya",
+        "Tidak",
+        "Tidak",
+        "Ya",
+        "Tidak",
+        "Ya",
+        "Ya",
+        "Tidak",
+        "Ya",
+        "Tidak",
+        "Tidak",
+        "Ya"
+      ]
+    },
+    "whatToEat": {
+      "title": "Makan apa?",
+      "subtitle": "Lapar? Putar!",
+      "options": [
+        "🍕 Pizza",
+        "🍔 Burger",
+        "🌮 Taco",
+        "🍣 Sushi",
+        "🍝 Pasta",
+        "🍜 Ramen",
+        "🥙 Kebab",
+        "🍛 Kari",
+        "🥗 Salad",
+        "🥩 Steak",
+        "🍗 Ayam",
+        "🍟 Kentang goreng"
+      ]
+    },
+    "truthOrDare": {
+      "title": "Jujur atau Berani",
+      "subtitle": "Pilih nasibmu",
+      "options": [
+        "Jujur",
+        "Berani",
+        "Berani",
+        "Jujur",
+        "Jujur",
+        "Berani",
+        "Jujur",
+        "Berani",
+        "Berani",
+        "Jujur",
+        "Berani",
+        "Jujur"
+      ]
+    },
+    "halloween": {
+      "title": "Film Halloween",
+      "subtitle": "Malam nonton film horor"
+    },
+    "dice": {
+      "title": "Lempar Dadu",
+      "subtitle": "Coba peruntunganmu"
+    },
+    "rockPaperScissors": {
+      "title": "Batu Gunting Kertas",
+      "subtitle": "Siapa yang menang?"
+    }
+  },
+  "presets": {
+    "shows": {
+      "title": "Serial TV & Film",
+      "subtitle": "Pilih tontonan"
+    },
+    "music": {
+      "title": "Musik",
+      "subtitle": "Cari lagu untuk didengar"
+    },
+    "games": {
+      "title": "Game",
+      "subtitle": "Pilih game untuk dimainkan"
+    },
+    "books": {
+      "title": "Buku",
+      "subtitle": "Pilih bacaan"
+    },
+    "food": {
+      "title": "Makanan",
+      "subtitle": "Makan apa ya?"
+    },
+    "activities": {
+      "title": "Aktivitas",
+      "subtitle": "Cari kegiatan seru"
+    }
+  },
+  "discover": {
+    "eyebrow": "JELAJAH",
+    "title": "Kamu lagi\npengin apa?",
+    "subtitle": "Pilih kategori, lihat opsinya, buat rodamu, lalu putar untuk memutuskan.",
+    "quickLabel": "Putar Cepat",
+    "categoriesDivider": "KATEGORI",
+    "browseAndSpin": "Jelajahi & Putar",
+    "tagMore": "+lainnya",
+    "hint": "Bingung memilih? Buka <bold>tab AI</bold> untuk mendapatkan saran yang dipersonalisasi.",
+    "quickSpins": {
+      "shows": "Nonton apa malam ini?",
+      "music": "Dengerin apa ya?",
+      "games": "Main apa ya?",
+      "books": "Baca apa selanjutnya?",
+      "food": "Makan di mana?",
+      "activities": "Ngapain akhir pekan ini?"
+    },
+    "categories": {
+      "shows": {
+        "title": "Serial TV",
+        "subtitle": "& Film",
+        "description": "Drama, thriller, komedi, dan banyak lagi. Jelajahi genre dan biarkan roda memilih tontonan berikutnya.",
+        "count": "20+ genre",
+        "tags": [
+          "Drama",
+          "Komedi",
+          "Thriller",
+          "Fiksi Ilmiah",
+          "Horor"
+        ]
+      },
+      "music": {
+        "title": "Musik",
+        "subtitle": "& Artis",
+        "description": "Temukan lagu dari berbagai genre. Pilih gaya lalu putar untuk menemukan lagu favorit barumu.",
+        "count": "15+ genre",
+        "tags": [
+          "Pop",
+          "Rock",
+          "Hip Hop",
+          "Elektronik",
+          "Jazz"
+        ]
+      },
+      "games": {
+        "title": "Game",
+        "subtitle": "& Gameplay",
+        "description": "Game gratis dari berbagai genre. Pilih kategori lalu putar untuk menemukan game berikutnya.",
+        "count": "40+ genre",
+        "tags": [
+          "Shooter",
+          "MMORPG",
+          "Battle Royale",
+          "Strategi",
+          "Aksi"
+        ]
+      },
+      "books": {
+        "title": "Buku",
+        "subtitle": "& Bacaan",
+        "description": "Fiksi, thriller, fiksi ilmiah, dan banyak lagi. Jelajahi genre dan biarkan roda memilih bacaan berikutnya.",
+        "count": "20+ genre",
+        "tags": [
+          "Fiksi",
+          "Misteri",
+          "Fiksi Ilmiah",
+          "Biografi",
+          "Fantasi"
+        ]
+      },
+      "food": {
+        "title": "Makan",
+        "subtitle": "Apa",
+        "description": "Jelajahi masakan dari seluruh dunia. Bingung mau makan apa? Putar dan cari tahu.",
+        "count": "15+ masakan",
+        "tags": [
+          "Italia",
+          "Asia",
+          "Turki",
+          "Meksiko",
+          "Cepat saji"
+        ]
+      },
+      "activities": {
+        "title": "Aktivitas",
+        "subtitle": "& Hobi",
+        "description": "Bingung mau ngapain? Pilih gaya dan biarkan roda memberi kejutan.",
+        "count": "5 kategori",
+        "tags": [
+          "Luar ruangan",
+          "Dalam ruangan",
+          "Sosial",
+          "Kreatif",
+          "Kebugaran"
+        ]
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "SARAN AI",
+    "title": "Minta saran cerdas",
+    "subtitle": "Ceritakan apa yang kamu butuhkan, pilih kategori, dan dapatkan sekumpulan saran yang bisa dijadikan roda.",
+    "inputLabel": "Apa yang sedang sulit kamu putuskan?",
+    "inputPlaceholder": "mis. aku pengin makan yang enak malam ini",
+    "categoryTitle": "Kategori",
+    "categories": {
+      "general": "Umum",
+      "food": "Makanan",
+      "movie": "Film",
+      "activity": "Aktivitas"
+    },
+    "missingInfo": {
+      "title": "Info belum lengkap",
+      "message": "Ceritakan apa yang sedang sulit kamu putuskan."
+    },
+    "errorTitle": "Terjadi kesalahan",
+    "thinking": "AI sedang berpikir...",
+    "generateTitle": "Buat saran",
+    "preparing": "Menyiapkan saran, mohon tunggu sebentar.",
+    "footerText_zero": "Setiap pembuatan saran memakai 1 token. Token kamu sudah habis.",
+    "footerText_other": "Setiap pembuatan saran memakai 1 token. Kamu punya {{count}} token.",
+    "generateButton": "Buat Saran AI",
+    "generatingButton": "Membuat...",
+    "watchAdButton": "Tonton Iklan untuk Dapat 2 Token",
+    "earnedAlert": {
+      "title": "Kamu dapat 2 token!",
+      "message": "Sekarang kamu bisa membuat saran AI."
+    },
+    "earn": {
+      "emptyTitle": "Token kamu habis",
+      "lowTitle": "Token hampir habis",
+      "buyCta": "Lihat paket token"
+    }
+  },
+  "discoverItems": {
+    "back": "Kembali",
+    "subtitle": "Pilih favoritmu, lalu putar untuk mendapatkan satu secara acak.",
+    "searchPlaceholder": "Cari di daftar ini…",
+    "loading": "Memuat...",
+    "tryAgain": "Coba Lagi",
+    "selectedInfo": "<bold>{{selected}}</bold> dipilih • menampilkan {{shown}} / {{total}}",
+    "all": "Semua",
+    "reset": "Reset",
+    "noResults": "Tidak ada hasil",
+    "tryDifferentSearch": "Coba pencarian lain.",
+    "optionsSelected_other": "<bold>{{count}}</bold> opsi dipilih",
+    "readyToSpin": "Siap diputar!",
+    "spin": "🎯  Putar",
+    "defaultTitle": "Jelajah",
+    "suffix": {
+      "movies": "Film",
+      "series": "Serial",
+      "tracks": "Lagu",
+      "books": "Buku",
+      "games": "Game"
+    },
+    "errors": {
+      "missingGenre": "Kategori yang dipilih tidak valid. Silakan kembali dan coba lagi.",
+      "parseFailed": "Terjadi kesalahan. Silakan coba lagi.",
+      "genreNotFound": "Kategori tidak ditemukan. Silakan kembali dan pilih kategori lagi.",
+      "noGenreIdSeries": "ID genre untuk serial tidak ditemukan. Silakan kembali dan pilih kategori.",
+      "noResultsFor": "Tidak ada hasil untuk \"{{genre}}\". Coba genre lain.",
+      "noResultsForSimple": "Tidak ada hasil untuk \"{{genre}}\".",
+      "noGamesFor": "Tidak ada game untuk \"{{genre}}\". Coba genre lain.",
+      "noGenreIdMovies": "ID genre untuk film tidak ditemukan. Silakan kembali dan pilih kategori.",
+      "noMoviesFor": "Tidak ada film untuk \"{{genre}}\". Coba genre lain.",
+      "noTracksFor": "Tidak ada lagu untuk \"{{genre}}\". Coba genre lain.",
+      "noBooksFor": "Tidak ada buku untuk \"{{genre}}\". Coba genre lain.",
+      "generalError": "Terjadi kesalahan. Periksa koneksi internet lalu coba lagi."
+    }
+  },
+  "wheelDetail": {
+    "title": "Layar Detail Roda"
+  },
+  "wheelResult": {
+    "tags": {
+      "movie": "Film",
+      "series": "Serial",
+      "music": "Musik",
+      "book": "Buku"
+    },
+    "extra": {
+      "year": "Tahun",
+      "score": "Skor",
+      "runtime": "Durasi",
+      "minutes_other": "{{count}} mnt",
+      "language": "Bahasa",
+      "source": "Sumber",
+      "studioNetwork": "Studio / Jaringan",
+      "network": "Jaringan",
+      "country": "Negara",
+      "mainIngredients": "Bahan utama",
+      "recipeVideo": "Video resep",
+      "youtube": "YouTube",
+      "platform": "Platform",
+      "genre": "Genre",
+      "developer": "Pengembang",
+      "publisher": "Penerbit",
+      "released": "Tanggal Rilis",
+      "album": "Album",
+      "listeners": "Pendengar",
+      "playCount": "Jumlah Putar",
+      "author": "Penulis",
+      "pages": "Halaman",
+      "rating": "Rating"
+    },
+    "poweredBy": {
+      "tmdb": "Didukung oleh TMDB",
+      "tvdb": "Didukung oleh TheTVDB",
+      "mealdb": "Didukung oleh TheMealDB",
+      "freeToGame": "Didukung oleh FreeToGame",
+      "lastfm": "Didukung oleh Last.fm",
+      "googleBooks": "Didukung oleh Google Buku"
+    },
+    "viewOn": {
+      "tmdb": "Lihat di TMDB",
+      "tvdb": "Lihat di TheTVDB",
+      "fullRecipe": "Lihat resep lengkap",
+      "playNow": "Main sekarang",
+      "lastfm": "Buka di Last.fm",
+      "googleBooks": "Lihat di Google Buku"
+    },
+    "about": {
+      "movie": "TENTANG FILM INI",
+      "series": "TENTANG SERIAL INI",
+      "dish": "TENTANG HIDANGAN INI",
+      "track": "TENTANG LAGU INI",
+      "book": "TENTANG BUKU INI",
+      "game": "TENTANG GAME INI"
+    },
+    "showLess": "Tampilkan lebih sedikit",
+    "readMore": "Baca selengkapnya",
+    "viewSource": "Lihat sumber",
+    "empty": {
+      "title": "Belum ada hasil",
+      "text": "Putar roda dulu untuk melihat hasilnya di sini.",
+      "goToSpin": "Ke Layar Putar"
+    },
+    "wheelHasDecided": "RODA SUDAH MEMUTUSKAN",
+    "copied": "Tersalin!",
+    "copy": "Salin",
+    "saved": "Tersimpan",
+    "optsCount_other": "{{count}} opsi",
+    "otherOptionsTitle": "Opsi lain yang tidak menang",
+    "moreOptions_other": "+{{count}} lagi",
+    "spinAgain": "🎯  Putar Lagi",
+    "history": "Riwayat",
+    "newWheel": "Roda Baru",
+    "home": "Beranda"
+  },
+  "wheelSpin": {
+    "eyebrow": "MODE PUTAR",
+    "ready": "SIAP",
+    "live": "LANGSUNG",
+    "untitledWheel": "Roda Tanpa Judul",
+    "subtitle": "Ketuk <bold>Putar Sekarang</bold> dan biarkan roda yang menentukan.",
+    "includedOptions": "Opsi di Roda",
+    "optionsTotal_other": "{{count}} total",
+    "showLess": "Tampilkan lebih sedikit",
+    "showMore_other": "+{{count}} lagi — lihat semua",
+    "spinning": "Memutar...",
+    "spinNow": "Putar Sekarang",
+    "saveWheel": "Simpan Roda Ini",
+    "backToEdit": "Kembali ke Edit",
+    "themeButton": "Tema roda",
+    "alerts": {
+      "ok": "OK",
+      "invalidWheel": {
+        "title": "Roda tidak valid",
+        "message": "Tambahkan minimal 2 opsi yang terisi."
+      },
+      "titleRequired": {
+        "title": "Judul wajib diisi",
+        "message": "Beri judul pada rodamu sebelum menyimpan. Kembali dan edit."
+      },
+      "saved": {
+        "title": "Tersimpan ✓",
+        "message": "\"{{title}}\" ditambahkan ke roda tersimpan kamu."
+      }
+    }
+  },
+  "wheelThemes": {
+    "back": "Kembali",
+    "title": "Tema roda",
+    "subtitle": "Buka dengan token dan miliki selamanya.",
+    "names": {
+      "classic": "Klasik",
+      "sunset": "Senja",
+      "ocean": "Samudra",
+      "forest": "Hutan",
+      "candy": "Permen",
+      "neon": "Neon",
+      "gold": "Emas"
+    },
+    "owned": "Dimiliki",
+    "locked": "Terkunci",
+    "selected": "Dipilih",
+    "use": "Pakai",
+    "cancel": "Batal",
+    "getTokens": "Dapatkan token",
+    "notEnough": {
+      "title": "Token tidak cukup",
+      "message": "{{name}} membutuhkan {{price}} token. Saat ini kamu punya {{tokens}}."
+    },
+    "confirm": {
+      "message": "Gunakan {{price}} token untuk membuka tema ini secara permanen?",
+      "action": "Buka ({{price}})"
+    }
+  },
+  "wheelCreate": {
+    "eyebrow": "RODA KUSTOM",
+    "heroTitle": "Buat\nrodamu",
+    "heroSub": "Tambahkan 2–{{max}} opsi, beri nama, lalu putar.",
+    "titleLabel": "Judul Roda",
+    "optional": "opsional",
+    "titlePlaceholder": "mis. Makan apa malam ini?",
+    "optionsLabel": "Opsi",
+    "moreNeeded_other": "butuh {{count}} lagi",
+    "readyToSpin_other": "{{count}} opsi siap diputar",
+    "add": "Tambah",
+    "optionPlaceholder": "Opsi {{index}}...",
+    "addAnother": "Tambah opsi lain",
+    "maxLimit": "Maks. {{max}}",
+    "optionsReady_other": "{{count}} opsi siap",
+    "needAtLeastTwo": "Minimal 2 opsi",
+    "spinNow": "Putar Sekarang",
+    "addOptionsCta": "Tambah opsi",
+    "templates": {
+      "blank": {
+        "title": "Kosong"
+      },
+      "yesNo": {
+        "title": "Ya / Tidak",
+        "options": "Ya,Tidak"
+      },
+      "food": {
+        "title": "Makan apa?",
+        "options": "Pizza,Burger,Kebab,Pasta,Sushi,Taco"
+      },
+      "activity": {
+        "title": "Ngapain?",
+        "options": "Nonton film,Jalan-jalan,Ngopi,Malam game,Di rumah saja"
+      },
+      "movie": {
+        "title": "Genre film",
+        "options": "Aksi,Komedi,Horor,Drama,Fiksi ilmiah"
+      },
+      "dice": {
+        "title": "Dadu",
+        "options": "1,2,3,4,5,6"
+      }
+    },
+    "alerts": {
+      "ok": "OK",
+      "notEnough": {
+        "title": "Opsi kurang",
+        "message": "Tambahkan minimal 2 opsi untuk memutar roda."
+      },
+      "maxReached": {
+        "title": "Batas maksimum tercapai",
+        "message": "Kamu bisa menambahkan hingga {{max}} opsi."
+      }
+    }
+  },
+  "aiResult": {
+    "emptyTitle": "Belum ada hasil AI",
+    "emptyText": "Buat saran dulu untuk melihat hasilnya di sini.",
+    "goToAI": "Ke AI",
+    "eyebrow": "HASIL AI",
+    "promptLabel": "Permintaan: {{prompt}}",
+    "noPrompt": "Tidak ada permintaan",
+    "footerTitle": "Langkah berikutnya",
+    "footerText": "Kamu bisa mengubah saran ini menjadi roda atau melihat riwayat AI.",
+    "createWheelButton": "Buat Roda dari Saran",
+    "openHistoryButton": "Buka Riwayat AI",
+    "backButton": "Kembali ke AI"
+  },
+  "aiHistory": {
+    "eyebrow": "RIWAYAT AI",
+    "title": "Sesi AI sebelumnya",
+    "subtitle": "Permintaan dan kumpulan saran yang pernah dibuat tersimpan di sini.",
+    "clearButton": "Hapus Riwayat AI",
+    "promptLabel": "Permintaan: {{prompt}}",
+    "noPrompt": "Tanpa permintaan",
+    "createWheelButton": "Buat Roda dari Ini",
+    "emptyTitle": "Belum ada riwayat AI",
+    "emptyText": "Buat saran AI dan hasilnya akan otomatis muncul di sini.",
+    "loadingTitle": "Memuat riwayat AI...",
+    "clearAlert": {
+      "title": "Hapus Riwayat AI",
+      "message": "Hapus semua sesi AI sebelumnya?",
+      "cancel": "Batal",
+      "confirm": "Hapus"
+    }
+  },
+  "tokens": {
+    "back": "Kembali",
+    "emptyBanner": "Token kamu sudah habis. Tonton iklan di bawah untuk mendapat 2 token dan lanjut memakai AI.",
+    "heroLabel": "SALDO KAMU",
+    "heroSub_zero": "Tidak ada token — tonton iklan untuk melanjutkan",
+    "heroSub_other": "{{count}} token tersedia",
+    "progressHint": "Setiap saran AI memakai 1 token",
+    "sections": {
+      "removeAds": "HAPUS IKLAN",
+      "earnTokens": "DAPATKAN TOKEN",
+      "buyTokens": "BELI TOKEN"
+    },
+    "removeAds": {
+      "title": "Hapus Semua Iklan",
+      "subtitle": "Sekali beli · Selamanya",
+      "defaultPrice": "$2,99",
+      "features": {
+        "noAds": "Tidak ada iklan lagi",
+        "bonus": "Langsung dapat bonus +10 token",
+        "support": "Dukung pengembang"
+      }
+    },
+    "adsRemovedBanner": "Iklan dihapus — terima kasih atas dukunganmu!",
+    "watchAd": {
+      "title": "Tonton video singkat",
+      "loading": "Memuat iklan...",
+      "subtitle": "~30 detik · Langsung dapat 2 token",
+      "reward": "+2 🪙"
+    },
+    "earnedAlert": {
+      "title": "🎉 +2 Token!",
+      "message": "Token sudah ditambahkan ke saldo kamu."
+    },
+    "buy": {
+      "tokensLabel": "token",
+      "popularBadge": "PALING HEMAT"
+    },
+    "restore": "Pulihkan Pembelian",
+    "info": "Token hanya dipakai untuk saran AI. Memutar roda selalu gratis."
+  },
+  "ads": {
+    "rewarded": {
+      "button": "Tonton iklan +{{amount}} token",
+      "notReadyTitle": "Iklan belum siap",
+      "notReadyMessage": "Saat ini belum ada iklan yang tersedia. Coba lagi sebentar lagi."
+    }
+  },
+  "history": {
+    "eyebrow": "RIWAYAT",
+    "title": "Linimasa keputusanmu",
+    "subtitle": "Semua putaran dan sesi AI sebelumnya, dikelompokkan berdasarkan sumber dan waktu.",
+    "categories": {
+      "custom": "Roda Kustom",
+      "preset": "Roda Siap Pakai",
+      "ai": "Dibuat oleh AI"
+    },
+    "timeGroups": {
+      "Today": "Hari ini",
+      "Yesterday": "Kemarin",
+      "This Week": "Minggu ini",
+      "Older": "Lebih lama"
+    },
+    "clear": "Hapus",
+    "loading": "Memuat...",
+    "spinAgain": "Putar Lagi",
+    "aiSuggestionChip": "Saran AI",
+    "aiWheelSpinChip": "Putaran Roda AI",
+    "createWheelFromThis": "Buat Roda dari Ini",
+    "empty": {
+      "titles": {
+        "custom": "Belum ada roda kustom",
+        "preset": "Belum ada roda siap pakai",
+        "ai": "Belum ada konten AI"
+      },
+      "aiText": "Gunakan tab AI untuk membuat saran. Hasilnya akan muncul di sini.",
+      "defaultText": "Putaran dari kategori ini akan muncul di sini."
+    },
+    "alerts": {
+      "deleteEntryTitle": "Hapus entri",
+      "deleteEntryMessage": "Hapus item riwayat ini?",
+      "cancel": "Batal",
+      "delete": "Hapus",
+      "clearAiTitle": "Hapus riwayat AI",
+      "clearAllTitle": "Hapus semua riwayat",
+      "clearMessage": "Ini akan menghapus semua isi kategori ini. Lanjutkan?",
+      "clearConfirm": "Hapus"
+    }
+  },
+  "settings": {
+    "eyebrow": "PENGATURAN",
+    "title": "Atur\npengalamanmu",
+    "sections": {
+      "premium": "PREMIUM",
+      "preferences": "PREFERENSI",
+      "data": "DATA & PENYIMPANAN",
+      "support": "DUKUNGAN",
+      "about": "TENTANG",
+      "attributions": "ATRIBUSI",
+      "language": "BAHASA"
+    },
+    "premium": {
+      "adsRemoved": {
+        "title": "Iklan Dihapus",
+        "subtitle": "Terima kasih atas dukunganmu!"
+      },
+      "removeAds": {
+        "title": "Hapus Iklan",
+        "subtitlePrice": "Sekali beli · {{price}}",
+        "subtitleDefault": "Sekali beli · Selamanya"
+      },
+      "restore": {
+        "title": "Pulihkan Pembelian",
+        "subtitle": "Sudah pernah membeli? Pulihkan di sini"
+      }
+    },
+    "preferences": {
+      "haptics": {
+        "title": "Getaran Haptik",
+        "subtitle": "Bergetar saat memutar dan berinteraksi"
+      },
+      "soundEffects": {
+        "title": "Efek Suara",
+        "subtitle": "Putar suara saat memutar roda dan menang turnamen"
+      },
+      "notifications": {
+        "title": "Pengingat Harian",
+        "subtitle": "Kirim pengingat setiap hari pukul 19.00"
+      },
+      "enableNotifications": {
+        "title": "Aktifkan Notifikasi",
+        "subtitle": "Buka pengaturan sistem untuk mengizinkan pengingat"
+      },
+      "saveHistory": {
+        "title": "Simpan Riwayat Putaran",
+        "subtitle": "Simpan hasil setiap kali memutar"
+      },
+      "autoSaveAI": {
+        "title": "Simpan Otomatis Sesi AI",
+        "subtitle": "Simpan saran AI ke riwayat"
+      },
+      "resultAnimation": {
+        "title": "Animasi Hasil",
+        "subtitle": "Tampilkan animasi pemenang di layar hasil"
+      }
+    },
+    "data": {
+      "clearWheelHistory": {
+        "title": "Hapus Riwayat Roda",
+        "subtitle": "Hapus semua hasil putaran sebelumnya"
+      },
+      "clearAIHistory": {
+        "title": "Hapus Riwayat AI",
+        "subtitle": "Hapus semua sesi AI sebelumnya"
+      },
+      "clearSavedWheels": {
+        "title": "Hapus Roda Tersimpan",
+        "subtitle": "Hapus semua roda yang kamu simpan"
+      },
+      "clearAll": {
+        "title": "Hapus Semua Data",
+        "subtitle": "Kembalikan semuanya ke pengaturan awal"
+      }
+    },
+    "support": {
+      "rateApp": {
+        "title": "Beri Rating Aplikasi",
+        "subtitle": "Bantu kami berkembang dengan ulasan"
+      },
+      "trySnapzia": {
+        "title": "Coba Snapzia",
+        "subtitle": "Aplikasi editor tangkapan layar kami — cek yuk"
+      },
+      "contact": {
+        "title": "Hubungi Kami",
+        "subtitle": "Kirim masukan atau laporkan masalah"
+      },
+      "privacyPolicy": {
+        "title": "Kebijakan Privasi",
+        "subtitle": "Baca kebijakan privasi kami"
+      }
+    },
+    "about": {
+      "appName": "Nama Aplikasi",
+      "version": "Versi",
+      "developer": "Pengembang"
+    },
+    "attributions": {
+      "rowTitle": "Atribusi",
+      "rowSubtitle": "Lihat asal data",
+      "tvMovies": "Serial TV & Film",
+      "tvMoviesValue": "Didukung oleh TheTVDB",
+      "music": "Musik",
+      "musicValue": "Didukung oleh Last.fm",
+      "movies": "Film",
+      "moviesValue": "Didukung oleh TMDB",
+      "games": "Game",
+      "gamesValue": "Didukung oleh FreeToGame",
+      "food": "Makanan",
+      "foodValue": "Didukung oleh TheMealDB"
+    },
+    "footer": "Dibuat dengan ❤️ oleh WaveForge",
+    "alerts": {
+      "cancel": "Batal",
+      "clear": "Hapus",
+      "clearEverything": "Hapus Semuanya",
+      "done": "Selesai",
+      "clearWheelHistory": {
+        "title": "Hapus Riwayat Roda",
+        "message": "Semua hasil putaran sebelumnya akan dihapus secara permanen."
+      },
+      "clearAIHistory": {
+        "title": "Hapus Riwayat AI",
+        "message": "Semua sesi AI sebelumnya akan dihapus secara permanen."
+      },
+      "clearSavedWheels": {
+        "title": "Hapus Roda Tersimpan",
+        "message": "Semua roda tersimpan kamu akan dihapus secara permanen."
+      },
+      "clearAll": {
+        "title": "Hapus Semua Data",
+        "message": "Ini akan menghapus riwayat roda, riwayat AI, dan roda tersimpan, serta mengatur ulang pengaturanmu. Tindakan ini tidak dapat dibatalkan."
+      },
+      "doneMessages": {
+        "wheelHistoryCleared": "Riwayat roda dihapus.",
+        "aiHistoryCleared": "Riwayat AI dihapus.",
+        "savedWheelsCleared": "Roda tersimpan dihapus.",
+        "allCleared": "Semua data dihapus dan pengaturan diatur ulang."
+      },
+      "notificationsDisabled": {
+        "title": "Notifikasi nonaktif",
+        "message": "Aktifkan notifikasi di pengaturan sistem untuk menerima pengingat harian.",
+        "openSettings": "Buka Pengaturan",
+        "ok": "OK"
+      }
+    },
+    "language": {
+      "rowTitle": "Bahasa Aplikasi",
+      "names": {
+        "tr": "Turki",
+        "en": "Inggris",
+        "fr": "Prancis",
+        "de": "Jerman",
+        "it": "Italia",
+        "es": "Spanyol",
+        "pt": "Portugis (Brasil)",
+        "ru": "Rusia",
+        "id": "Indonesia"
+      }
+    }
+  },
+  "discoverCategory": {
+    "back": "Jelajah",
+    "loadingText": "Memuat...",
+    "tapToBrowse": "Ketuk untuk menjelajah",
+    "emptyTitle": "Tidak ada hasil",
+    "emptyText": "Tidak ada yang cocok dengan \"{{query}}\".",
+    "searchPlaceholder": {
+      "seriesGenres": "Cari genre serial…",
+      "movieGenres": "Cari genre film…",
+      "cuisines": "Cari masakan & kategori…",
+      "gameGenres": "Cari genre game…",
+      "activityTypes": "Cari jenis aktivitas…",
+      "musicGenres": "Cari genre musik…",
+      "bookGenres": "Cari genre buku…",
+      "default": "Cari…"
+    },
+    "segment": {
+      "series": "Serial",
+      "movies": "Film"
+    },
+    "config": {
+      "shows": {
+        "eyebrow": "SERIAL TV & FILM",
+        "title": "Pilih genre",
+        "subtitle": "Pilih genre, tentukan favoritmu, lalu putar."
+      },
+      "food": {
+        "eyebrow": "MAKANAN",
+        "title": "Lagi pengin apa?",
+        "subtitle": "Pilih masakan atau kategori untuk membuat rodamu."
+      },
+      "activities": {
+        "eyebrow": "AKTIVITAS",
+        "title": "Pilih suasana",
+        "subtitle": "Pilih kategori dan biarkan roda yang memutuskan."
+      },
+      "games": {
+        "eyebrow": "GAME",
+        "title": "Pilih genre",
+        "subtitle": "Pilih genre dan buat roda game."
+      },
+      "music": {
+        "eyebrow": "MUSIK",
+        "title": "Pilih genre",
+        "subtitle": "Pilih genre musik dan buat roda playlist."
+      },
+      "books": {
+        "eyebrow": "BUKU",
+        "title": "Pilih genre",
+        "subtitle": "Pilih genre buku, tentukan favoritmu, lalu putar."
+      },
+      "default": {
+        "eyebrow": "JELAJAH",
+        "title": "Pilih genre",
+        "subtitle": "Pilih kategori."
+      }
+    },
+    "sections": {
+      "shows": {
+        "seriesTitle": "Genre serial",
+        "moviesTitle": "Genre film",
+        "seriesSubtitle": "Temukan serial berdasarkan genre.",
+        "moviesSubtitle": "Temukan film berdasarkan genre."
+      },
+      "food": {
+        "areasEyebrow": "MEALDB",
+        "areasTitle": "Masakan",
+        "areasSubtitle": "Pilih wilayah",
+        "categoriesEyebrow": "MEALDB",
+        "categoriesTitle": "Kategori",
+        "categoriesSubtitle": "Pilih kategori"
+      },
+      "activities": {
+        "eyebrow": "IDE",
+        "title": "Jenis aktivitas",
+        "subtitle": "Pilih suasana"
+      },
+      "games": {
+        "eyebrow": "GRATIS",
+        "title": "Genre game",
+        "subtitle": "Pilih genre"
+      },
+      "music": {
+        "eyebrow": "LAST.FM",
+        "title": "Genre musik",
+        "subtitle": "Pilih genre"
+      },
+      "books": {
+        "eyebrow": "GOOGLE BUKU",
+        "title": "Genre buku",
+        "subtitle": "Pilih genre"
+      }
+    },
+    "itemSubtitle": {
+      "series": "Serial",
+      "cuisine": "Masakan",
+      "category": "Kategori",
+      "freeToPlay": "Gratis",
+      "genre": "Genre"
+    },
+    "itemTitleSuffix": {
+      "series": "Serial {{name}}",
+      "movies": "Film {{name}}",
+      "books": "Buku {{name}}"
+    },
+    "activities": {
+      "outdoor": {
+        "title": "Luar ruangan",
+        "description": "Taman, hiking, bersepeda, dan lainnya.",
+        "options": [
+          "Pergi ke taman",
+          "Naik sepeda",
+          "Jalan-jalan",
+          "Piknik",
+          "Foto-foto",
+          "Lari"
+        ]
+      },
+      "indoor": {
+        "title": "Dalam ruangan",
+        "description": "Kegiatan seru yang bisa dilakukan di rumah.",
+        "options": [
+          "Nonton film",
+          "Baca buku",
+          "Main game",
+          "Masak sesuatu",
+          "Dengarkan musik",
+          "Menggambar atau melukis",
+          "Dengarkan podcast"
+        ]
+      },
+      "social": {
+        "title": "Sosial",
+        "description": "Kegiatan bareng teman.",
+        "options": [
+          "Nongkrong di kafe",
+          "Nonton di bioskop",
+          "Boling",
+          "Escape room",
+          "Makan malam bareng",
+          "Camping"
+        ]
+      },
+      "creative": {
+        "title": "Kreatif",
+        "description": "Kegiatan kreatif dan produktif.",
+        "options": [
+          "Menulis sesuatu",
+          "Main alat musik",
+          "Edit foto",
+          "Bikin video",
+          "Melukis",
+          "Bikin kerajinan"
+        ]
+      },
+      "wellness": {
+        "title": "Kebugaran",
+        "description": "Rawat dirimu sendiri.",
+        "options": [
+          "Yoga",
+          "Meditasi",
+          "Tidur siang",
+          "Berendam air hangat",
+          "Menulis jurnal",
+          "Olahraga"
+        ]
+      }
+    }
+  },
+  "tournamentList": {
+    "title": "Turnamen",
+    "subtitle": "Saling singkirkan sampai ada juara",
+    "filters": {
+      "all": "Semua",
+      "film": "Film",
+      "oyun": "Game",
+      "yemek": "Makanan"
+    },
+    "emptyText": "Belum ada turnamen di kategori ini.",
+    "alerts": {
+      "notEnoughData": {
+        "title": "Tidak dapat memulai turnamen",
+        "message": "Konten untuk kategori ini kurang ({{count}} hasil). Coba lagi atau pilih kategori lain."
+      }
+    }
+  },
+  "tournamentPlay": {
+    "roundNames": {
+      "final": "Final",
+      "semiFinal": "Semifinal",
+      "quarterFinal": "Perempat Final",
+      "topN": "{{count}} Besar"
+    },
+    "appLabel": "TURNAMEN",
+    "matchLabel": "Pertandingan {{number}}",
+    "matchLabelMuted": "/ {{total}}",
+    "championLabel": "🏆 Juaramu",
+    "backToTournaments": "Kembali ke Turnamen",
+    "notFound": "Turnamen tidak ditemukan",
+    "goBack": "Kembali"
+  },
+  "contact": {
+    "backToSettings": "Pengaturan",
+    "topics": {
+      "bug": "Laporan Bug",
+      "feature": "Permintaan Fitur",
+      "general": "Masukan Umum",
+      "other": "Lainnya"
+    },
+    "errorBanner": {
+      "title": "Gagal mengirim",
+      "text": "Terjadi kesalahan. Silakan coba lagi."
+    },
+    "header": {
+      "title": "Hubungi Kami",
+      "subtitle": "Menemukan bug, punya ide, atau sekadar ingin menyapa? Kami membaca setiap pesan."
+    },
+    "topicLabel": "Topik",
+    "email": {
+      "label": "Email kamu (opsional)",
+      "hint": "Hanya perlu diisi jika kamu ingin dibalas."
+    },
+    "message": {
+      "label": "Pesan",
+      "placeholder": "Jelaskan masalah, ide, atau masukanmu...",
+      "charCount": "{{count}} karakter"
+    },
+    "send": "Kirim Pesan",
+    "sending": "Mengirim...",
+    "footerNote": "Didukung oleh Formspree · Pesanmu langsung sampai ke tim kami.",
+    "success": {
+      "title": "Pesan Terkirim!",
+      "subtitle": "Terima kasih sudah menghubungi kami. Kami membaca setiap pesan dan akan membalas secepatnya.",
+      "backButton": "Kembali ke Pengaturan",
+      "sendAnother": "Kirim Lagi"
+    }
+  },
+  "tournamentCategories": {
+    "mcu": {
+      "title": "Film Marvel Terbaik",
+      "subtitle": "Pilih jagoanmu dari semesta Marvel"
+    },
+    "disney": {
+      "title": "Film Disney Terbaik",
+      "subtitle": "Pilih favoritmu dari dunia ajaib"
+    },
+    "pixar": {
+      "title": "Film Pixar Terbaik",
+      "subtitle": "Pilih salah satu animasi klasik"
+    },
+    "star-wars": {
+      "title": "Turnamen Star Wars",
+      "subtitle": "Pilih yang terbaik dari saga legendaris"
+    },
+    "harry-potter": {
+      "title": "Turnamen Harry Potter",
+      "subtitle": "Pilih favoritmu dari dunia penyihir"
+    },
+    "horror": {
+      "title": "Film Horor Terbaik",
+      "subtitle": "Pilih yang paling bikin kamu takut"
+    },
+    "action": {
+      "title": "Film Aksi Terbaik",
+      "subtitle": "Pilih salah satu adegan yang bikin tegang"
+    },
+    "sci-fi": {
+      "title": "Film Fiksi Ilmiah Terbaik",
+      "subtitle": "Pilih yang terbaik dari masa depan"
+    },
+    "all-time-movie": {
+      "title": "Film Terhebat Sepanjang Masa",
+      "subtitle": "64 film legendaris, satu juara"
+    },
+    "game-all-time": {
+      "title": "Game Terhebat Sepanjang Masa",
+      "subtitle": "64 legenda, satu juara"
+    },
+    "game-mmorpg": {
+      "title": "Game MMORPG Terbaik",
+      "subtitle": "Pilih favoritmu dari genre MMORPG"
+    },
+    "game-shooter": {
+      "title": "Shooter",
+      "subtitle": "Game FPS/TPS mana yang terbaik?"
+    },
+    "game-battle-royale": {
+      "title": "Battle Royale",
+      "subtitle": "Yang bertahan terakhir menang"
+    },
+    "game-racing": {
+      "title": "Balap",
+      "subtitle": "Gas pol, pilih yang terbaik"
+    },
+    "game-strategy": {
+      "title": "Strategi",
+      "subtitle": "Juara adu otak"
+    },
+    "game-fighting": {
+      "title": "Pertarungan",
+      "subtitle": "Siapa yang menang di arena?"
+    },
+    "game-action-rpg": {
+      "title": "Action RPG",
+      "subtitle": "Naikkan level karaktermu dan bertarung"
+    },
+    "game-sandbox": {
+      "title": "Sandbox",
+      "subtitle": "Bebas di dunia tanpa batas"
+    }
+  },
+  "notifications": {
+    "dailyReminder": {
+      "title": "Bingung memilih?",
+      "body": "Putuskan seketika dengan DeciSpin!"
+    }
+  }
+}

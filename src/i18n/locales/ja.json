@@ -1,0 +1,1114 @@
+{
+  "common": {
+    "seeAll": "すべて見る",
+    "manage": "管理",
+    "options_other": "{{count}}件の選択肢"
+  },
+  "tabs": {
+    "home": "ホーム",
+    "discover": "見つける",
+    "history": "履歴",
+    "settings": "設定"
+  },
+  "greeting": {
+    "morning": "☀️  おはようございます",
+    "afternoon": "🌤  こんにちは",
+    "evening": "🌙  こんばんは",
+    "night": "🌃  おやすみなさい"
+  },
+  "home": {
+    "title": "今日は何を\n決めますか？",
+    "chip": {
+      "spin": "ルーレットを回す",
+      "ai": "AI搭載",
+      "save": "保存して再利用"
+    },
+    "tokenChipLabel": "トークン",
+    "hero": {
+      "wheelTitle": "ルーレット",
+      "wheelText": "オリジナルの決定ルーレットを作って、すぐに回せます。",
+      "wheelAction": "今すぐ作成",
+      "aiTitle": "AI",
+      "aiText": "決められないときは、よりスマートな提案を受け取りましょう。",
+      "aiAction": "AIを開く"
+    },
+    "tournament": {
+      "title": "トーナメント",
+      "text": "1対1で勝ち抜き、最後の1つのチャンピオンを決めます。"
+    },
+    "presetSection": {
+      "title": "用意済みルーレット",
+      "subtitle": "用意されたカテゴリーですばやく始めましょう"
+    },
+    "savedSection": {
+      "title": "保存したルーレット",
+      "subtitle": "よく使うルーレットをすばやく再利用",
+      "emptyTitle": "保存したルーレットはまだありません",
+      "emptySubtitle": "ルーレットを作成して保存すると、ここに表示されます"
+    },
+    "recent": {
+      "title": "最近のアクティビティ",
+      "text": "最新のルーレット結果やAIの提案が、アプリの成長に合わせてここに表示されます。",
+      "button": "履歴を開く"
+    }
+  },
+  "quickWheels": {
+    "subtitle": "タップしてすぐ回そう",
+    "yesNo": {
+      "title": "イエス・ノー",
+      "subtitle": "答えはイエス？",
+      "options": [
+        "イエス",
+        "ノー",
+        "ノー",
+        "イエス",
+        "ノー",
+        "イエス",
+        "イエス",
+        "ノー",
+        "イエス",
+        "ノー",
+        "ノー",
+        "イエス"
+      ]
+    },
+    "whatToEat": {
+      "title": "何を食べる？",
+      "subtitle": "お腹がすいた？回そう！",
+      "options": [
+        "🍕 ピザ",
+        "🍔 ハンバーガー",
+        "🌮 タコス",
+        "🍣 寿司",
+        "🍝 パスタ",
+        "🍜 ラーメン",
+        "🥙 ケバブ",
+        "🍛 カレー",
+        "🥗 サラダ",
+        "🥩 ステーキ",
+        "🍗 チキン",
+        "🍟 フライドポテト"
+      ]
+    },
+    "truthOrDare": {
+      "title": "真実か挑戦か",
+      "subtitle": "運命を選ぼう",
+      "options": [
+        "真実",
+        "挑戦",
+        "挑戦",
+        "真実",
+        "真実",
+        "挑戦",
+        "真実",
+        "挑戦",
+        "挑戦",
+        "真実",
+        "挑戦",
+        "真実"
+      ]
+    },
+    "halloween": {
+      "title": "ハロウィン映画",
+      "subtitle": "ゾクゾクする映画の夜"
+    },
+    "dice": {
+      "title": "サイコロを振る",
+      "subtitle": "運試ししよう"
+    },
+    "rockPaperScissors": {
+      "title": "じゃんけん",
+      "subtitle": "勝つのはどっち？"
+    }
+  },
+  "presets": {
+    "shows": {
+      "title": "ドラマ・映画",
+      "subtitle": "観るものを選ぼう"
+    },
+    "music": {
+      "title": "音楽",
+      "subtitle": "聴くものを見つけよう"
+    },
+    "games": {
+      "title": "ゲーム",
+      "subtitle": "遊ぶゲームを選ぼう"
+    },
+    "books": {
+      "title": "本",
+      "subtitle": "読むものを選ぼう"
+    },
+    "food": {
+      "title": "食べ物",
+      "subtitle": "何を食べよう？"
+    },
+    "activities": {
+      "title": "アクティビティ",
+      "subtitle": "やることを見つけよう"
+    }
+  },
+  "discover": {
+    "eyebrow": "見つける",
+    "title": "今日は何の\n気分ですか？",
+    "subtitle": "カテゴリーを選んで、選択肢を見て、ルーレットを作って回して決めましょう。",
+    "quickLabel": "クイック回転",
+    "categoriesDivider": "カテゴリー",
+    "browseAndSpin": "見て回す",
+    "tagMore": "+もっと",
+    "hint": "選べませんか？<bold>AIタブ</bold>でおすすめの提案を受け取りましょう。",
+    "quickSpins": {
+      "shows": "今夜は何を観よう？",
+      "music": "何を聴こう？",
+      "games": "何を遊ぼう？",
+      "books": "次は何を読もう？",
+      "food": "どこで食べよう？",
+      "activities": "週末は何をしよう？"
+    },
+    "categories": {
+      "shows": {
+        "title": "ドラマ",
+        "subtitle": "・映画",
+        "description": "ドラマ、スリラー、コメディなど。ジャンルを見て、次に観るものをルーレットに決めてもらいましょう。",
+        "count": "20以上のジャンル",
+        "tags": [
+          "ドラマ",
+          "コメディ",
+          "スリラー",
+          "SF",
+          "ホラー"
+        ]
+      },
+      "music": {
+        "title": "音楽",
+        "subtitle": "・アーティスト",
+        "description": "あらゆるジャンルの曲を発見。スタイルを選んで回し、次のお気に入りを見つけましょう。",
+        "count": "15以上のジャンル",
+        "tags": [
+          "ポップ",
+          "ロック",
+          "ヒップホップ",
+          "エレクトロニック",
+          "ジャズ"
+        ]
+      },
+      "games": {
+        "title": "ゲーム",
+        "subtitle": "・プレイ",
+        "description": "あらゆるジャンルの無料ゲーム。カテゴリーを選んで回し、次のゲームを見つけましょう。",
+        "count": "40以上のジャンル",
+        "tags": [
+          "シューター",
+          "MMORPG",
+          "バトルロイヤル",
+          "ストラテジー",
+          "アクション"
+        ]
+      },
+      "books": {
+        "title": "本",
+        "subtitle": "・読書",
+        "description": "小説、スリラー、SFなど。ジャンルを見て、次に読む本をルーレットに決めてもらいましょう。",
+        "count": "20以上のジャンル",
+        "tags": [
+          "小説",
+          "ミステリー",
+          "SF",
+          "伝記",
+          "ファンタジー"
+        ]
+      },
+      "food": {
+        "title": "何を",
+        "subtitle": "食べる？",
+        "description": "世界中の料理を探索。何を食べるか決められないときは、回して確かめましょう。",
+        "count": "15以上の料理",
+        "tags": [
+          "イタリアン",
+          "アジア料理",
+          "トルコ料理",
+          "メキシコ料理",
+          "ファストフード"
+        ]
+      },
+      "activities": {
+        "title": "アクティビティ",
+        "subtitle": "・趣味",
+        "description": "時間の使い方に迷っていませんか？スタイルを選んで、ルーレットに驚かせてもらいましょう。",
+        "count": "5つのカテゴリー",
+        "tags": [
+          "アウトドア",
+          "インドア",
+          "ソーシャル",
+          "クリエイティブ",
+          "ウェルネス"
+        ]
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "AIの提案",
+    "title": "スマートな提案をもらう",
+    "subtitle": "必要なことを伝えてカテゴリーを選ぶと、ルーレットにできる提案セットが届きます。",
+    "inputLabel": "何を決めたいですか？",
+    "inputPlaceholder": "例：今夜はおいしいものが食べたい",
+    "categoryTitle": "カテゴリー",
+    "categories": {
+      "general": "一般",
+      "food": "食べ物",
+      "movie": "映画",
+      "activity": "アクティビティ"
+    },
+    "missingInfo": {
+      "title": "情報が足りません",
+      "message": "何を決めたいか教えてください。"
+    },
+    "errorTitle": "問題が発生しました",
+    "thinking": "AIが考えています...",
+    "generateTitle": "提案を生成",
+    "preparing": "提案を準備しています。しばらくお待ちください。",
+    "footerText_zero": "生成1回につき1トークンを消費します。トークンが残っていません。",
+    "footerText_other": "生成1回につき1トークンを消費します。残り{{count}}トークンです。",
+    "generateButton": "AIの提案を生成",
+    "generatingButton": "生成中...",
+    "watchAdButton": "広告を見て2トークンを獲得",
+    "earnedAlert": {
+      "title": "2トークンを獲得しました！",
+      "message": "AIの提案を生成できるようになりました。"
+    },
+    "earn": {
+      "emptyTitle": "トークンがなくなりました",
+      "lowTitle": "トークンが残りわずかです",
+      "buyCta": "トークンパックを見る"
+    }
+  },
+  "discoverItems": {
+    "back": "戻る",
+    "subtitle": "お気に入りを選んでから、回してランダムに1つ選びましょう。",
+    "searchPlaceholder": "このリストを検索…",
+    "loading": "読み込み中...",
+    "tryAgain": "もう一度試す",
+    "selectedInfo": "<bold>{{selected}}</bold>件選択中 • {{total}}件中{{shown}}件を表示",
+    "all": "すべて",
+    "reset": "リセット",
+    "noResults": "結果なし",
+    "tryDifferentSearch": "別のキーワードで検索してください。",
+    "optionsSelected_other": "<bold>{{count}}</bold>件の選択肢を選択中",
+    "readyToSpin": "回す準備ができました！",
+    "spin": "🎯  回す",
+    "defaultTitle": "見つける",
+    "suffix": {
+      "movies": "映画",
+      "series": "シリーズ",
+      "tracks": "楽曲",
+      "books": "本",
+      "games": "ゲーム"
+    },
+    "errors": {
+      "missingGenre": "無効なカテゴリーが選択されました。戻ってもう一度お試しください。",
+      "parseFailed": "問題が発生しました。もう一度お試しください。",
+      "genreNotFound": "カテゴリーが見つかりません。戻ってカテゴリーを選び直してください。",
+      "noGenreIdSeries": "シリーズのジャンルIDが見つかりません。戻ってカテゴリーを選んでください。",
+      "noResultsFor": "「{{genre}}」の結果が見つかりません。別のジャンルをお試しください。",
+      "noResultsForSimple": "「{{genre}}」の結果が見つかりません。",
+      "noGamesFor": "「{{genre}}」のゲームが見つかりません。別のジャンルをお試しください。",
+      "noGenreIdMovies": "映画のジャンルIDが見つかりません。戻ってカテゴリーを選んでください。",
+      "noMoviesFor": "「{{genre}}」の映画が見つかりません。別のジャンルをお試しください。",
+      "noTracksFor": "「{{genre}}」の楽曲が見つかりません。別のジャンルをお試しください。",
+      "noBooksFor": "「{{genre}}」の本が見つかりません。別のジャンルをお試しください。",
+      "generalError": "問題が発生しました。接続を確認してもう一度お試しください。"
+    }
+  },
+  "wheelDetail": {
+    "title": "ルーレット詳細画面"
+  },
+  "wheelResult": {
+    "tags": {
+      "movie": "映画",
+      "series": "シリーズ",
+      "music": "音楽",
+      "book": "本"
+    },
+    "extra": {
+      "year": "年",
+      "score": "スコア",
+      "runtime": "上映時間",
+      "minutes_other": "{{count}}分",
+      "language": "言語",
+      "source": "出典",
+      "studioNetwork": "スタジオ／放送局",
+      "network": "放送局",
+      "country": "国",
+      "mainIngredients": "主な材料",
+      "recipeVideo": "レシピ動画",
+      "youtube": "YouTube",
+      "platform": "プラットフォーム",
+      "genre": "ジャンル",
+      "developer": "開発元",
+      "publisher": "販売元",
+      "released": "発売日",
+      "album": "アルバム",
+      "listeners": "リスナー数",
+      "playCount": "再生回数",
+      "author": "著者",
+      "pages": "ページ数",
+      "rating": "評価"
+    },
+    "poweredBy": {
+      "tmdb": "提供：TMDB",
+      "tvdb": "提供：TheTVDB",
+      "mealdb": "提供：TheMealDB",
+      "freeToGame": "提供：FreeToGame",
+      "lastfm": "提供：Last.fm",
+      "googleBooks": "提供：Google ブックス"
+    },
+    "viewOn": {
+      "tmdb": "TMDBで見る",
+      "tvdb": "TheTVDBで見る",
+      "fullRecipe": "レシピ全文を見る",
+      "playNow": "今すぐプレイ",
+      "lastfm": "Last.fmで開く",
+      "googleBooks": "Google ブックスで見る"
+    },
+    "about": {
+      "movie": "この映画について",
+      "series": "このシリーズについて",
+      "dish": "この料理について",
+      "track": "この楽曲について",
+      "book": "この本について",
+      "game": "このゲームについて"
+    },
+    "showLess": "折りたたむ",
+    "readMore": "続きを読む",
+    "viewSource": "出典を見る",
+    "empty": {
+      "title": "まだ結果がありません",
+      "text": "まずルーレットを回すと、ここに結果が表示されます。",
+      "goToSpin": "回す画面へ"
+    },
+    "wheelHasDecided": "ルーレットが決めました",
+    "copied": "コピーしました！",
+    "copy": "コピー",
+    "saved": "保存済み",
+    "optsCount_other": "{{count}}件の選択肢",
+    "otherOptionsTitle": "選ばれなかった他の選択肢",
+    "moreOptions_other": "他{{count}}件",
+    "spinAgain": "🎯  もう一度回す",
+    "history": "履歴",
+    "newWheel": "新しいルーレット",
+    "home": "ホーム"
+  },
+  "wheelSpin": {
+    "eyebrow": "回転モード",
+    "ready": "準備完了",
+    "live": "回転中",
+    "untitledWheel": "無題のルーレット",
+    "subtitle": "<bold>今すぐ回す</bold>をタップして、ルーレットに最終判断を任せましょう。",
+    "includedOptions": "含まれる選択肢",
+    "optionsTotal_other": "合計{{count}}件",
+    "showLess": "折りたたむ",
+    "showMore_other": "他{{count}}件 — すべて見る",
+    "spinning": "回転中...",
+    "spinNow": "今すぐ回す",
+    "saveWheel": "このルーレットを保存",
+    "backToEdit": "編集に戻る",
+    "themeButton": "ルーレットのテーマ",
+    "alerts": {
+      "ok": "OK",
+      "invalidWheel": {
+        "title": "無効なルーレット",
+        "message": "入力済みの選択肢を2つ以上追加してください。"
+      },
+      "titleRequired": {
+        "title": "タイトルが必要です",
+        "message": "保存する前にルーレットのタイトルを付けてください。戻って編集してください。"
+      },
+      "saved": {
+        "title": "保存しました ✓",
+        "message": "「{{title}}」を保存したルーレットに追加しました。"
+      }
+    }
+  },
+  "wheelThemes": {
+    "back": "戻る",
+    "title": "ルーレットのテーマ",
+    "subtitle": "トークンで解放して、ずっと自分のものに。",
+    "names": {
+      "classic": "クラシック",
+      "sunset": "サンセット",
+      "ocean": "オーシャン",
+      "forest": "フォレスト",
+      "candy": "キャンディ",
+      "neon": "ネオン",
+      "gold": "ゴールド"
+    },
+    "owned": "解放済み",
+    "locked": "ロック中",
+    "selected": "選択中",
+    "use": "使う",
+    "cancel": "キャンセル",
+    "getTokens": "トークンを入手",
+    "notEnough": {
+      "title": "トークンが足りません",
+      "message": "{{name}}には{{price}}トークンが必要です。現在の所持数は{{tokens}}です。"
+    },
+    "confirm": {
+      "message": "{{price}}トークンを使って、このテーマを永久に解放しますか?",
+      "action": "解放する({{price}})"
+    }
+  },
+  "wheelCreate": {
+    "eyebrow": "オリジナルルーレット",
+    "heroTitle": "ルーレットを\n作ろう",
+    "heroSub": "選択肢を2～{{max}}件追加し、名前を付けて回しましょう。",
+    "titleLabel": "ルーレットのタイトル",
+    "optional": "任意",
+    "titlePlaceholder": "例：今夜は何を食べる？",
+    "optionsLabel": "選択肢",
+    "moreNeeded_other": "あと{{count}}件必要です",
+    "readyToSpin_other": "{{count}}件の選択肢で回せます",
+    "add": "追加",
+    "optionPlaceholder": "選択肢{{index}}...",
+    "addAnother": "選択肢を追加",
+    "maxLimit": "最大{{max}}件",
+    "optionsReady_other": "{{count}}件の選択肢が準備完了",
+    "needAtLeastTwo": "2件以上必要です",
+    "spinNow": "今すぐ回す",
+    "addOptionsCta": "選択肢を追加",
+    "templates": {
+      "blank": {
+        "title": "空白"
+      },
+      "yesNo": {
+        "title": "イエス／ノー",
+        "options": "イエス,ノー"
+      },
+      "food": {
+        "title": "何を食べる？",
+        "options": "ピザ,ハンバーガー,ケバブ,パスタ,寿司,タコス"
+      },
+      "activity": {
+        "title": "何をする？",
+        "options": "映画,散歩,カフェ,ゲームの夜,家で過ごす"
+      },
+      "movie": {
+        "title": "映画のジャンル",
+        "options": "アクション,コメディ,ホラー,ドラマ,SF"
+      },
+      "dice": {
+        "title": "サイコロ",
+        "options": "1,2,3,4,5,6"
+      }
+    },
+    "alerts": {
+      "ok": "OK",
+      "notEnough": {
+        "title": "選択肢が足りません",
+        "message": "ルーレットを回すには選択肢を2つ以上追加してください。"
+      },
+      "maxReached": {
+        "title": "上限に達しました",
+        "message": "選択肢は最大{{max}}件まで追加できます。"
+      }
+    }
+  },
+  "aiResult": {
+    "emptyTitle": "AIの結果はまだありません",
+    "emptyText": "まず提案を生成すると、ここに結果が表示されます。",
+    "goToAI": "AIへ移動",
+    "eyebrow": "AIの結果",
+    "promptLabel": "リクエスト：{{prompt}}",
+    "noPrompt": "リクエストなし",
+    "footerTitle": "次のステップ",
+    "footerText": "この提案をルーレットにしたり、AIの履歴を確認したりできます。",
+    "createWheelButton": "提案からルーレットを作成",
+    "openHistoryButton": "AI履歴を開く",
+    "backButton": "AIに戻る"
+  },
+  "aiHistory": {
+    "eyebrow": "AI履歴",
+    "title": "過去のAIセッション",
+    "subtitle": "これまでのリクエストと生成された提案セットがここに保存されます。",
+    "clearButton": "AI履歴を削除",
+    "promptLabel": "リクエスト：{{prompt}}",
+    "noPrompt": "リクエストなし",
+    "createWheelButton": "これからルーレットを作成",
+    "emptyTitle": "AI履歴はまだありません",
+    "emptyText": "AIの提案を生成すると、自動的にここに表示されます。",
+    "loadingTitle": "AI履歴を読み込み中...",
+    "clearAlert": {
+      "title": "AI履歴を削除",
+      "message": "過去のAIセッションをすべて削除しますか？",
+      "cancel": "キャンセル",
+      "confirm": "削除"
+    }
+  },
+  "tokens": {
+    "back": "戻る",
+    "emptyBanner": "トークンがなくなりました。下の広告を見て2トークンを獲得し、AIを使い続けましょう。",
+    "heroLabel": "残高",
+    "heroSub_zero": "トークンなし — 広告を見て続ける",
+    "heroSub_other": "{{count}}トークン利用可能",
+    "progressHint": "AIの提案1回につき1トークンを消費します",
+    "sections": {
+      "removeAds": "広告を削除",
+      "earnTokens": "トークンを獲得",
+      "buyTokens": "トークンを購入"
+    },
+    "removeAds": {
+      "title": "すべての広告を削除",
+      "subtitle": "1回のご購入 · ずっと有効",
+      "defaultPrice": "$2.99",
+      "features": {
+        "noAds": "広告が表示されなくなります",
+        "bonus": "すぐに+10ボーナストークン",
+        "support": "開発者を応援"
+      }
+    },
+    "adsRemovedBanner": "広告を削除しました — ご支援ありがとうございます！",
+    "watchAd": {
+      "title": "短い動画を見る",
+      "loading": "広告を読み込み中...",
+      "subtitle": "約30秒 · すぐに2トークン獲得",
+      "reward": "+2 🪙"
+    },
+    "earnedAlert": {
+      "title": "🎉 +2トークン！",
+      "message": "トークンが残高に追加されました。"
+    },
+    "buy": {
+      "tokensLabel": "トークン",
+      "popularBadge": "いちばんお得"
+    },
+    "restore": "購入を復元",
+    "info": "トークンはAIの提案にのみ使用します。ルーレットを回すのは常に無料です。"
+  },
+  "ads": {
+    "rewarded": {
+      "button": "広告を見て+{{amount}}トークン",
+      "notReadyTitle": "広告の準備ができていません",
+      "notReadyMessage": "現在表示できる広告がありません。しばらくしてからもう一度お試しください。"
+    }
+  },
+  "history": {
+    "eyebrow": "履歴",
+    "title": "あなたの決定タイムライン",
+    "subtitle": "これまでのすべての回転とAIセッションを、種類と時期ごとにまとめています。",
+    "categories": {
+      "custom": "オリジナルルーレット",
+      "preset": "用意済みルーレット",
+      "ai": "AI生成"
+    },
+    "timeGroups": {
+      "Today": "今日",
+      "Yesterday": "昨日",
+      "This Week": "今週",
+      "Older": "それ以前"
+    },
+    "clear": "削除",
+    "loading": "読み込み中...",
+    "spinAgain": "もう一度回す",
+    "aiSuggestionChip": "AIの提案",
+    "aiWheelSpinChip": "AIルーレット回転",
+    "createWheelFromThis": "これからルーレットを作成",
+    "empty": {
+      "titles": {
+        "custom": "オリジナルルーレットはまだありません",
+        "preset": "用意済みルーレットはまだありません",
+        "ai": "AIコンテンツはまだありません"
+      },
+      "aiText": "AIタブで提案を生成すると、ここに表示されます。",
+      "defaultText": "このカテゴリーの回転結果がここに表示されます。"
+    },
+    "alerts": {
+      "deleteEntryTitle": "項目を削除",
+      "deleteEntryMessage": "この履歴項目を削除しますか？",
+      "cancel": "キャンセル",
+      "delete": "削除",
+      "clearAiTitle": "AI履歴を削除",
+      "clearAllTitle": "すべての履歴を削除",
+      "clearMessage": "このカテゴリーのすべてが削除されます。続けますか？",
+      "clearConfirm": "削除"
+    }
+  },
+  "settings": {
+    "eyebrow": "設定",
+    "title": "使い方を\nカスタマイズ",
+    "sections": {
+      "premium": "プレミアム",
+      "preferences": "環境設定",
+      "data": "データとストレージ",
+      "support": "サポート",
+      "about": "アプリについて",
+      "attributions": "クレジット",
+      "language": "言語"
+    },
+    "premium": {
+      "adsRemoved": {
+        "title": "広告を削除済み",
+        "subtitle": "ご支援ありがとうございます！"
+      },
+      "removeAds": {
+        "title": "広告を削除",
+        "subtitlePrice": "1回のご購入 · {{price}}",
+        "subtitleDefault": "1回のご購入 · ずっと有効"
+      },
+      "restore": {
+        "title": "購入を復元",
+        "subtitle": "購入済みですか？ここで復元できます"
+      }
+    },
+    "preferences": {
+      "haptics": {
+        "title": "触覚フィードバック",
+        "subtitle": "回転や操作時に振動します"
+      },
+      "soundEffects": {
+        "title": "効果音",
+        "subtitle": "回転やトーナメントの勝利時に音を鳴らします"
+      },
+      "notifications": {
+        "title": "毎日のリマインダー",
+        "subtitle": "毎日19:00にリマインダーを送信します"
+      },
+      "enableNotifications": {
+        "title": "通知を有効にする",
+        "subtitle": "システム設定を開いてリマインダーを許可します"
+      },
+      "saveHistory": {
+        "title": "回転履歴を保存",
+        "subtitle": "回すたびに結果を保存します"
+      },
+      "autoSaveAI": {
+        "title": "AIセッションを自動保存",
+        "subtitle": "AIの提案を履歴に保存します"
+      },
+      "resultAnimation": {
+        "title": "結果アニメーション",
+        "subtitle": "結果画面で勝者のアニメーションを表示します"
+      }
+    },
+    "data": {
+      "clearWheelHistory": {
+        "title": "ルーレット履歴を削除",
+        "subtitle": "過去の回転結果をすべて削除します"
+      },
+      "clearAIHistory": {
+        "title": "AI履歴を削除",
+        "subtitle": "過去のAIセッションをすべて削除します"
+      },
+      "clearSavedWheels": {
+        "title": "保存したルーレットを削除",
+        "subtitle": "保存したルーレットをすべて削除します"
+      },
+      "clearAll": {
+        "title": "すべてのデータを削除",
+        "subtitle": "すべてを初期設定に戻します"
+      }
+    },
+    "support": {
+      "rateApp": {
+        "title": "アプリを評価",
+        "subtitle": "レビューでアプリの成長を応援してください"
+      },
+      "trySnapzia": {
+        "title": "Snapziaを試す",
+        "subtitle": "スクリーンショット編集アプリ — ぜひチェックしてください"
+      },
+      "contact": {
+        "title": "お問い合わせ",
+        "subtitle": "ご意見の送信や問題の報告はこちら"
+      },
+      "privacyPolicy": {
+        "title": "プライバシーポリシー",
+        "subtitle": "プライバシーポリシーを読む"
+      }
+    },
+    "about": {
+      "appName": "アプリ名",
+      "version": "バージョン",
+      "developer": "開発者"
+    },
+    "attributions": {
+      "rowTitle": "クレジット",
+      "rowSubtitle": "データの提供元を見る",
+      "tvMovies": "ドラマ・映画",
+      "tvMoviesValue": "提供：TheTVDB",
+      "music": "音楽",
+      "musicValue": "提供：Last.fm",
+      "movies": "映画",
+      "moviesValue": "提供：TMDB",
+      "games": "ゲーム",
+      "gamesValue": "提供：FreeToGame",
+      "food": "食べ物",
+      "foodValue": "提供：TheMealDB"
+    },
+    "footer": "WaveForgeが❤️を込めて制作",
+    "alerts": {
+      "cancel": "キャンセル",
+      "clear": "削除",
+      "clearEverything": "すべて削除",
+      "done": "完了",
+      "clearWheelHistory": {
+        "title": "ルーレット履歴を削除",
+        "message": "過去の回転結果はすべて完全に削除されます。"
+      },
+      "clearAIHistory": {
+        "title": "AI履歴を削除",
+        "message": "過去のAIセッションはすべて完全に削除されます。"
+      },
+      "clearSavedWheels": {
+        "title": "保存したルーレットを削除",
+        "message": "保存したルーレットはすべて完全に削除されます。"
+      },
+      "clearAll": {
+        "title": "すべてのデータを削除",
+        "message": "ルーレット履歴、AI履歴、保存したルーレットが削除され、設定がリセットされます。この操作は元に戻せません。"
+      },
+      "doneMessages": {
+        "wheelHistoryCleared": "ルーレット履歴を削除しました。",
+        "aiHistoryCleared": "AI履歴を削除しました。",
+        "savedWheelsCleared": "保存したルーレットを削除しました。",
+        "allCleared": "すべてのデータを削除し、設定をリセットしました。"
+      },
+      "notificationsDisabled": {
+        "title": "通知がオフです",
+        "message": "毎日のリマインダーを受け取るには、システム設定で通知を有効にしてください。",
+        "openSettings": "設定を開く",
+        "ok": "OK"
+      }
+    },
+    "language": {
+      "rowTitle": "アプリの言語",
+      "names": {
+        "tr": "トルコ語",
+        "en": "英語",
+        "fr": "フランス語",
+        "de": "ドイツ語",
+        "it": "イタリア語",
+        "es": "スペイン語",
+        "pt": "ポルトガル語（ブラジル）",
+        "ru": "ロシア語",
+        "id": "インドネシア語",
+        "ja": "日本語",
+        "ko": "韓国語"
+      }
+    }
+  },
+  "discoverCategory": {
+    "back": "見つける",
+    "loadingText": "読み込み中...",
+    "tapToBrowse": "タップして見る",
+    "emptyTitle": "結果なし",
+    "emptyText": "「{{query}}」に一致するものはありません。",
+    "searchPlaceholder": {
+      "seriesGenres": "シリーズのジャンルを検索…",
+      "movieGenres": "映画のジャンルを検索…",
+      "cuisines": "料理とカテゴリーを検索…",
+      "gameGenres": "ゲームのジャンルを検索…",
+      "activityTypes": "アクティビティの種類を検索…",
+      "musicGenres": "音楽のジャンルを検索…",
+      "bookGenres": "本のジャンルを検索…",
+      "default": "検索…"
+    },
+    "segment": {
+      "series": "シリーズ",
+      "movies": "映画"
+    },
+    "config": {
+      "shows": {
+        "eyebrow": "ドラマ・映画",
+        "title": "ジャンルを選ぼう",
+        "subtitle": "ジャンルを選び、お気に入りを選んで回しましょう。"
+      },
+      "food": {
+        "eyebrow": "食べ物",
+        "title": "何が食べたい？",
+        "subtitle": "料理かカテゴリーを選んでルーレットを作りましょう。"
+      },
+      "activities": {
+        "eyebrow": "アクティビティ",
+        "title": "気分を選ぼう",
+        "subtitle": "カテゴリーを選んで、ルーレットに決めてもらいましょう。"
+      },
+      "games": {
+        "eyebrow": "ゲーム",
+        "title": "ジャンルを選ぼう",
+        "subtitle": "ジャンルを選んでゲームのルーレットを作りましょう。"
+      },
+      "music": {
+        "eyebrow": "音楽",
+        "title": "ジャンルを選ぼう",
+        "subtitle": "音楽のジャンルを選んでプレイリストのルーレットを作りましょう。"
+      },
+      "books": {
+        "eyebrow": "本",
+        "title": "ジャンルを選ぼう",
+        "subtitle": "本のジャンルを選び、お気に入りを選んで回しましょう。"
+      },
+      "default": {
+        "eyebrow": "見つける",
+        "title": "ジャンルを選ぼう",
+        "subtitle": "カテゴリーを選んでください。"
+      }
+    },
+    "sections": {
+      "shows": {
+        "seriesTitle": "シリーズのジャンル",
+        "moviesTitle": "映画のジャンル",
+        "seriesSubtitle": "ジャンルでシリーズを探そう。",
+        "moviesSubtitle": "ジャンルで映画を探そう。"
+      },
+      "food": {
+        "areasEyebrow": "MEALDB",
+        "areasTitle": "料理",
+        "areasSubtitle": "地域を選ぶ",
+        "categoriesEyebrow": "MEALDB",
+        "categoriesTitle": "カテゴリー",
+        "categoriesSubtitle": "カテゴリーを選ぶ"
+      },
+      "activities": {
+        "eyebrow": "アイデア",
+        "title": "アクティビティの種類",
+        "subtitle": "気分を選ぶ"
+      },
+      "games": {
+        "eyebrow": "基本プレイ無料",
+        "title": "ゲームのジャンル",
+        "subtitle": "ジャンルを選ぶ"
+      },
+      "music": {
+        "eyebrow": "LAST.FM",
+        "title": "音楽のジャンル",
+        "subtitle": "ジャンルを選ぶ"
+      },
+      "books": {
+        "eyebrow": "GOOGLE ブックス",
+        "title": "本のジャンル",
+        "subtitle": "ジャンルを選ぶ"
+      }
+    },
+    "itemSubtitle": {
+      "series": "シリーズ",
+      "cuisine": "料理",
+      "category": "カテゴリー",
+      "freeToPlay": "基本プレイ無料",
+      "genre": "ジャンル"
+    },
+    "itemTitleSuffix": {
+      "series": "{{name}}のシリーズ",
+      "movies": "{{name}}の映画",
+      "books": "{{name}}の本"
+    },
+    "activities": {
+      "outdoor": {
+        "title": "アウトドア",
+        "description": "公園、ハイキング、サイクリングなど。",
+        "options": [
+          "公園に行く",
+          "自転車に乗る",
+          "散歩する",
+          "ピクニックをする",
+          "写真を撮る",
+          "ランニングに行く"
+        ]
+      },
+      "indoor": {
+        "title": "インドア",
+        "description": "家でできる楽しいこと。",
+        "options": [
+          "映画を観る",
+          "本を読む",
+          "ゲームをする",
+          "料理をする",
+          "音楽を聴く",
+          "絵を描く",
+          "ポッドキャストを聴く"
+        ]
+      },
+      "social": {
+        "title": "ソーシャル",
+        "description": "友だちとできること。",
+        "options": [
+          "カフェに行く",
+          "映画館に行く",
+          "ボウリング",
+          "脱出ゲーム",
+          "夕食に行く",
+          "キャンプに行く"
+        ]
+      },
+      "creative": {
+        "title": "クリエイティブ",
+        "description": "創造的で生産的な活動。",
+        "options": [
+          "文章を書く",
+          "楽器を演奏する",
+          "写真を編集する",
+          "動画を撮る",
+          "絵の具で描く",
+          "工作をする"
+        ]
+      },
+      "wellness": {
+        "title": "ウェルネス",
+        "description": "自分をいたわりましょう。",
+        "options": [
+          "ヨガをする",
+          "瞑想する",
+          "昼寝する",
+          "お風呂に入る",
+          "日記を書く",
+          "運動する"
+        ]
+      }
+    }
+  },
+  "tournamentList": {
+    "title": "トーナメント",
+    "subtitle": "勝ち抜いてチャンピオンを決めよう",
+    "filters": {
+      "all": "すべて",
+      "film": "映画",
+      "oyun": "ゲーム",
+      "yemek": "食べ物"
+    },
+    "emptyText": "このカテゴリーのトーナメントはまだありません。",
+    "alerts": {
+      "notEnoughData": {
+        "title": "トーナメントを開始できません",
+        "message": "このカテゴリーのコンテンツが足りません（{{count}}件）。もう一度試すか、別のカテゴリーを選んでください。"
+      }
+    }
+  },
+  "tournamentPlay": {
+    "roundNames": {
+      "final": "決勝",
+      "semiFinal": "準決勝",
+      "quarterFinal": "準々決勝",
+      "topN": "トップ{{count}}"
+    },
+    "appLabel": "トーナメント",
+    "matchLabel": "第{{number}}試合",
+    "matchLabelMuted": "/ {{total}}",
+    "championLabel": "🏆 あなたのチャンピオン",
+    "backToTournaments": "トーナメント一覧に戻る",
+    "notFound": "トーナメントが見つかりません",
+    "goBack": "戻る"
+  },
+  "contact": {
+    "backToSettings": "設定",
+    "topics": {
+      "bug": "不具合の報告",
+      "feature": "機能のリクエスト",
+      "general": "一般的なご意見",
+      "other": "その他"
+    },
+    "errorBanner": {
+      "title": "送信に失敗しました",
+      "text": "問題が発生しました。もう一度お試しください。"
+    },
+    "header": {
+      "title": "お問い合わせ",
+      "subtitle": "不具合やアイデア、ひとことメッセージなど、すべて目を通しています。"
+    },
+    "topicLabel": "トピック",
+    "email": {
+      "label": "メールアドレス（任意）",
+      "hint": "返信が必要な場合のみ入力してください。"
+    },
+    "message": {
+      "label": "メッセージ",
+      "placeholder": "問題、アイデア、ご意見をご記入ください...",
+      "charCount": "{{count}}文字"
+    },
+    "send": "メッセージを送信",
+    "sending": "送信中...",
+    "footerNote": "Formspree提供 · メッセージは開発チームに直接届きます。",
+    "success": {
+      "title": "送信しました！",
+      "subtitle": "ご連絡ありがとうございます。すべてのメッセージに目を通し、できるだけ早く返信します。",
+      "backButton": "設定に戻る",
+      "sendAnother": "もう1通送る"
+    }
+  },
+  "tournamentCategories": {
+    "mcu": {
+      "title": "最高のマーベル映画",
+      "subtitle": "マーベル・ユニバースからチャンピオンを選ぼう"
+    },
+    "disney": {
+      "title": "最高のディズニー映画",
+      "subtitle": "魔法の世界からお気に入りを選ぼう"
+    },
+    "pixar": {
+      "title": "最高のピクサー映画",
+      "subtitle": "アニメの名作から1本選ぼう"
+    },
+    "star-wars": {
+      "title": "スター・ウォーズ トーナメント",
+      "subtitle": "伝説のサーガから最高の1本を選ぼう"
+    },
+    "harry-potter": {
+      "title": "ハリー・ポッター トーナメント",
+      "subtitle": "魔法界からお気に入りを選ぼう"
+    },
+    "horror": {
+      "title": "最高のホラー映画",
+      "subtitle": "いちばん怖かった作品を選ぼう"
+    },
+    "action": {
+      "title": "最高のアクション映画",
+      "subtitle": "息をのむシーンの1本を選ぼう"
+    },
+    "sci-fi": {
+      "title": "最高のSF映画",
+      "subtitle": "未来のベストを選ぼう"
+    },
+    "all-time-movie": {
+      "title": "歴代最高の映画",
+      "subtitle": "64本の伝説的映画、チャンピオンは1本"
+    },
+    "game-all-time": {
+      "title": "歴代最高のゲーム",
+      "subtitle": "64の伝説、チャンピオンは1つ"
+    },
+    "game-mmorpg": {
+      "title": "最高のMMORPG",
+      "subtitle": "MMORPGジャンルからお気に入りを選ぼう"
+    },
+    "game-shooter": {
+      "title": "シューター",
+      "subtitle": "最高のFPS/TPSゲームはどれ？"
+    },
+    "game-battle-royale": {
+      "title": "バトルロイヤル",
+      "subtitle": "最後まで生き残った者が勝ち"
+    },
+    "game-racing": {
+      "title": "レーシング",
+      "subtitle": "アクセル全開で最高の1本を選ぼう"
+    },
+    "game-strategy": {
+      "title": "ストラテジー",
+      "subtitle": "頭脳戦ゲームのチャンピオン"
+    },
+    "game-fighting": {
+      "title": "格闘",
+      "subtitle": "リングで勝つのは誰？"
+    },
+    "game-action-rpg": {
+      "title": "アクションRPG",
+      "subtitle": "キャラを育てて戦おう"
+    },
+    "game-sandbox": {
+      "title": "サンドボックス",
+      "subtitle": "果てしない世界で自由に"
+    }
+  },
+  "notifications": {
+    "dailyReminder": {
+      "title": "決められませんか？",
+      "body": "DeciSpinですぐに決めましょう！"
+    }
+  }
+}
