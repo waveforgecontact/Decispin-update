@@ -1,4 +1,3 @@
-import { useEffect, useRef } from 'react';
 import {
     InterstitialAd,
     RewardedAd,
@@ -42,8 +41,11 @@ type FullScreenConfig = {
     create: () => AdLike;
     loadedEvent: any;
     rewardEvent: any | null;
-    reloadAfterClose: boolean;
-    preloadOnMount: boolean;
+    /**
+     * Kapanışta / gösterim hatasında otomatik yeniden yükleme istenip istenmediği.
+     * Tanımsızsa (veya false dönerse) reklam sadece show() / load() çağrılırsa yüklenir.
+     */
+    wantsPreload?: () => boolean;
 };
 
 const INTERSTITIAL_CONFIG: FullScreenConfig = {
@@ -51,158 +53,179 @@ const INTERSTITIAL_CONFIG: FullScreenConfig = {
     loadedEvent: AdEventType.LOADED,
     rewardEvent: null,
     // Interstitial her açılışta değil, sadece gösterileceği zaman yüklenir (load()).
-    reloadAfterClose: false,
-    preloadOnMount: false,
 };
 
 const REWARDED_CONFIG: FullScreenConfig = {
     create: () => RewardedAd.createForAdRequest(REWARDED_ID) as unknown as AdLike,
     loadedEvent: RewardedAdEventType.LOADED,
     rewardEvent: RewardedAdEventType.EARNED_REWARD,
-    // Token ekranında kullanıcı art arda izleyebilir; ekran açıkken tekrar yükle.
-    reloadAfterClose: true,
-    preloadOnMount: true,
+    // Rewarded açılışta ve kapanışta körü körüne yüklenmez; show() / load() ile istenir.
 };
 
-function waitForLoad(
-    loadedRef: React.MutableRefObject<boolean>,
-    giveUp: () => boolean,
-    timeoutMs = LOAD_WAIT_MS
-): Promise<boolean> {
-    return new Promise((resolve) => {
-        if (loadedRef.current) { resolve(true); return; }
-        const interval = setInterval(() => {
-            if (loadedRef.current) {
-                clearInterval(interval);
-                clearTimeout(timer);
-                resolve(true);
-            } else if (giveUp()) {
-                // yükleme hatası + retry hakkı bitti: boşuna bekletme
-                clearInterval(interval);
-                clearTimeout(timer);
-                resolve(false);
-            }
-        }, 200);
-        const timer = setTimeout(() => {
-            clearInterval(interval);
-            resolve(false);
-        }, timeoutMs);
-    });
-}
+/**
+ * Her reklam birimi için TEK bir denetleyici (modül seviyesinde).
+ * Eskiden her ekranda ayrı hook örneği vardı: aynı ad unit'e eşzamanlı birden fazla
+ * istek atılıyor ve ekrandan çıkılınca yüklenmiş reklam gösterilmeden çöpe gidiyordu.
+ * Artık yüklü reklam ekranlar arasında korunur.
+ */
+class FullScreenAdController {
+    private readonly config: FullScreenConfig;
+    private ad: AdLike | null = null;
+    private loaded = false;
+    private loading = false;
+    private loadedAt = 0;
+    private showing = false; // reklam şu an ekranda
+    private showRequested = false; // show() çağrısı sürüyor (eşzamanlı çift show'u engeller)
+    private retryCount = 0;
+    private retryTimer: ReturnType<typeof setTimeout> | null = null;
+    private unsubs: (() => void)[] = [];
 
-function useFullScreenAd(config: FullScreenConfig) {
-    const adRef = useRef<AdLike | null>(null);
-    const loadedRef = useRef(false);
-    const loadingRef = useRef(false);
-    const loadedAtRef = useRef(0);
-    const showingRef = useRef(false);
-    const retryCountRef = useRef(0);
-    const retryTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-    const unsubscribeRef = useRef<(() => void)[]>([]);
-    const mountedRef = useRef(true);
+    constructor(config: FullScreenConfig) {
+        this.config = config;
+    }
 
-    const clearRetryTimer = () => {
-        if (retryTimerRef.current) {
-            clearTimeout(retryTimerRef.current);
-            retryTimerRef.current = null;
+    private clearRetryTimer() {
+        if (this.retryTimer) {
+            clearTimeout(this.retryTimer);
+            this.retryTimer = null;
         }
-    };
+    }
 
-    const clearListeners = () => {
-        unsubscribeRef.current.forEach((fn) => fn());
-        unsubscribeRef.current = [];
-    };
+    private clearListeners() {
+        this.unsubs.forEach((fn) => fn());
+        this.unsubs = [];
+    }
 
-    const isFresh = () =>
-        loadedRef.current && Date.now() - loadedAtRef.current < AD_EXPIRY_MS;
+    private canRequest() {
+        return !useAdStore.getState().adsRemoved;
+    }
 
-    const load = () => {
-        if (!mountedRef.current) return;
-        if (useAdStore.getState().adsRemoved) return;
-        if (loadingRef.current || showingRef.current) return;
-        if (isFresh()) return;
+    private isFresh() {
+        return this.loaded && Date.now() - this.loadedAt < AD_EXPIRY_MS;
+    }
 
-        clearRetryTimer();
-        clearListeners();
+    private discard() {
+        this.clearRetryTimer();
+        this.clearListeners();
+        this.ad = null;
+        this.loaded = false;
+        this.loading = false;
+    }
 
-        const ad = config.create();
-        adRef.current = ad;
-        loadedRef.current = false;
-        loadingRef.current = true;
+    private requestLoad() {
+        if (!this.canRequest()) return;
+        if (this.loading || this.showing) return;
+        if (this.isFresh()) return;
 
-        const unsubLoaded = ad.addAdEventListener(config.loadedEvent, () => {
-            loadedRef.current = true;
-            loadingRef.current = false;
-            loadedAtRef.current = Date.now();
-            retryCountRef.current = 0;
+        this.clearRetryTimer();
+        this.clearListeners();
+
+        const ad = this.config.create();
+        this.ad = ad;
+        this.loaded = false;
+        this.loading = true;
+
+        const unsubLoaded = ad.addAdEventListener(this.config.loadedEvent, () => {
+            this.loaded = true;
+            this.loading = false;
+            this.loadedAt = Date.now();
+            this.retryCount = 0;
         });
 
         const unsubError = ad.addAdEventListener(AdEventType.ERROR, () => {
-            loadedRef.current = false;
-            loadingRef.current = false;
-            if (!mountedRef.current || showingRef.current) return;
-            if (retryCountRef.current >= MAX_RETRIES) return;
+            this.loaded = false;
+            this.loading = false;
+            if (this.showing) return;
+            if (this.retryCount >= MAX_RETRIES) return;
 
-            const delay = RETRY_DELAY_MS * Math.pow(2, retryCountRef.current);
-            retryCountRef.current += 1;
-            retryTimerRef.current = setTimeout(() => {
-                retryTimerRef.current = null;
-                load();
+            const delay = RETRY_DELAY_MS * Math.pow(2, this.retryCount);
+            this.retryCount += 1;
+            this.retryTimer = setTimeout(() => {
+                this.retryTimer = null;
+                this.requestLoad();
             }, delay);
         });
 
-        unsubscribeRef.current.push(unsubLoaded, unsubError);
+        this.unsubs.push(unsubLoaded, unsubError);
         ad.load();
+    }
+
+    /** Dışarıya açılan yükleme: retry sayacını sıfırlar. Zaten yükleniyorsa / hazırsa etkisizdir. */
+    load = () => {
+        this.retryCount = 0;
+        this.requestLoad();
     };
 
-    // Dışarıya açılan yükleme: retry sayacını sıfırlar.
-    const preload = () => {
-        retryCountRef.current = 0;
-        load();
+    /** Politika "yüklemek istiyorum" diyorsa yükler (kapanış / hata sonrası çağrılır). */
+    maybePreload = () => {
+        if (this.config.wantsPreload?.()) this.load();
     };
 
-    useEffect(() => {
-        mountedRef.current = true;
-        if (config.preloadOnMount) preload();
-        return () => {
-            mountedRef.current = false;
-            clearRetryTimer();
-            clearListeners();
-        };
-    }, []);
+    /** Gösterilmeye hazır, süresi dolmamış bir reklam var mı? */
+    isReady = () => this.canRequest() && this.isFresh();
 
-    // Gösterilmeye hazır, süresi dolmamış bir reklam var mı?
-    const isReady = () => !useAdStore.getState().adsRemoved && isFresh();
+    private waitForLoad(timeoutMs: number, giveUp: () => boolean): Promise<boolean> {
+        return new Promise((resolve) => {
+            if (this.loaded) {
+                resolve(true);
+                return;
+            }
+            const interval = setInterval(() => {
+                if (this.loaded) {
+                    clearInterval(interval);
+                    clearTimeout(timer);
+                    resolve(true);
+                } else if (giveUp()) {
+                    // yükleme hatası + retry hakkı bitti: boşuna bekletme
+                    clearInterval(interval);
+                    clearTimeout(timer);
+                    resolve(false);
+                }
+            }, 200);
+            const timer = setTimeout(() => {
+                clearInterval(interval);
+                resolve(false);
+            }, timeoutMs);
+        });
+    }
 
-    const show = async (options: ShowAdOptions = {}): Promise<boolean> => {
+    show = async (options: ShowAdOptions = {}): Promise<boolean> => {
+        // Aynı anda ikinci bir show() çağrısı (çift dokunuş, iki ekran) reddedilir.
+        if (this.showRequested || this.showing) return false;
+        this.showRequested = true;
+        try {
+            return await this.runShow(options);
+        } finally {
+            this.showRequested = false;
+        }
+    };
+
+    private async runShow(options: ShowAdOptions): Promise<boolean> {
         const { maxWaitMs = LOAD_WAIT_MS, shouldAbort } = options;
 
-        if (useAdStore.getState().adsRemoved) return false;
-        if (showingRef.current) return false;
+        if (!this.canRequest()) return false;
         if (shouldAbort?.()) return false;
 
-        if (loadedRef.current && !isFresh()) loadedRef.current = false; // süresi dolmuş
+        if (this.loaded && !this.isFresh()) this.discard(); // süresi dolmuş
 
-        if (!loadedRef.current) {
+        if (!this.loaded) {
             // Hiç bekleyemiyorsak (ör. kullanıcı çıkıyor) boşuna yeni istek de atma.
             if (maxWaitMs <= 0) return false;
-            preload();
+            this.load();
         }
 
-        const isLoaded = await waitForLoad(
-            loadedRef,
+        const isLoaded = await this.waitForLoad(
+            maxWaitMs,
             () =>
-                !mountedRef.current ||
                 !!shouldAbort?.() ||
-                (!loadingRef.current && retryTimerRef.current === null && !loadedRef.current),
-            maxWaitMs
+                (!this.loading && this.retryTimer === null && !this.loaded)
         );
-        const ad = adRef.current;
-        if (!isLoaded || !ad || !mountedRef.current) return false;
+        const ad = this.ad;
+        if (!isLoaded || !ad) return false;
         // Beklerken kullanıcı çıkmış olabilir: reklam yüklü kalır, sonraki sefere kullanılır.
         if (shouldAbort?.()) return false;
 
-        showingRef.current = true;
+        this.showing = true;
         // Tam ekran reklam kapanınca AppState 'active' olur; App Open reklamın
         // hemen arkasından çıkmasını engelle.
         useAdStore.getState().suppressAppOpenAd(APP_OPEN_SUPPRESS_BEFORE_SHOW_MS);
@@ -216,43 +239,60 @@ function useFullScreenAd(config: FullScreenConfig) {
                 if (settled) return;
                 settled = true;
                 unsubs.forEach((fn) => fn());
-                showingRef.current = false;
-                loadedRef.current = false;
-                loadingRef.current = false;
+                this.showing = false;
+                // Gösterilen reklam tek kullanımlıktır.
+                this.discard();
                 useAdStore.getState().suppressAppOpenAd(APP_OPEN_SUPPRESS_AFTER_CLOSE_MS);
                 resolve(result);
-                if (config.reloadAfterClose) preload();
+                // Hemen yeniden yüklemek yerine sadece politika (gösterim yaklaşıyorsa) isterse yükle.
+                this.maybePreload();
             };
 
-            if (config.rewardEvent) {
+            if (this.config.rewardEvent) {
                 unsubs.push(
-                    ad.addAdEventListener(config.rewardEvent, () => { rewarded = true; })
+                    ad.addAdEventListener(this.config.rewardEvent, () => {
+                        rewarded = true;
+                    })
                 );
             }
             unsubs.push(
                 ad.addAdEventListener(AdEventType.CLOSED, () =>
-                    finish(config.rewardEvent ? rewarded : true)
+                    finish(this.config.rewardEvent ? rewarded : true)
                 )
             );
             unsubs.push(ad.addAdEventListener(AdEventType.ERROR, () => finish(false)));
 
             ad.show().catch(() => finish(false));
         });
-    };
-
-    return { load: preload, show, isReady };
+    }
 }
+
+const interstitialController = new FullScreenAdController(INTERSTITIAL_CONFIG);
+const rewardedController = new FullScreenAdController(REWARDED_CONFIG);
+
+const interstitialApi = {
+    load: interstitialController.load,
+    show: interstitialController.show,
+    isReady: interstitialController.isReady,
+};
+
+const rewardedApi = {
+    load: rewardedController.load,
+    show: rewardedController.show,
+    isReady: rewardedController.isReady,
+};
 
 /**
  * Interstitial: mount'ta YÜKLEMEZ. Gösterilmesi kesinleşince load() çağır
  * (ör. sonuç ekranında bekleyen reklam varsa), sonra show().
  * show() yüklenmemişse kendisi de yükler ama kullanıcıyı bekletir.
+ * Tüm ekranlar aynı (tek) denetleyiciyi paylaşır; yüklü reklam ekrandan çıkılınca kaybolmaz.
  */
 export function useInterstitialAd() {
-    return useFullScreenAd(INTERSTITIAL_CONFIG);
+    return interstitialApi;
 }
 
-/** Rewarded: ekran açılınca yükler (token ekranı), reklam kaldırıldıysa yüklemez. */
+/** Rewarded: tüm ekranlar aynı (tek) denetleyiciyi paylaşır. */
 export function useRewardedAd() {
-    return useFullScreenAd(REWARDED_CONFIG);
+    return rewardedApi;
 }

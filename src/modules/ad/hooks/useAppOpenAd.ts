@@ -17,7 +17,10 @@ const MIN_BACKGROUND_MS = 30 * 1000;
 /**
  * - Cold start'ta HİÇBİR ZAMAN reklam göstermez.
  * - adStore.armAppOpenAd() çağrılana kadar (ilk spin sonrası) hiç yüklemez, göstermez.
- * - Reklam sadece gerçekten gösterilebilecekse yüklenir (adsRemoved / cooldown kontrolü).
+ * - Reklam, "silahlandığı" anda DEĞİL, kullanıcı uygulamadan çıkarken (arka plana giderken)
+ *   yüklenir: gösterim ancak bir sonraki ön plana dönüşte olabileceği için daha erken istek
+ *   atmak sadece gösterilmeyen LOADED üretir.
+ * - Reklam sadece gerçekten gösterilebilecekse yüklenir (adsRemoved / cooldown / bastırma kontrolü).
  * - Interstitial / rewarded / satın alma ekranından dönüşte gösterilmez
  *   (adStore.appOpenSuppressedUntil).
  * - Uygulama MIN_BACKGROUND_MS'den kısa süre arka planda kaldıysa gösterilmez.
@@ -36,6 +39,8 @@ export function useAppOpenAd() {
         const state = useAdStore.getState();
         if (!state.hydrated || !state.wantsAppOpenAd()) return;
         if (isShowingRef.current || loadingRef.current) return;
+        // Tam ekran reklam / satın alma ekranı sırasında ya da hemen sonrasında yükleme.
+        if (Date.now() < state.appOpenSuppressedUntil) return;
 
         const fresh = loadedRef.current && Date.now() - loadedAtRef.current < AD_EXPIRY_MS;
         if (fresh) return;
@@ -86,24 +91,16 @@ export function useAppOpenAd() {
     };
 
     useEffect(() => {
-        ensureLoaded();
-
-        // Hydrate bitince / kullanıcı "silahlanınca" yükle.
-        const unsubStore = useAdStore.subscribe((state, prev) => {
-            if (
-                (state.hydrated && !prev.hydrated) ||
-                (state.appOpenAdArmed && !prev.appOpenAdArmed) ||
-                (!state.adsRemoved && prev.adsRemoved)
-            ) {
-                ensureLoaded();
-            }
-        });
+        // Not: burada (mount / hydrate / arm anında) YÜKLEMİYORUZ; reklam kullanıcı
+        // uygulamadan ayrılırken yüklenir (aşağıdaki AppState dinleyicisi).
 
         const sub = AppState.addEventListener('change', (nextState: AppStateStatus) => {
             const prevState = appStateRef.current;
 
             if (prevState === 'active' && nextState.match(/inactive|background/)) {
                 backgroundedAtRef.current = Date.now();
+                // Gösterim yaklaşıyor (kullanıcı döndüğünde gösterilebilir): şimdi yükle.
+                ensureLoaded();
             }
 
             // Sadece arka plandan ön plana dönüşte — cold start'ta değil.
@@ -119,7 +116,6 @@ export function useAppOpenAd() {
 
         return () => {
             sub.remove();
-            unsubStore();
         };
     }, []);
 }
