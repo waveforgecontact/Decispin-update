@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { AppState, AppStateStatus } from 'react-native';
 import { AppOpenAd, AdEventType, TestIds } from 'react-native-google-mobile-ads';
 import { useAdStore } from '@/modules/ad/store/adStore';
+import { adStat } from '@/modules/ad/utils/adStats';
 
 const IS_DEV = __DEV__;
 
@@ -63,16 +64,23 @@ export function useAppOpenAd() {
             loadedRef.current = true;
             loadingRef.current = false;
             loadedAtRef.current = Date.now();
+            adStat('appOpen', 'LOADED');
         });
 
         // Hata olursa hemen tekrar deneme: bir sonraki foreground dönüşünde denenir.
-        ad.addAdEventListener(AdEventType.ERROR, () => {
+        ad.addAdEventListener(AdEventType.ERROR, (e?: any) => {
             loadedRef.current = false;
             loadingRef.current = false;
             isShowingRef.current = false;
+            adStat('appOpen', 'ERROR', `msg=${(e && (e.message || e.code)) ? String(e.message || e.code) : 'unknown'}`);
+        });
+
+        ad.addAdEventListener(AdEventType.OPENED, () => {
+            adStat('appOpen', 'OPENED');
         });
 
         ad.addAdEventListener(AdEventType.CLOSED, () => {
+            adStat('appOpen', 'CLOSED');
             isShowingRef.current = false;
             loadedRef.current = false;
             useAdStore.getState().recordAppOpenAdShown();
@@ -80,6 +88,7 @@ export function useAppOpenAd() {
             // foreground dönüşünde ensureLoaded() uygunsa yükler.
         });
 
+        adStat('appOpen', 'REQUESTED');
         ad.load();
     };
 
@@ -94,8 +103,10 @@ export function useAppOpenAd() {
         }
 
         isShowingRef.current = true;
-        adRef.current.show().catch(() => {
+        adStat('appOpen', 'SHOWN');
+        adRef.current.show().catch((e: any) => {
             isShowingRef.current = false;
+            adStat('appOpen', 'ERROR', `phase=show(reject) msg=${(e && (e.message || e.code)) ? String(e.message || e.code) : 'unknown'}`);
         });
     };
 

@@ -7,6 +7,8 @@ import {
     TestIds,
 } from 'react-native-google-mobile-ads';
 import { useAdStore } from '@/modules/ad/store/adStore';
+import { adStat } from '@/modules/ad/utils/adStats';
+import type { AdFormat } from '@/modules/ad/utils/adStats';
 
 const IS_DEV = __DEV__;
 
@@ -41,6 +43,7 @@ export type ShowAdOptions = {
 export type AdStatus = 'idle' | 'loading' | 'ready';
 
 type FullScreenConfig = {
+    name: AdFormat;
     create: () => AdLike;
     loadedEvent: any;
     rewardEvent: any | null;
@@ -52,6 +55,7 @@ type FullScreenConfig = {
 };
 
 const INTERSTITIAL_CONFIG: FullScreenConfig = {
+    name: 'interstitial',
     create: () => InterstitialAd.createForAdRequest(INTERSTITIAL_ID) as unknown as AdLike,
     loadedEvent: AdEventType.LOADED,
     rewardEvent: null,
@@ -61,6 +65,7 @@ const INTERSTITIAL_CONFIG: FullScreenConfig = {
 };
 
 const REWARDED_CONFIG: FullScreenConfig = {
+    name: 'rewarded',
     create: () => RewardedAd.createForAdRequest(REWARDED_ID) as unknown as AdLike,
     loadedEvent: RewardedAdEventType.LOADED,
     rewardEvent: RewardedAdEventType.EARNED_REWARD,
@@ -160,12 +165,17 @@ class FullScreenAdController {
             this.loading = false;
             this.loadedAt = Date.now();
             this.retryCount = 0;
+            adStat(this.config.name, 'LOADED');
             this.emit();
         });
 
-        const unsubError = ad.addAdEventListener(AdEventType.ERROR, () => {
+        const unsubError = ad.addAdEventListener(AdEventType.ERROR, (e?: any) => {
             this.loaded = false;
             this.loading = false;
+            // Gösterim sırasındaki hata show() dinleyicisinde (phase=show) loglanır.
+            if (!this.showing) {
+                adStat(this.config.name, 'ERROR', `phase=load retry=${this.retryCount}/${MAX_RETRIES} msg=${(e && (e.message || e.code)) ? String(e.message || e.code) : 'unknown'}`);
+            }
             if (this.showing || this.retryCount >= MAX_RETRIES) {
                 this.emit();
                 return;
@@ -181,6 +191,7 @@ class FullScreenAdController {
         });
 
         this.unsubs.push(unsubLoaded, unsubError);
+        adStat(this.config.name, 'REQUESTED');
         ad.load();
     }
 
@@ -311,17 +322,31 @@ class FullScreenAdController {
                 unsubs.push(
                     ad.addAdEventListener(this.config.rewardEvent, () => {
                         rewarded = true;
+                        adStat(this.config.name, 'REWARDED');
                     })
                 );
             }
             unsubs.push(
-                ad.addAdEventListener(AdEventType.CLOSED, () =>
-                    finish(this.config.rewardEvent ? rewarded : true)
-                )
+                ad.addAdEventListener(AdEventType.OPENED, () => adStat(this.config.name, 'OPENED'))
             );
-            unsubs.push(ad.addAdEventListener(AdEventType.ERROR, () => finish(false)));
+            unsubs.push(
+                ad.addAdEventListener(AdEventType.CLOSED, () => {
+                    adStat(this.config.name, 'CLOSED');
+                    finish(this.config.rewardEvent ? rewarded : true);
+                })
+            );
+            unsubs.push(
+                ad.addAdEventListener(AdEventType.ERROR, (e?: any) => {
+                    adStat(this.config.name, 'ERROR', `phase=show msg=${(e && (e.message || e.code)) ? String(e.message || e.code) : 'unknown'}`);
+                    finish(false);
+                })
+            );
 
-            ad.show().catch(() => finish(false));
+            adStat(this.config.name, 'SHOWN');
+            ad.show().catch((e: any) => {
+                adStat(this.config.name, 'ERROR', `phase=show(reject) msg=${(e && (e.message || e.code)) ? String(e.message || e.code) : 'unknown'}`);
+                finish(false);
+            });
         });
     }
 }
