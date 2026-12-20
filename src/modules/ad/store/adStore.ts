@@ -64,6 +64,10 @@ type AdStore = {
 
     recordTournamentFinished: () => boolean;
     recordTournamentInterstitialShown: () => void;
+    /** Turnuva reklamı gösterilebilir mi? (sayaç eşikte + spin reklamıyla ORTAK 60 sn kuralı + başarısızlık beklemesi) */
+    canShowTournamentInterstitial: () => boolean;
+    /** Şampiyon ekranı açıldığında: çıkışta reklam çıkacaksa önceden yüklemeye değer mi? */
+    shouldPreloadTournamentInterstitial: () => boolean;
 
     // Tokens
     canUseAI: () => boolean;
@@ -193,8 +197,32 @@ export const useAdStore = create<AdStore>((set, get) => ({
         return newCount >= TOURNAMENT_AD_THRESHOLD;
     },
 
+    // Turnuva reklamı GÖSTERİLDİ: turnuva sayacını sıfırla ve ORTAK 60 sn kuralını başlat
+    // (hemen ardından spin reklamı çıkmasın). Spin sayacına dokunmaz.
     recordTournamentInterstitialShown: () => {
-        set({ tournamentFinishCount: 0 });
+        set({ tournamentFinishCount: 0, lastInterstitialAt: Date.now() });
+    },
+
+    // recordTournamentFinished() çağrıldıktan SONRA kullanılır (sayaç güncel).
+    // Sayaç eşiğe ulaştıysa bile son reklamdan 60 sn geçmediyse gösterilmez;
+    // sayaç sıfırlanmadığı için hak kaybolmaz, bir sonraki turnuvada tekrar denenir.
+    canShowTournamentInterstitial: () => {
+        if (get().adsRemoved) return false;
+        return (
+            get().tournamentFinishCount >= TOURNAMENT_AD_THRESHOLD &&
+            cooldownPassed(get().lastInterstitialAt, MIN_AD_GAP_MS) &&
+            cooldownPassed(get().lastInterstitialFailedAt, FAILED_REQUEST_GAP_MS)
+        );
+    },
+
+    // Şampiyon ekranı açıldığında (turnuva henüz sayılmadı): bu turnuva sayılınca eşik dolacak mı?
+    shouldPreloadTournamentInterstitial: () => {
+        if (get().adsRemoved) return false;
+        return (
+            get().tournamentFinishCount + 1 >= TOURNAMENT_AD_THRESHOLD &&
+            cooldownPassed(get().lastInterstitialAt, MIN_AD_GAP_MS) &&
+            cooldownPassed(get().lastInterstitialFailedAt, FAILED_REQUEST_GAP_MS)
+        );
     },
 
     // ── Token ───────────────────────────────────────────────────────────────

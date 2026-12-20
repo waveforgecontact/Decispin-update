@@ -31,9 +31,18 @@ export default function TournamentPlayScreen() {
   const reset = useTournamentStore((s) => s.reset);
   const pair = useCurrentPair();
 
-  const { show: showInterstitial } = useInterstitialAd();
+  const { show: showInterstitial, load: loadInterstitial, isReady: isInterstitialReady } = useInterstitialAd();
   const recordTournamentFinished = useAdStore((s) => s.recordTournamentFinished);
   const recordTournamentInterstitialShown = useAdStore((s) => s.recordTournamentInterstitialShown);
+  const leavingRef = useRef(false);
+
+  // Şampiyon ekranı açılınca, çıkışta reklam çıkacaksa önceden yükle (butona basınca
+  // kullanıcı beklemesin). Sıra gelmediyse / 60 sn dolmadıysa hiç istek atılmaz.
+  useEffect(() => {
+    if (champion && useAdStore.getState().shouldPreloadTournamentInterstitial()) {
+      loadInterstitial();
+    }
+  }, [!!champion]);
 
   const roundName = getRoundName(pool.length, t);
 
@@ -96,21 +105,43 @@ export default function TournamentPlayScreen() {
   // Şampiyon ekranından çıkarken (kullanıcı butona basınca): 2 turnuvada bir reklam.
   // Reklam varsa önce o gösterilir, kapanınca ekran değişir — turnuva bittiği anda
   // kullanıcının önüne aniden reklam çıkmaz.
-  const handleExit = () => {
-    if (champion) {
-      const shouldShowAd = recordTournamentFinished();
-      if (shouldShowAd) {
-        showInterstitial().then(() => {
-          recordTournamentInterstitialShown();
-          reset();
-          router.back();
-        });
-        return;
-      }
-    }
-
+  // Turnuva reklamı spin reklamıyla ORTAK 60 sn kuralına bağlıdır (adStore.canShowTournamentInterstitial):
+  // son reklamdan 60 sn geçmediyse bu turnuvada reklam atlanır ve hak bir sonraki turnuvaya kalır.
+  // Reklam hazır değilse en fazla TOURNAMENT_LEAVE_MAX_WAIT_MS beklenir (result ekranıyla aynı);
+  // gösterilemezse sayaç SIFIRLANMAZ (hak kaybolmaz), kullanıcı geçirilir.
+  const TOURNAMENT_LEAVE_MAX_WAIT_MS = 2500;
+  const finishExit = () => {
     reset();
     router.back();
+  };
+
+  const handleExit = () => {
+    if (!champion) {
+      finishExit();
+      return;
+    }
+    if (leavingRef.current) return; // çift dokunuş
+    leavingRef.current = true;
+
+    recordTournamentFinished();
+    if (!useAdStore.getState().canShowTournamentInterstitial()) {
+      finishExit();
+      return;
+    }
+
+    const ready = isInterstitialReady();
+    showInterstitial({ maxWaitMs: ready ? 0 : TOURNAMENT_LEAVE_MAX_WAIT_MS })
+      .then((wasShown) => {
+        if (wasShown) {
+          recordTournamentInterstitialShown();
+        } else {
+          useAdStore.getState().recordInterstitialAttemptFailed();
+        }
+      })
+      .catch(() => {
+        useAdStore.getState().recordInterstitialAttemptFailed();
+      })
+      .finally(finishExit);
   };
 
   // ── Şampiyon ekranı ──────────────────────────────────────────
