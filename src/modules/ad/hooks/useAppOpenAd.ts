@@ -13,6 +13,10 @@ const APP_OPEN_AD_ID = IS_DEV
 const AD_EXPIRY_MS = 3.5 * 60 * 60 * 1000;
 // Uygulama en az bu kadar arka plandaysa reklam göster (kısa geçişlerde gösterme).
 const MIN_BACKGROUND_MS = 30 * 1000;
+// Art arda arka plan/ön plan geçişlerinde (ve no-fill sonrası) istek şişmesini önlemek için
+// iki App Open isteği arasında en az bu kadar süre geçmeli. Mevcut 30 sn değeri yeniden kullanıldı:
+// bundan kısa süren geçişler zaten reklam göstermez.
+const MIN_REQUEST_GAP_MS = MIN_BACKGROUND_MS;
 
 /**
  * - Cold start'ta HİÇBİR ZAMAN reklam göstermez.
@@ -33,6 +37,7 @@ export function useAppOpenAd() {
     const loadedAtRef = useRef(0);
     const isShowingRef = useRef(false);
     const backgroundedAtRef = useRef(0);
+    const lastRequestAtRef = useRef(0);
     const appStateRef = useRef<AppStateStatus>(AppState.currentState);
 
     const ensureLoaded = () => {
@@ -44,6 +49,10 @@ export function useAppOpenAd() {
 
         const fresh = loadedRef.current && Date.now() - loadedAtRef.current < AD_EXPIRY_MS;
         if (fresh) return;
+
+        // Son istekten beri çok az zaman geçtiyse tekrar istek atma (hızlı geçişler / no-fill).
+        if (Date.now() - lastRequestAtRef.current < MIN_REQUEST_GAP_MS) return;
+        lastRequestAtRef.current = Date.now();
 
         const ad = AppOpenAd.createForAdRequest(APP_OPEN_AD_ID);
         adRef.current = ad;
