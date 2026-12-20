@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
+  ActivityIndicator,
   Animated,
   Clipboard,
   Easing,
@@ -562,7 +563,12 @@ export default function WheelResultScreen() {
   //    ve hak kaybolmaz: sayaç sıfırlanmadığı için bir sonraki çıkışta tekrar denenir.
   // LEAVE_MAX_WAIT_MS = 0 yapılırsa kullanıcı hiç bekletilmez (garanti zayıflar).
   const LEAVE_MAX_WAIT_MS = 2500;
+  // Butona basıldıktan sonra reklam bu kadar ms gecikmeyle açılır: dokunuş bitsin, reklam
+  // basılan butonun hemen altında/üstünde belirip yanlışlıkla tıklanmasın.
+  const AD_PRE_SHOW_DELAY_MS = 350;
   const leavingRef = useRef(false);
+  // Reklam hazır değilken (en fazla LEAVE_MAX_WAIT_MS) kullanıcıya "yükleniyor" göstermek için.
+  const [adWaiting, setAdWaiting] = useState(false);
 
   // Sonuç ekranı açılır açılmaz reklamı önceden yükle ki çıkışta hazır olsun.
   useEffect(() => {
@@ -580,9 +586,11 @@ export default function WheelResultScreen() {
     // Hazır değilse ve kısa süre önce başarısız olduysa yeni istek atma, hak bir sonrakine kalsın.
     if (!ready && !store.shouldRequestInterstitial()) return;
 
+    if (!ready) setAdWaiting(true);
     try {
       const wasShown = await showInterstitial({
         maxWaitMs: ready ? 0 : LEAVE_MAX_WAIT_MS,
+        preShowDelayMs: AD_PRE_SHOW_DELAY_MS,
       });
       if (wasShown) {
         recordInterstitialShown();
@@ -591,6 +599,8 @@ export default function WheelResultScreen() {
       }
     } catch {
       useAdStore.getState().recordInterstitialAttemptFailed();
+    } finally {
+      setAdWaiting(false);
     }
   };
 
@@ -788,6 +798,15 @@ export default function WheelResultScreen() {
           </View>
         </Animated.View>
       </ScrollView>
+
+      {adWaiting && (
+        <View style={styles.adWaitOverlay}>
+          <View style={styles.adWaitPill}>
+            <ActivityIndicator size="small" color={theme.colors.white} />
+            <Text style={styles.adWaitText}>{t('tokens.watchAd.loading')}</Text>
+          </View>
+        </View>
+      )}
     </AppScreen>
   );
 }
@@ -1070,6 +1089,30 @@ const styles = StyleSheet.create({
   otherChipText: { color: theme.colors.textMuted, fontSize: 12, fontWeight: '600' },
 
   actions: { gap: theme.spacing.sm },
+
+  // Reklam yüklenirken (en fazla 2,5 sn) ekranı kilitleyip "yükleniyor" gösterir.
+  adWaitOverlay: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    backgroundColor: 'rgba(7,11,56,0.55)',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  adWaitPill: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    backgroundColor: theme.colors.surface,
+    borderWidth: 1,
+    borderColor: theme.colors.border,
+    borderRadius: theme.radius.pill,
+    paddingHorizontal: 18,
+    paddingVertical: 12,
+  },
+  adWaitText: { color: theme.colors.text, fontSize: 13, fontWeight: '700' },
   secondaryActions: { flexDirection: 'row', gap: theme.spacing.sm, marginTop: theme.spacing.sm },
   secondaryBtn: {
     flex: 1,

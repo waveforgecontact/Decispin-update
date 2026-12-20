@@ -38,6 +38,11 @@ export type ShowAdOptions = {
     maxWaitMs?: number;
     /** true dönerse beklemeyi bırakır ve reklamı göstermeden false döner (ör. kullanıcı ekrandan çıktı). */
     shouldAbort?: () => boolean;
+    /**
+     * Reklam hazır olduktan sonra, göstermeden önce beklenecek ara (ms). Kullanıcının dokunuşunun
+     * bitmesine zaman tanır; yanlışlıkla reklama dokunma riskini azaltır. Varsayılan 0 (ara yok).
+     */
+    preShowDelayMs?: number;
 };
 
 export type AdStatus = 'idle' | 'loading' | 'ready';
@@ -254,7 +259,7 @@ class FullScreenAdController {
     };
 
     private async runShow(options: ShowAdOptions): Promise<boolean> {
-        const { maxWaitMs = LOAD_WAIT_MS, shouldAbort } = options;
+        const { maxWaitMs = LOAD_WAIT_MS, shouldAbort, preShowDelayMs = 0 } = options;
 
         if (useAdStore.getState().adsRemoved) return false;
         if (shouldAbort?.()) return false;
@@ -292,6 +297,12 @@ class FullScreenAdController {
         if (!isLoaded || !ad) return false;
         // Beklerken kullanıcı çıkmış olabilir: reklam yüklü kalır, sonraki sefere kullanılır.
         if (shouldAbort?.()) return false;
+
+        if (preShowDelayMs > 0) {
+            await new Promise<void>((resolve) => setTimeout(resolve, preShowDelayMs));
+            // Ara sırasında reklam değişmiş / bayatlamış / vazgeçilmiş olabilir.
+            if (shouldAbort?.() || this.ad !== ad || !this.isFresh()) return false;
+        }
 
         this.showing = true;
         // Tam ekran reklam kapanınca AppState 'active' olur; App Open reklamın
