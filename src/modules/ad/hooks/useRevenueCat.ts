@@ -12,31 +12,52 @@ const TOKEN_AMOUNTS: Record<string, number> = {
 
 const REMOVE_ADS_BONUS_TOKENS = 10;
 
+// Offerings tüm ekranlar (home, settings, tokens) arasında paylaşılır: aynı anda tek sorgu,
+// başarılı sonuç önbellekte tutulur (eskiden her ekran ayrı getOfferings() atıyordu).
+let offeringsCache: PurchasesPackage[] | null = null;
+let offeringsPromise: Promise<PurchasesPackage[]> | null = null;
+
+function fetchOfferingsShared(): Promise<PurchasesPackage[]> {
+    if (offeringsCache) return Promise.resolve(offeringsCache);
+    if (offeringsPromise) return offeringsPromise;
+
+    offeringsPromise = Purchases.getOfferings()
+        .then((offerings) => {
+            const available = offerings.current?.availablePackages ?? [];
+            if (available.length > 0) offeringsCache = available;
+            return available;
+        })
+        .finally(() => {
+            offeringsPromise = null;
+        });
+    return offeringsPromise;
+}
+
 export function useRevenueCat() {
-    const [packages, setPackages] = useState<PurchasesPackage[]>([]);
-    const [isLoading, setIsLoading] = useState(true);
+    const [packages, setPackages] = useState<PurchasesPackage[]>(offeringsCache ?? []);
+    const [isLoading, setIsLoading] = useState(offeringsCache === null);
     const [isPurchasing, setIsPurchasing] = useState(false);
     const addTokens = useAdStore((s) => s.addTokens);
     const setAdsRemoved = useAdStore((s) => s.setAdsRemoved);
     const adsRemoved = useAdStore((s) => s.adsRemoved);
 
     useEffect(() => {
-        // configure _layout.tsx'te yapılıyor, burada sadece offerings yükle
-        loadOfferings();
+        // configure _layout.tsx'te yapılıyor, burada sadece (paylaşımlı) offerings yükle
+        let active = true;
+        fetchOfferingsShared()
+            .then((available) => {
+                if (active && available.length > 0) setPackages(available);
+            })
+            .catch((e) => {
+                console.error('RevenueCat offerings error:', e);
+            })
+            .finally(() => {
+                if (active) setIsLoading(false);
+            });
+        return () => {
+            active = false;
+        };
     }, []);
-
-    const loadOfferings = async () => {
-        try {
-            const offerings = await Purchases.getOfferings();
-            if (offerings.current?.availablePackages) {
-                setPackages(offerings.current.availablePackages);
-            }
-        } catch (e) {
-            console.error('RevenueCat offerings error:', e);
-        } finally {
-            setIsLoading(false);
-        }
-    };
 
     const restorePurchases = async () => {
         try {

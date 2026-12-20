@@ -99,7 +99,8 @@ class FullScreenAdController {
     }
 
     private canRequest() {
-        return !useAdStore.getState().adsRemoved;
+        // hydrate bitmeden ve satın alma durumu (reklam kaldırıldı mı?) belli olmadan istek atma.
+        return useAdStore.getState().canRequestAds();
     }
 
     private isFresh() {
@@ -164,16 +165,20 @@ class FullScreenAdController {
     };
 
     /** Gösterilmeye hazır, süresi dolmamış bir reklam var mı? */
-    isReady = () => this.canRequest() && this.isFresh();
+    isReady = () => !useAdStore.getState().adsRemoved && this.isFresh();
 
-    private waitForLoad(timeoutMs: number, giveUp: () => boolean): Promise<boolean> {
+    private pollUntil(
+        condition: () => boolean,
+        timeoutMs: number,
+        giveUp: () => boolean
+    ): Promise<boolean> {
         return new Promise((resolve) => {
-            if (this.loaded) {
+            if (condition()) {
                 resolve(true);
                 return;
             }
             const interval = setInterval(() => {
-                if (this.loaded) {
+                if (condition()) {
                     clearInterval(interval);
                     clearTimeout(timer);
                     resolve(true);
@@ -191,6 +196,10 @@ class FullScreenAdController {
         });
     }
 
+    private waitForLoad(timeoutMs: number, giveUp: () => boolean): Promise<boolean> {
+        return this.pollUntil(() => this.loaded, timeoutMs, giveUp);
+    }
+
     show = async (options: ShowAdOptions = {}): Promise<boolean> => {
         // Aynı anda ikinci bir show() çağrısı (çift dokunuş, iki ekran) reddedilir.
         if (this.showRequested || this.showing) return false;
@@ -205,8 +214,22 @@ class FullScreenAdController {
     private async runShow(options: ShowAdOptions): Promise<boolean> {
         const { maxWaitMs = LOAD_WAIT_MS, shouldAbort } = options;
 
-        if (!this.canRequest()) return false;
+        if (useAdStore.getState().adsRemoved) return false;
         if (shouldAbort?.()) return false;
+
+        // Satın alma durumu / hydrate henüz hazır değilse kısa süre bekle (uygulama açılır açılmaz basıldıysa).
+        if (!this.canRequest()) {
+            if (maxWaitMs <= 0) return false;
+            const ready = await this.pollUntil(
+                () => this.canRequest(),
+                maxWaitMs,
+                () =>
+                    useAdStore.getState().adsRemoved ||
+                    !!shouldAbort?.()
+            );
+            if (!ready || !this.canRequest()) return false;
+            if (shouldAbort?.()) return false;
+        }
 
         // Bayat reklam (50 dk+) asla gösterilmez: at ve aşağıda yeniden yükle.
         if (this.loaded && !this.isFresh()) this.discard();

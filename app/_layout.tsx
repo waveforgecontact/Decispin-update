@@ -10,6 +10,9 @@ import { initI18n } from '../src/i18n';
 
 const RC_API_KEY = 'goog_iejHGRzSNsGCElEDUhWssCRzUgS';
 
+// RevenueCat yanıt vermezse (çevrimdışı vb.) reklam isteklerini sonsuza kadar bekletme.
+const ENTITLEMENT_TIMEOUT_MS = 5000;
+
 function ScreenTracker() {
   const pathname = usePathname();
   const segments = useSegments();
@@ -38,12 +41,21 @@ export default function RootLayout() {
     // RevenueCat initialize
     Purchases.configure({ apiKey: RC_API_KEY });
 
-    // Mevcut satın alımları kontrol et
-    Purchases.getCustomerInfo().then((customerInfo) => {
-      if (customerInfo.entitlements.active['remove_ads']) {
-        setAdsRemoved(true);
-      }
-    }).catch(() => {});
+    // Mevcut satın alımları kontrol et. Sonuç belli olana kadar (veya zaman aşımına kadar)
+    // reklam isteği atılmaz: reklamı kaldıran kullanıcıya boşuna istek gitmesin.
+    const markEntitlementReady = () => useAdStore.getState().setEntitlementReady();
+    const entitlementTimeout = setTimeout(markEntitlementReady, ENTITLEMENT_TIMEOUT_MS);
+    Purchases.getCustomerInfo()
+      .then((customerInfo) => {
+        if (customerInfo.entitlements.active['remove_ads']) {
+          setAdsRemoved(true);
+        }
+      })
+      .catch(() => {})
+      .finally(() => {
+        clearTimeout(entitlementTimeout);
+        markEntitlementReady();
+      });
   }, []);
 
   return (

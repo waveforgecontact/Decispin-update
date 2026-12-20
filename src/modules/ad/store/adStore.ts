@@ -29,6 +29,11 @@ type AdStore = {
     lastInterstitialAt: number;
     lastInterstitialFailedAt: number;
     adsRemoved: boolean;
+    /**
+     * Satın alma durumu (RevenueCat entitlement) sorgulandı mı? false iken reklam İSTEĞİ atılmaz:
+     * aksi halde reklamı kaldıran kullanıcılara da açılışta boşuna istek gider.
+     */
+    entitlementReady: boolean;
     pendingInterstitial: boolean;
 
     // App Open ad state
@@ -38,6 +43,9 @@ type AdStore = {
 
     hydrated: boolean;
     hydrate: () => Promise<void>;
+    setEntitlementReady: () => void;
+    /** Reklam İSTEĞİ atmaya izin var mı? (hydrate bitti + satın alma durumu belli + reklam kaldırılmadı) */
+    canRequestAds: () => boolean;
 
     // Interstitial
     isInterstitialDue: () => boolean;
@@ -76,6 +84,7 @@ export const useAdStore = create<AdStore>((set, get) => ({
     lastInterstitialAt: 0,
     lastInterstitialFailedAt: 0,
     adsRemoved: false,
+    entitlementReady: false,
     pendingInterstitial: false,
 
     appOpenAdArmed: false,
@@ -92,6 +101,15 @@ export const useAdStore = create<AdStore>((set, get) => ({
         const spinCount = Number.isFinite(storedSpinCount) ? storedSpinCount : 0;
         const firstInterstitialShown = (await AsyncStorage.getItem(FIRST_AD_SHOWN_KEY)) === 'true';
         set({ tokens, adsRemoved, spinCount, firstInterstitialShown, hydrated: true });
+    },
+
+    setEntitlementReady: () => {
+        if (!get().entitlementReady) set({ entitlementReady: true });
+    },
+
+    canRequestAds: () => {
+        const s = get();
+        return s.hydrated && s.entitlementReady && !s.adsRemoved;
     },
 
     // ── Interstitial ────────────────────────────────────────────────────────
@@ -221,7 +239,7 @@ export const useAdStore = create<AdStore>((set, get) => ({
     // Reklam YÜKLEMEYE değer mi? (gösterilebilir durumda olabilir: reklam kaldırılmamış,
     // kullanıcı silahlanmış, cooldown geçmiş). Geçici bastırma burada dikkate alınmaz.
     wantsAppOpenAd: () => {
-        if (get().adsRemoved) return false;
+        if (!get().canRequestAds()) return false;
         if (!get().appOpenAdArmed) return false;
         return cooldownPassed(get().lastAppOpenAdAt, MIN_APP_OPEN_GAP_MS);
     },
